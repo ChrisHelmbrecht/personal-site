@@ -162,7 +162,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2000-13
 file: IMAG0047-3.jpg
@@ -188,7 +190,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2000-15
 file: IMAG0240.jpg
@@ -201,4 +205,5 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026

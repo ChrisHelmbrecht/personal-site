@@ -95,7 +95,7 @@ alt_en: A snowboarder jumping off a wooden kicker, mountains behind.
 alt_de: Ein Snowboarder springt von einer hölzernen Schanze, dahinter Berge.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -108,7 +108,7 @@ alt_en: A snowboarder disappearing into the fog on a snowy slope.
 alt_de: Ein Snowboarder verschwindet im Nebel auf einem Schneehang.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -121,6 +121,6 @@ alt_en: A snowboarder riding a wooden obstacle in the snow.
 alt_de: Ein Snowboarder fährt über ein Holzhindernis im Schnee.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no

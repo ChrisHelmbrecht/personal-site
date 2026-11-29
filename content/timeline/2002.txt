@@ -110,7 +110,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2002-09
 file: Timeline_89_01.jpg

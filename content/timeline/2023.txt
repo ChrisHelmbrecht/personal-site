@@ -30,7 +30,7 @@ alt_en: Two men with ice-cream cones making wide eyes.
 alt_de: Zwei Männer mit Eistüten reißen die Augen auf.
 place:
 when:
-credit:
+credit: Flo Hagena | https://5see.media
 focus: 50% 50%
 draft: no
 

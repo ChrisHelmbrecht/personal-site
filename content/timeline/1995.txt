@@ -30,7 +30,7 @@ alt_en: A snowboarder on an icy crest above a crevasse.
 alt_de: Ein Snowboarder auf einem eisigen Grat über einer Gletscherspalte.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -43,7 +43,7 @@ alt_en: A snowboarder riding a steep slope, snowy peaks behind.
 alt_de: Ein Snowboarder fährt einen steilen Hang, dahinter verschneite Gipfel.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -56,7 +56,7 @@ alt_en: A snowboarder jumping into the sun over a rock edge.
 alt_de: Ein Snowboarder springt gegen die Sonne über eine Felskante.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -69,7 +69,7 @@ alt_en: A snowboarder in the air beside a lift pylon.
 alt_de: Ein Snowboarder springt neben einer Liftstütze durch die Luft.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -82,7 +82,7 @@ alt_en: A snowboarder on a wide snowfield in front of a panorama.
 alt_de: Ein Snowboarder auf einem weiten Schneefeld vor einem Panorama.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -121,7 +121,7 @@ alt_en: A snowboarder jumping over a crest, mountains behind.
 alt_de: Ein Snowboarder springt über eine Kuppe, dahinter Berge.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -134,7 +134,7 @@ alt_en: A snowboarder riding across a rocky ridge.
 alt_de: Ein Snowboarder fährt über einen felsigen Grat.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -147,7 +147,7 @@ alt_en: Two men at a table, one holding a snowboard.
 alt_de: Zwei Männer an einem Tisch, einer hält ein Snowboard.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -160,7 +160,7 @@ alt_en: Two people sitting in armchairs in a hotel lounge.
 alt_de: Zwei Leute sitzen in einer Hotellobby in Sesseln.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -173,6 +173,6 @@ alt_en: People at a table in a dark room, mugs and pots in front of them.
 alt_de: Leute an einem Tisch in einem dunklen Raum, davor Tassen und Kannen.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no

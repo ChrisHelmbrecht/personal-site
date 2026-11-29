@@ -45,7 +45,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2018-04
 file: 05053197-0210-41A4-BE3E-2D7B8A46FFAE-2.jpg
@@ -97,7 +99,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2018-08
 file: Chris_newheader.jpg
@@ -308,7 +312,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2018-24
 file: IMG_6859-4.jpg

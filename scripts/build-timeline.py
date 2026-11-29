@@ -28,7 +28,7 @@ A block beginning with "photo:" is one photograph (scripts/timeline-pictures.py 
   caption_en/_de  optional. If only one language is there, that one is shown. Nothing is translated by machine
   alt_en/_de    what the picture shows, for people who cannot see it. Empty: "Photo 3 of 9, 1997"
   place, when   optional; "when" may be as vague as it is known ("summer", "March 1997")
-  credit        who took it or holds the rights, if known
+  credit        who took it or holds the rights, if known; "Name | https://address" links the name
   focus         where the subject sits, for the cropped previews on the overview ("50% 30%" = centre, upper third)
   draft         yes: not shown, and its web sizes are removed from assets/timeline, so nothing of it is in the site
   note          for ourselves, never shown
@@ -276,10 +276,16 @@ def overview(lang):
 
 
 # ---------------------------------------------------------------- one year: the contact sheet
+def who(d):
+    """credit: either a bare name, or "Name | https://address" — the photographer's own page."""
+    name, _, url = d.get('credit', '').partition('|')
+    return name.strip(), url.strip()
+
+
 def frame(p, y, lang, k):
     t, d, n = T[lang], p['d'], len(y['photos'])
     cap, cl = said(d, 'caption', lang)
-    data = ''.join(f' data-{key}="{esc(val)}"' for key, val in (('cap', cap), ('cap-lang', cl if cap and cl != lang else ''), ('place', d.get('place', '')), ('when', d.get('when', '')), ('credit', d.get('credit', ''))) if val)
+    data = ''.join(f' data-{key}="{esc(val)}"' for key, val in (('cap', cap), ('cap-lang', cl if cap and cl != lang else ''), ('place', d.get('place', '')), ('when', d.get('when', '')), ('credit', who(d)[0]), ('credit-url', who(d)[1])) if val)
     return (f'<li class="frame" id="p-{p["id"]}" style="--r:{p["r"]:.4f};--i:{min(k, 16)}"><a href="{p["base"]}-l.webp" data-id="{p["id"]}" data-w="{p["w"]}" data-h="{p["h"]}"{data} aria-label="{esc(t["large"].format(a=p["n"], n=n))}">'
             f'{img(p, y, lang, 290, k < EAGER)}</a><p class="frame-note"><b>{p["n"]:02d}</b>{span(cap, cl, lang)}</p></li>')
 
@@ -324,7 +330,7 @@ def year_page(y, lang):
 </dialog>'''
     path = album(y['year'], lang); by_id = {p['id']: p for p in y['photos']}; lead = by_id.get(raw.get('lead', '').strip()) or y['photos'][0]
     shot = lambda p: {k: v for k, v in (('@type', 'ImageObject'), ('contentUrl', f'{SITE}/{p["base"]}-l.webp'), ('thumbnailUrl', f'{SITE}/{p["base"]}-s.webp'), ('width', p['w']), ('height', p['h']), ('caption', said(p['d'], 'caption', lang)[0]),
-                                          ('contentLocation', p['d'].get('place', '')), ('creditText', p['d'].get('credit', ''))) if v}
+                                          ('contentLocation', p['d'].get('place', '')), ('creditText', who(p['d'])[0])) if v}
     head = f'<meta property="og:image" content="{SITE}/{lead["base"]}-l.webp">\n' + ld({'@type': 'ImageGallery', '@id': f'{SITE}/{path}', 'url': f'{SITE}/{path}', 'name': f'{y["year"]}' + (f': {title}' if title else ''), 'description': t['desc_year'].format(y=y['year'], c=count(n, lang)),
                 'inLanguage': lang, 'temporalCoverage': str(y['year']), 'about': {'@id': ME}, 'image': [shot(p) for p in y['photos']]}, person(), crumbs((t['nav'], home(lang)), (str(y['year']), path), lang=lang)) + '\n'
     page(path, lang, f'{y["year"]} · {t["nav"]} · Chris Helmbrecht', t['desc_year'].format(y=y['year'], c=count(n, lang)), body, head, (album(y['year'], 'en'), album(y['year'], 'de')))

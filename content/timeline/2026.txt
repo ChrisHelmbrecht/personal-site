@@ -109,7 +109,7 @@ alt_en: A man speaking into a microphone at a meeting, listeners around him.
 alt_de: Ein Mann spricht in einer Sitzung ins Mikrofon, um ihn herum Zuhörer.
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
@@ -179,21 +179,23 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2026-14
 file: IMG_0646.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman with dark curls kisses a man on the cheek, her hand at his chin, a lit ring behind them.
+alt_de: Eine Frau mit dunklen Locken küsst einen Mann auf die Wange, ihre Hand an seinem Kinn, dahinter ein beleuchteter Ring.
 place:
 when:
 credit:
 focus: 50% 50%
-draft: yes
-note: zurueckgestellt beim Ausduennen, 29.11.2026
+draft: no
+
 
 photo: 2026-15
 file: IMG_1445.jpg

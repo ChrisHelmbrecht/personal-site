@@ -796,3 +796,16 @@ credit:
 focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
+
+photo: 2007-59
+file: DSC00630-2.jpg
+size: 1800x1350
+caption_en:
+caption_de:
+alt_en: Three people making hand signs at the camera in a corridor.
+alt_de: Drei Leute machen in einem Gang Handzeichen in die Kamera.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no

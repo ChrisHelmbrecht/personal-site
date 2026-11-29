@@ -266,7 +266,9 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 2006-21
 file: IMG_1700.jpg

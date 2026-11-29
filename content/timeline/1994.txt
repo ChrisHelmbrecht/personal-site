@@ -17,7 +17,7 @@ alt_en: Portrait of a blond young man in sunglasses, snowy mountains behind.
 alt_de: Porträt eines blonden jungen Mannes mit Sonnenbrille, dahinter verschneite Berge.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -30,7 +30,7 @@ alt_en: A snowboarder in the air in front of a rock face.
 alt_de: Ein Snowboarder springt vor einer Felswand durch die Luft.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -56,7 +56,7 @@ alt_en: A snowboarder jumping over a ridge, a wide mountain panorama below.
 alt_de: Ein Snowboarder springt über einen Grat, darunter ein weites Bergpanorama.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -69,7 +69,7 @@ alt_en: A snowboarder high in the air against a blue sky.
 alt_de: Ein Snowboarder hoch in der Luft vor blauem Himmel.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -82,7 +82,7 @@ alt_en: A snowboarder jumping in front of a long mountain range.
 alt_de: Ein Snowboarder springt vor einer langen Bergkette.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -95,7 +95,7 @@ alt_en: A snowboarder sliding across a barrel in the snow.
 alt_de: Ein Snowboarder rutscht über ein Fass im Schnee.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -108,7 +108,7 @@ alt_en: A snowboarder riding a wooden obstacle in the snow.
 alt_de: Ein Snowboarder fährt über ein Holzgerüst im Schnee.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -121,7 +121,7 @@ alt_en: Two young men with drinks in a room, snowboards on the wall behind.
 alt_de: Zwei junge Männer mit Getränken in einem Raum, an der Wand Snowboards.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -160,7 +160,7 @@ alt_en: Two snowboarders with their boards in front of a banner.
 alt_de: Zwei Snowboarder mit ihren Brettern vor einem Banner.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -173,7 +173,7 @@ alt_en: Two men on a mountain road, one giving a thumbs-up.
 alt_de: Zwei Männer auf einer Bergstraße, einer hebt den Daumen.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 
@@ -186,6 +186,6 @@ alt_en: Three people standing with a snowboard on a snowy ridge.
 alt_de: Drei Leute stehen mit einem Snowboard auf einem verschneiten Grat.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no

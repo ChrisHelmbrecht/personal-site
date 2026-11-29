@@ -82,7 +82,7 @@ alt_en: A man in a white helmet with a red rucksack, a mountain cirque behind.
 alt_de: Ein Mann mit weißem Helm und rotem Rucksack, dahinter ein Kar.
 place:
 when:
-credit:
+credit: Daniel Strasser
 focus: 50% 50%
 draft: no
 

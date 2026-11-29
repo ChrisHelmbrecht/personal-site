@@ -45,7 +45,9 @@ place: Spitzingsee
 when: Dezember 1999
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026
+
 
 photo: 1999-04
 file: SPITZINGSEEIMWINTER.jpg
@@ -58,4 +60,5 @@ place: Spitzingsee
 when: November 1999
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: raus auf Chris' Wunsch, 29.11.2026

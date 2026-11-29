@@ -139,7 +139,19 @@
     load(a, turn);
     cnt.textContent = L.count.replace('{a}', i + 1).replace('{n}', n);
     cap.textContent = a.dataset.cap || ''; if (a.dataset.capLang) cap.lang = a.dataset.capLang; else cap.removeAttribute('lang');
-    meta.textContent = [a.dataset.place, a.dataset.when, a.dataset.credit && L.by.replace('{c}', a.dataset.credit)].filter(Boolean).join(' · ');
+    meta.textContent = [a.dataset.place, a.dataset.when].filter(Boolean).join(' · ');
+    if (a.dataset.credit) {                               // the credit, with the photographer's own address where there is one
+      if (meta.textContent) meta.append(' · ');
+      const [before, after] = L.by.split('{c}');
+      meta.append(before);
+      if (a.dataset.creditUrl) {
+        const link = document.createElement('a');
+        link.href = a.dataset.creditUrl; link.target = '_blank'; link.rel = 'noopener';
+        link.textContent = a.dataset.credit;
+        meta.append(link);
+      } else meta.append(a.dataset.credit);
+      meta.append(after);
+    }
     const can = a.dataset.w > w * 1.25;
     bZoom.hidden = !can; img.classList.toggle('can-zoom', can);
 
