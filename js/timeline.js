@@ -4,7 +4,8 @@
    small stack unfolds the first time it is seen, and coming back from an album one lands where one left.
    Album: a photograph opens large in the page's one dialog. It grows from its place on the sheet and goes back
    there. Arrows, keys and a swipe step through the year; nothing moves by itself, and after the last photograph
-   comes a choice, not an exit. The open photograph is in the address (?photo=1997-03): one step back closes it. */
+   comes a choice, not an exit. The open photograph is in the address (?photo=1997-03): one step back closes it.
+   "Full size" is a link to the large file in a new tab, where the browser's own viewer does the moving about. */
 (() => {
   const over = document.getElementById('tl'), album = document.getElementById('tl-album');
   if (!over && !album) return;
@@ -92,7 +93,7 @@
   const $ = id => document.getElementById('lb-' + id), lb = document.getElementById('lb');
   if (!lb || !lb.showModal || !n) return;                 // no dialogs here: the photographs stay plain links to their large files
   const view = $('view'), img = $('img'), msg = $('msg'), end = $('end'), cap = $('cap'), meta = $('meta'), cnt = $('count'), bPrev = $('prev'), bNext = $('next'), bZoom = $('zoom'), bClose = $('close');
-  let i = -1, from = null, pushed = false, act = null, turn = 0, zoomed = false;
+  let i = -1, from = null, pushed = false, act = null, turn = 0;
   const addr = id => { const u = new URL(location.href); if (id) u.searchParams.set('photo', id); else u.searchParams.delete('photo'); return u.pathname + u.search + (id ? '' : u.hash); };
   const fit = a => {                                      // the whole photograph inside the room it has, never larger than it is
     const b = view.getBoundingClientRect(), r = a.dataset.w / a.dataset.h;
@@ -102,14 +103,6 @@
   };
   const size = (w, h) => { img.style.width = w + 'px'; img.style.height = h + 'px'; };
   const settle = () => { if (act) { const a = act; act = null; a.anim.cancel(); a.done(); } };      // one animation at a time; ended at once, the view is open or closed
-  const zoom = on => {
-    zoomed = on; view.classList.toggle('zoom', on);
-    bZoom.setAttribute('aria-pressed', on); bZoom.textContent = on ? L.zoom_out : L.zoom_in;
-    if (i < 0 || i >= n) return;
-    const a = frames[i];
-    if (on) { size(a.dataset.w, a.dataset.h); view.scrollLeft = (a.dataset.w - view.clientWidth) / 2; view.scrollTop = (a.dataset.h - view.clientHeight) / 2; }
-    else size(...fit(a));
-  };
   const load = (a, t) => {                                // the large file; what is on the sheet stands in until it is here
     const big = new Image(), ok = () => { if (t === turn) { img.src = a.href; img.hidden = false; msg.hidden = true; } };
     const no = () => { if (t !== turn) return; img.hidden = true; msg.hidden = false; msg.innerHTML = `<p>${esc(L.failed)}</p><button type="button" data-do="retry">${esc(L.retry)}</button>`; };
@@ -120,13 +113,13 @@
     if (lb.open && (!f || f === document.body || !lb.contains(f) || f.closest('[hidden]'))) (bNext.hidden ? bClose : bNext).focus();
   };
   const show = (k, quiet) => {
-    settle(); zoom(false);
+    settle();
     i = Math.max(0, Math.min(k, n)); turn++;
     const last = i === n, held = document.activeElement;
     end.hidden = !last; msg.hidden = true; img.hidden = last;
     bPrev.hidden = i === 0; bNext.hidden = last;
     if (last) {                                           // after the last photograph: a choice, not an exit
-      cnt.textContent = ''; cap.textContent = ''; meta.textContent = ''; bZoom.hidden = true;
+      cnt.textContent = ''; cap.textContent = ''; meta.textContent = ''; bZoom.hidden = true; bZoom.removeAttribute('href');
       end.innerHTML = `<h2>${esc(L.end.replace('{y}', year))}</h2><button type="button" data-do="again">${esc(L.again)}</button>` +
         (album.dataset.after ? `<a href="${esc(album.dataset.afterHref)}">${esc(L.onward.replace('{y}', album.dataset.after))}</a>` : '') + `<button type="button" data-do="album">${esc(L.album)}</button>`;
       if (held === bNext) end.querySelector('button').focus();
@@ -152,8 +145,8 @@
       } else meta.append(a.dataset.credit);
       meta.append(after);
     }
-    const can = a.dataset.w > w * 1.25;
-    bZoom.hidden = !can; img.classList.toggle('can-zoom', can);
+    const can = a.dataset.w > w * 1.25;                   // only where the file holds more than the view shows
+    bZoom.hidden = !can; if (can) bZoom.href = a.href; else bZoom.removeAttribute('href');
 
     [i + 1, i - 1].forEach(j => { if (frames[j]) new Image().src = frames[j].href; });      // the neighbours, so stepping does not wait. Never the whole year
     if (!quiet) try { history.replaceState(history.state, '', addr(ids[i])); } catch (e) { /* opened as a file */ }
@@ -182,7 +175,7 @@
     const done = () => { lb.classList.remove('closing', 'opening'); lb.close(); };
     if (!byHistory) { try { if (pushed) history.back(); else history.replaceState(null, '', addr('')); } catch (e) { /* opened as a file */ } }
     pushed = false;
-    const anim = moves() && i < n && !zoomed && !img.hidden ? flight(frames[i], true) : null;
+    const anim = moves() && i < n && !img.hidden ? flight(frames[i], true) : null;
     if (!anim) return done();
     lb.classList.add('closing'); act = { anim, done }; anim.onfinish = () => { if (act && act.anim === anim) { act = null; done(); } };
   };
@@ -194,8 +187,6 @@
   const step = d => { if (i + d >= 0 && i + d <= n) show(i + d); };
   bPrev.addEventListener('click', () => step(-1)); bNext.addEventListener('click', () => step(1));
   bClose.addEventListener('click', () => shut());
-  bZoom.addEventListener('click', () => zoom(!zoomed));
-  img.addEventListener('click', () => { if (!bZoom.hidden) zoom(!zoomed); });
   lb.addEventListener('click', e => {
     const b = e.target.closest('[data-do]'); if (!b) return;
     if (b.dataset.do === 'again') { show(0); bNext.focus(); } else if (b.dataset.do === 'album') shut(); else if (b.dataset.do === 'retry') { msg.hidden = true; img.hidden = false; load(frames[i], turn); grip(); }
@@ -211,11 +202,11 @@
   view.addEventListener('pointerup', e => {
     if (e.pointerId !== sid) return;
     const dx = e.clientX - sx, dy = e.clientY - sy; sid = null;
-    if (many || zoomed || (window.visualViewport && visualViewport.scale > 1.05)) return;
+    if (many || (window.visualViewport && visualViewport.scale > 1.05)) return;
     if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.6) step(dx < 0 ? 1 : -1);
   });
   view.addEventListener('pointercancel', () => { sid = null; });
-  addEventListener('resize', () => { if (lb.open && i >= 0 && i < n && !zoomed) { settle(); size(...fit(frames[i])); } });
+  addEventListener('resize', () => { if (lb.open && i >= 0 && i < n) { settle(); size(...fit(frames[i])); } });
 
   album.addEventListener('click', e => {
     const a = e.target.closest('.frame > a'); if (!a || !plain(e)) return;     // with a modifier key the large file opens the browser's way
@@ -229,5 +220,5 @@
   });
   const first = fromAddress();                            // a link to one photograph: it opens over its album
   if (first >= 0) { open(first, null, false); pushed = !!(history.state && history.state.lb); frames[first].scrollIntoView({ block: 'center', behavior: 'instant' }); }
-  window.tlAlbum = { state: () => ({ open: lb.open, i, n, zoomed, pushed, moving: !!act }) };
+  window.tlAlbum = { state: () => ({ open: lb.open, i, n, pushed, moving: !!act }) };
 })();

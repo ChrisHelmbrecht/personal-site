@@ -63,7 +63,7 @@ T = {
             choose='Choose year', years='Years', decade='{d}s', back='Back to timeline', prev_year='Earlier year', next_year='Later year',
             photo='Photo {a} of {n}, {y}', large='Photo {a} of {n}, open large', desc='Timeline: {n} photographs from {y} years. Chris Helmbrecht, DJ, author of Fucking Moskau and brand consultant in Munich.',
             desc_year='{y}: {c}. From the timeline of Chris Helmbrecht.', dialog='Photo, large', close='Close', prev='Previous photo', next='Next photo',
-            zoom_in='Full size', zoom_out='Fit to window', count='{a} / {n}', end='That was {y}.', again='View again', onward='On to {y}', album='Back to the album',
+            full='Full size', full_hint='Full size, opens in a new tab', count='{a} / {n}', end='That was {y}.', again='View again', onward='On to {y}', album='Back to the album',
             notice='Are you in one of these pictures and would rather not be? <a href="mailto:chris@chrishelmbrecht.com">Write to me</a>, best with a copy of the photograph, and I will take you out.',
             failed='This photo did not load.', retry='Try again', by='Photo: {c}', skull='Back to the skull'),
  'de': dict(nav='Timeline', h1='Ein Leben in Bildern.', lead='München, New York, Teneriffa, Moskau und zurück. Die <a href="de/bio.html">Bio</a> erzählt den Weg. Hier sind die Bilder.',
@@ -71,11 +71,11 @@ T = {
             choose='Jahr wählen', years='Jahre', decade='{d}er', back='Zur Timeline', prev_year='Früheres Jahr', next_year='Späteres Jahr',
             photo='Foto {a} von {n}, {y}', large='Foto {a} von {n}, groß öffnen', desc='Timeline: {n} Fotos aus {y} Jahren. Chris Helmbrecht, DJ, Autor von Fucking Moskau und Markenberater in München.',
             desc_year='{y}: {c}. Aus der Timeline von Chris Helmbrecht.', dialog='Foto, groß', close='Schließen', prev='Vorheriges Foto', next='Nächstes Foto',
-            zoom_in='Volle Größe', zoom_out='Ins Fenster einpassen', count='{a} / {n}', end='Das war {y}.', again='Noch einmal ansehen', onward='Weiter zu {y}', album='Zurück zum Album',
+            full='Volle Größe', full_hint='Volle Größe, öffnet in einem neuen Tab', count='{a} / {n}', end='Das war {y}.', again='Noch einmal ansehen', onward='Weiter zu {y}', album='Zurück zum Album',
             notice='Du bist auf einem der Fotos und möchtest das nicht? <a href="mailto:chris@chrishelmbrecht.com">Schreib mir kurz</a>, am besten mit einer Kopie des Fotos, dann nehme ich dich heraus.',
             failed='Dieses Foto konnte nicht geladen werden.', retry='Noch einmal versuchen', by='Foto: {c}', skull='Zurück zum Schädel'),
 }
-JS_LABELS = ('close', 'prev', 'next', 'zoom_in', 'zoom_out', 'count', 'end', 'again', 'onward', 'album', 'failed', 'retry', 'by', 'choose')
+JS_LABELS = ('close', 'prev', 'next', 'full', 'full_hint', 'count', 'end', 'again', 'onward', 'album', 'failed', 'retry', 'by', 'choose')
 
 esc = lambda s: html.escape(str(s), quote=True)
 yes = lambda v: str(v or '').strip().lower() in ('yes', 'true', '1', 'ja')
@@ -322,7 +322,7 @@ def year_page(y, lang):
   </article>
 </main>
 <dialog class="lb" id="lb" aria-label="{t["dialog"]}">
-  <div class="lb-top"><strong>{y["year"]}</strong><span id="lb-count" aria-live="polite"></span><span class="lb-tools"><button id="lb-zoom" type="button" aria-pressed="false" hidden>{t["zoom_in"]}</button><button id="lb-close" type="button">{t["close"]}</button></span></div>
+  <div class="lb-top"><strong>{y["year"]}</strong><span id="lb-count" aria-live="polite"></span><span class="lb-tools"><a id="lb-zoom" target="_blank" rel="noopener" aria-label="{t["full_hint"]}" hidden>{t["full"]}</a><button id="lb-close" type="button">{t["close"]}</button></span></div>
   <div class="lb-view" id="lb-view"><img id="lb-img" alt="" hidden><div class="lb-msg" id="lb-msg" hidden></div><div class="lb-end" id="lb-end" hidden></div></div>
   <button class="lb-arrow" id="lb-prev" type="button" aria-label="{t["prev"]}"><span aria-hidden="true">←</span></button>
   <button class="lb-arrow" id="lb-next" type="button" aria-label="{t["next"]}"><span aria-hidden="true">→</span></button>

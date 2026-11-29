@@ -163,16 +163,12 @@ html.lb-open body { padding-right: var(--sb, 0px); }      /* the scrollbar's wid
 .lb-top { grid-area: top; display: flex; align-items: center; gap: 18px; font: 500 .72rem/1 var(--mono); letter-spacing: .16em; }
 .lb-top strong { font: italic 600 2.1rem/1 var(--display); letter-spacing: 0; }
 .lb-tools { margin-left: auto; display: flex; gap: 10px; }
-.lb button, .lb-end a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; font: 500 .7rem/1 var(--mono); letter-spacing: .15em; text-transform: uppercase; text-decoration: none; color: var(--card); background: none; border: 1.5px solid var(--card); border-radius: 999px; cursor: pointer; touch-action: manipulation; }
-.lb button:hover, .lb-end a:hover { background: var(--card); color: var(--ink-deep); }
+.lb button, .lb-tools a, .lb-end a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; font: 500 .7rem/1 var(--mono); letter-spacing: .15em; text-transform: uppercase; text-decoration: none; color: var(--card); background: none; border: 1.5px solid var(--card); border-radius: 999px; cursor: pointer; touch-action: manipulation; }
+.lb button:hover, .lb-tools a:hover, .lb-end a:hover { background: var(--card); color: var(--ink-deep); }
 .lb :focus-visible { outline: 2px solid var(--card); outline-offset: 3px; }
-.lb button[aria-pressed="true"] { background: var(--card); color: var(--ink-deep); }
 .lb-view { grid-area: view; position: relative; min-width: 0; min-height: 0; display: grid; place-items: center; overflow: hidden; touch-action: pan-y pinch-zoom; }
 .lb.opening .lb-view, .lb.closing .lb-view { overflow: visible; }
 #lb-img { display: block; max-width: none; border-radius: 2px; background: rgba(230, 232, 229, .07); }
-#lb-img.can-zoom { cursor: zoom-in; }
-.lb-view.zoom { display: block; overflow: auto; touch-action: auto; overscroll-behavior: contain; }
-.lb-view.zoom #lb-img { margin: 0 auto; cursor: zoom-out; }
 .lb .lb-arrow { align-self: center; width: 48px; height: 48px; padding: 0; border-radius: 50%; font-size: 1rem; letter-spacing: 0; }
 #lb-prev { grid-area: prev; } #lb-next { grid-area: next; }
 .lb-foot { grid-area: foot; min-height: 3.4em; text-align: center; }
@@ -190,12 +186,12 @@ html.lb-open body { padding-right: var(--sb, 0px); }      /* the scrollbar's wid
   .lb[open] { grid-template: "top top" auto "view view" minmax(0, 1fr) "foot foot" auto "prev next" auto / 1fr 1fr; gap: 10px; }
   #lb-prev { justify-self: start; } #lb-next { justify-self: end; }
   .lb-top strong { font-size: 1.7rem; }
-  .lb button { padding: 0 14px; }
+  .lb button, .lb-tools a { padding: 0 14px; }
 }
 @media (max-height: 520px) and (orientation: landscape) {
   .lb[open] { gap: 6px 10px; padding-block: calc(8px + env(safe-area-inset-top, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)); }
   .lb-foot { min-height: 0; } #lb-cap { max-height: 2.8em; font-size: 1rem; }
-  .lb button { min-height: 40px; } .lb-top strong { font-size: 1.5rem; }
+  .lb button, .lb-tools a { min-height: 40px; } .lb-top strong { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .yr-lead, .yr-pre, .frame a, .yr-open::after { transition: none; }
