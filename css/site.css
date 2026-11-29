@@ -386,6 +386,19 @@ html.rest .bloom, html.rest .heli, html.rest .carrier img { animation-play-state
 .flight { cursor: pointer; z-index: 3; -webkit-tap-highlight-color: transparent; background: none; border: 0; padding: 0; font: inherit; color: inherit; -webkit-appearance: none; appearance: none; }
 /* what is hidden in the engravings can be reached by every means, and is still hidden: buttons without a face */
 .secret { position: absolute; inset: 0; z-index: 2; display: block; background: none; border: 0; padding: 0; cursor: default; -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+/* Saint Basil's as a door (js/bio.js): the three large domes open like doors, each as two leaves cut from the plate, and the dark
+   behind them grows over the page before it changes to "After hours". The leaves lie unseen on their domes until then */
+.dome { position: absolute; z-index: 1; visibility: hidden; pointer-events: none; perspective: 340px; }
+.dome i { position: absolute; top: 0; height: 100%; }
+.dome .in { background: #0d1b46; opacity: 0; transition: opacity .14s linear var(--d, 0s); }
+.dome .leaf { transform-origin: 0 50%; transition: transform .64s cubic-bezier(.45, 0, .2, 1) var(--d, 0s), filter .64s linear var(--d, 0s); }
+.dome .leaf.r { transform-origin: 100% 50%; }
+.live.opening .dome { visibility: visible; }
+.live.opening .dome .in { opacity: 1; }
+.live.opening .dome .leaf.l { transform: rotateY(-78deg); filter: brightness(.7); }
+.live.opening .dome .leaf.r { transform: rotateY(78deg); filter: brightness(.7); }
+.flood { position: fixed; z-index: 60; border-radius: 50%; background: #0d1b46; opacity: 0; transform: scale(.02); pointer-events: none; transition: transform .7s cubic-bezier(.6, 0, .9, .45), opacity .1s linear; }
+.flood.on { opacity: 1; transform: none; }
 .flight:focus-visible, .secret:focus-visible, .leg .find:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
 /* the invitation the helicopter leaves behind, and the small messages while something hidden loads or fails */
 .invite { position: absolute; left: 0; bottom: 3%; z-index: 4; margin: 0; max-width: 56%; opacity: 0; transform: translate3d(0, 6px, 0); transition: opacity .7s ease, transform .7s ease; }
