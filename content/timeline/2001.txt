@@ -14,13 +14,13 @@ title_de: 11. September
 text_en:
 text_de:
 
-photo: 2001-15
-file: NewImages20614.jpg
+photo: 2001-14
+file: NewImages20580.jpg
 size: 1181x1800
 caption_en:
 caption_de:
-alt_en: Both towers of the World Trade Center burning, the gashes in the facades clearly visible.
-alt_de: Beide Türme des World Trade Center brennen, die Einschläge in den Fassaden sind deutlich zu sehen.
+alt_en: Both towers of the World Trade Center burning, the point of impact in the north tower clearly visible.
+alt_de: Beide Türme des World Trade Center brennen, die Einschlagstelle im Nordturm ist deutlich zu sehen.
 place: New York
 when: 11. September 2001
 credit:
@@ -40,6 +40,19 @@ credit:
 focus: 50% 50%
 draft: no
 
+photo: 2001-16
+file: NewImages21154.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: A broad plume of smoke drifting from the burning towers across the skyline of lower Manhattan.
+alt_de: Eine breite Rauchfahne zieht von den brennenden Türmen über die Skyline von Lower Manhattan.
+place: New York
+when: 11. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
 photo: 2001-01
 file: DSC_0173-4.jpg
 size: 1800x1180
@@ -49,19 +62,6 @@ alt_en:
 alt_de:
 place:
 when:
-credit:
-focus: 50% 50%
-draft: no
-
-photo: 2001-12
-file: DSC_0187.jpg
-size: 1800x1181
-caption_en:
-caption_de:
-alt_en: A broad plume of smoke drifting from the burning towers of the World Trade Center across the skyline of lower Manhattan.
-alt_de: Eine breite Rauchfahne zieht von den brennenden Türmen des World Trade Center über die Skyline von Lower Manhattan.
-place: New York
-when: 11. September 2001
 credit:
 focus: 50% 50%
 draft: no
@@ -79,13 +79,26 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-16
-file: NewImages21154.jpg
+photo: 2001-15
+file: NewImages20614.jpg
+size: 1181x1800
+caption_en:
+caption_de:
+alt_en: A towering cloud of dust rising above the buildings where the World Trade Center stood.
+alt_de: Eine mächtige Staubwolke steigt über den Häusern auf, wo das World Trade Center stand.
+place: New York
+when: 11. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-12
+file: DSC_0187.jpg
 size: 1800x1181
 caption_en:
 caption_de:
-alt_en: A towering cloud of dust rising where the World Trade Center stood.
-alt_de: Eine mächtige Staubwolke steigt dort auf, wo das World Trade Center stand.
+alt_en: A cloud of dust and smoke rolling over the buildings of lower Manhattan, one tower still standing out of it.
+alt_de: Eine Staub- und Rauchwolke wälzt sich über die Häuser von Lower Manhattan, ein Turm ragt noch heraus.
 place: New York
 when: 11. September 2001
 credit:
@@ -101,19 +114,6 @@ alt_en:
 alt_de:
 place:
 when:
-credit:
-focus: 50% 50%
-draft: no
-
-photo: 2001-14
-file: NewImages20580.jpg
-size: 1181x1800
-caption_en:
-caption_de:
-alt_en: A white cloud of dust covering the skyline of lower Manhattan after the collapse.
-alt_de: Eine weiße Staubwolke legt sich nach dem Einsturz über die Skyline von Lower Manhattan.
-place: New York
-when: 11. September 2001
 credit:
 focus: 50% 50%
 draft: no
