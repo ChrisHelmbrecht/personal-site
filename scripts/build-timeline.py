@@ -265,8 +265,8 @@ def overview(lang):
     <div class="tl-body">
       {picker(lang)}
       <ol class="tl-years">{lis}</ol>
-      <p class="tag tl-notice">{t["notice"]}</p>
     </div>
+    <p class="tag tl-notice">{t["notice"]}</p>
   </article>
 </main>'''
     path = home(lang)
