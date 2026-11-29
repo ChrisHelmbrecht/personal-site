@@ -14,7 +14,7 @@ title_de: 11. September
 text_en:
 text_de:
 
-photo: 2001-14
+photo: 2001-01
 file: NewImages20580.jpg
 size: 1181x1800
 caption_en:
@@ -27,7 +27,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-13
+photo: 2001-02
 file: NewImages20573.jpg
 size: 1800x1181
 caption_en:
@@ -40,7 +40,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-16
+photo: 2001-03
 file: NewImages21154.jpg
 size: 1800x1181
 caption_en:
@@ -53,7 +53,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-01
+photo: 2001-04
 file: DSC_0173-4.jpg
 size: 1800x1180
 caption_en:
@@ -66,7 +66,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-02
+photo: 2001-05
 file: DSC_0192-6.jpg
 size: 1800x1179
 caption_en:
@@ -79,7 +79,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-15
+photo: 2001-06
 file: NewImages20614.jpg
 size: 1181x1800
 caption_en:
@@ -92,7 +92,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-12
+photo: 2001-07
 file: DSC_0187.jpg
 size: 1800x1181
 caption_en:
@@ -105,7 +105,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-03
+photo: 2001-08
 file: DSC_0213-2.jpg
 size: 1800x1180
 caption_en:
@@ -118,7 +118,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-06
+photo: 2001-09
 file: Timeline_80_02.jpg
 size: 1800x715
 caption_en:
@@ -131,7 +131,7 @@ credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
-photo: 2001-07
+photo: 2001-10
 file: Timeline_80_03.jpg
 size: 1800x735
 caption_en:
@@ -150,7 +150,7 @@ title_de: Die Tage danach
 text_en:
 text_de:
 
-photo: 2001-04
+photo: 2001-11
 file: NEWIMAGES23121.jpg
 size: 1800x1180
 caption_en:
@@ -163,7 +163,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-05
+photo: 2001-12
 file: Timeline_4_05.jpg
 size: 1800x1215
 caption_en:
@@ -176,7 +176,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-09
+photo: 2001-13
 file: NewImages22967.jpg
 size: 1800x1181
 caption_en:
@@ -189,7 +189,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-08
+photo: 2001-14
 file: NewImages22948.jpg
 size: 1800x1181
 caption_en:
@@ -202,7 +202,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-10
+photo: 2001-15
 file: NewImages23004.jpg
 size: 1800x1181
 caption_en:
@@ -215,7 +215,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-11
+photo: 2001-16
 file: NewImages23005.jpg
 size: 1181x1800
 caption_en:

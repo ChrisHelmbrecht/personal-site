@@ -99,7 +99,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-08
+photo: 2002-15
 file: Timeline_88_03.jpg
 size: 1165x1800
 caption_en:
@@ -114,7 +114,7 @@ draft: yes
 note: raus auf Chris' Wunsch, 29.11.2026
 
 
-photo: 2002-09
+photo: 2002-08
 file: Timeline_89_01.jpg
 size: 1800x1197
 caption_en:
@@ -127,7 +127,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-10
+photo: 2002-09
 file: Timeline_90_02.jpg
 size: 1800x1242
 caption_en:
@@ -140,7 +140,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-11
+photo: 2002-10
 file: Timeline_90_03.jpg
 size: 1183x1800
 caption_en:
@@ -153,7 +153,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-12
+photo: 2002-11
 file: Timeline_91_03.jpg
 size: 1800x1185
 caption_en:
@@ -166,7 +166,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-13
+photo: 2002-12
 file: Timeline_95_01.jpg
 size: 1800x1197
 caption_en:
@@ -179,7 +179,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-14
+photo: 2002-13
 file: 4ac4528d-e0d2-462b-bb6d-4a627f08429e.jpg
 size: 1800x1350
 caption_en:
@@ -192,7 +192,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2002-15
+photo: 2002-14
 file: IMGP7868_1.jpg
 size: 1800x1352
 caption_en:

@@ -255,7 +255,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-20
+photo: 2006-29
 file: IMG_1563.jpg
 size: 1350x1800
 caption_en:
@@ -270,7 +270,7 @@ draft: yes
 note: raus auf Chris' Wunsch, 29.11.2026
 
 
-photo: 2006-21
+photo: 2006-20
 file: IMG_1700.jpg
 size: 1800x1350
 caption_en:
@@ -283,7 +283,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-22
+photo: 2006-21
 file: IMGP6233.jpg
 size: 1800x1350
 caption_en:
@@ -296,7 +296,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-23
+photo: 2006-22
 file: IMGP6300.jpg
 size: 1800x1350
 caption_en:
@@ -309,7 +309,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-24
+photo: 2006-23
 file: IMGP6316.jpg
 size: 1800x1350
 caption_en:
@@ -322,7 +322,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-25
+photo: 2006-24
 file: IMGP6564.jpg
 size: 1800x1350
 caption_en:
@@ -335,7 +335,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-26
+photo: 2006-25
 file: IMGP6599.jpg
 size: 1800x1350
 caption_en:
@@ -348,7 +348,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-27
+photo: 2006-30
 file: Moskau WE 21.10.2006 001.jpg
 size: 1800x1350
 caption_en:
@@ -362,7 +362,7 @@ focus: 50% 50%
 draft: yes
 note: held back until Chris decides
 
-photo: 2006-28
+photo: 2006-26
 file: PICT0006-8.jpg
 size: 1800x1350
 caption_en:
@@ -375,7 +375,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-29
+photo: 2006-27
 file: SoccerRedHook_PortmannF0286-3.jpg
 size: 1200x1800
 caption_en:
@@ -388,7 +388,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2006-30
+photo: 2006-31
 file: #420d863a6653
 size: 1800x1350
 caption_en:
@@ -402,7 +402,7 @@ focus: 50% 50%
 draft: yes
 note: the same picture is in this year already
 
-photo: 2006-31
+photo: 2006-28
 file: IMG_0369-2.jpg
 size: 1800x1350
 caption_en:

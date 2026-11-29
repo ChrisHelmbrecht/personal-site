@@ -8,7 +8,7 @@ lead:
 previews:
 draft: no
 
-photo: 1986-01
+photo: 1986-04
 file: Timeline_26_02.jpg
 size: 1800x1252
 caption_en:
@@ -22,7 +22,7 @@ focus: 50% 50%
 draft: yes
 note: held back: a document with personal data
 
-photo: 1986-02
+photo: 1986-01
 file: Timeline_28_05.jpg
 size: 1208x1800
 caption_en:
@@ -35,7 +35,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 1986-03
+photo: 1986-02
 file: Timeline_29_05.jpg
 size: 1800x1331
 caption_en:
@@ -48,7 +48,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 1986-04
+photo: 1986-03
 file: Timeline_100_03.jpg
 size: 1800x1500
 caption_en:

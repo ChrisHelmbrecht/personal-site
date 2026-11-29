@@ -73,7 +73,7 @@ credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
-photo: 2026-06
+photo: 2026-23
 file: 2N6A9365.jpg
 size: 1441x1800
 caption_en:
@@ -87,7 +87,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-07
+photo: 2026-06
 file: 2N6A9668.jpg
 size: 1800x1350
 caption_en:
@@ -100,7 +100,7 @@ credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
-photo: 2026-08
+photo: 2026-07
 file: 2N6A9999.jpg
 size: 1800x1200
 caption_en:
@@ -113,7 +113,7 @@ credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
-photo: 2026-09
+photo: 2026-24
 file: A99BEAB8-BFF3-4D06-8BF0-7A51C1D29134.jpg
 size: 1012x1800
 caption_en:
@@ -127,7 +127,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-10
+photo: 2026-08
 file: C9B5C2F6-6D1C-474E-988B-41BCE6304B99.jpg
 size: 1012x1800
 caption_en:
@@ -140,7 +140,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-11
+photo: 2026-25
 file: DSC02037.jpg
 size: 1800x1350
 caption_en:
@@ -154,7 +154,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-12
+photo: 2026-26
 file: F31CC73D-26D0-4E31-A4BF-A0DA2F1E8D06.jpg
 size: 1012x1800
 caption_en:
@@ -168,7 +168,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-13
+photo: 2026-27
 file: IMG_0636.jpg
 size: 1350x1800
 caption_en:
@@ -183,7 +183,7 @@ draft: yes
 note: raus auf Chris' Wunsch, 29.11.2026
 
 
-photo: 2026-14
+photo: 2026-09
 file: IMG_0646.jpg
 size: 1350x1800
 caption_en:
@@ -197,7 +197,7 @@ focus: 50% 50%
 draft: no
 
 
-photo: 2026-15
+photo: 2026-10
 file: IMG_1445.jpg
 size: 1350x1800
 caption_en:
@@ -210,7 +210,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-16
+photo: 2026-11
 file: IMG_1638.jpg
 size: 1350x1800
 caption_en:
@@ -223,7 +223,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-17
+photo: 2026-12
 file: IMG_1877.jpg
 size: 1350x1800
 caption_en:
@@ -236,7 +236,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-18
+photo: 2026-13
 file: IMG_3025.jpg
 size: 1350x1800
 caption_en:
@@ -249,7 +249,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-19
+photo: 2026-14
 file: IMG_5300.jpg
 size: 1800x1350
 caption_en:
@@ -262,7 +262,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-20
+photo: 2026-15
 file: IMG_5333.jpg
 size: 1350x1800
 caption_en:
@@ -275,7 +275,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-21
+photo: 2026-28
 file: IMG_5385.jpg
 size: 1350x1800
 caption_en:
@@ -289,7 +289,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-22
+photo: 2026-29
 file: IMG_5736.jpg
 size: 1350x1800
 caption_en:
@@ -303,7 +303,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-23
+photo: 2026-16
 file: IMG_7354.jpg
 size: 1350x1800
 caption_en:
@@ -316,7 +316,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-24
+photo: 2026-17
 file: IMG_7521.jpg
 size: 1350x1800
 caption_en:
@@ -329,7 +329,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-25
+photo: 2026-18
 file: IMG_8004.jpg
 size: 1350x1800
 caption_en:
@@ -342,7 +342,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-26
+photo: 2026-30
 file: IMG_8294.jpg
 size: 1350x1800
 caption_en:
@@ -356,7 +356,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-27
+photo: 2026-19
 file: IMG_8313.jpg
 size: 1350x1800
 caption_en:
@@ -369,7 +369,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-28
+photo: 2026-20
 file: IMG_8329.jpg
 size: 1350x1800
 caption_en:
@@ -382,7 +382,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-29
+photo: 2026-31
 file: IMG_8350.jpg
 size: 1350x1800
 caption_en:
@@ -396,7 +396,7 @@ focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
 
-photo: 2026-30
+photo: 2026-21
 file: IMG_8382.jpg
 size: 1350x1800
 caption_en:
@@ -409,7 +409,7 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2026-31
+photo: 2026-22
 file: photo-20389_singular_display_fullPicture.jpg
 size: 1350x1800
 caption_en:
