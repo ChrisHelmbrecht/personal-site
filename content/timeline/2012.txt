@@ -13,8 +13,8 @@ file: 1982083_10203418183609161_6959876554815641128_n.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple lying side by side on a sun lounger.
+alt_de: Ein Paar liegt nebeneinander auf einer Liege.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 10152031519100187.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at a wall, a city with a dome behind him.
+alt_de: Ein Mann an einer Mauer, dahinter eine Stadt mit Kuppel.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: DSC00147-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing with a dog at a tree stump in a wood.
+alt_de: Ein Mann steht mit einem Hund an einem Baumstumpf im Wald.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: DSC00224-4.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a summit sign in the mountains.
+alt_de: Zwei Männer an einem Gipfelschild in den Bergen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: DSC00449.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses in a lane lined with red houses.
+alt_de: Ein Mann mit Sonnenbrille in einer Gasse mit roten Häusern.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: DSC02100.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together at a party.
+alt_de: Ein Paar dicht beieinander auf einer Party.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: DSC02109.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man giving a thumbs-up in front of a backdrop covered with logos.
+alt_de: Ein Mann hebt vor einer Fotowand mit Logos den Daumen.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: DSC02131.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ in a cap and headphones at the decks in a bar.
+alt_de: Ein DJ mit Cap und Kopfhörern am Pult in einer Bar.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: DSC02331-2.jpg
 size: 1800x1400
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman at a party, guests behind them.
+alt_de: Ein Mann und eine Frau auf einer Party, dahinter Gäste.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: DSC02331.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing couple at a party.
+alt_de: Ein lachendes Paar auf einer Party.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: DSC02780.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman in a red dress close together.
+alt_de: Ein Mann und eine Frau im roten Kleid dicht nebeneinander.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: DSC02993-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in the cockpit of a helicopter.
+alt_de: Ein Mann sitzt im Cockpit eines Hubschraubers.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: DSC03221-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a hooded jacket above a city at sunset.
+alt_de: Ein Mann in Kapuzenjacke über einer Stadt im Abendrot.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: DSC03324-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man having breakfast at a table by a balcony door.
+alt_de: Ein Mann frühstückt an einem Tisch vor einer Balkontür.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: GOPR0300.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in a narrow, bright space looking at the camera.
+alt_de: Ein Mann sitzt in einem engen, hellen Raum und blickt in die Kamera.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: GOPR3208.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying with a dog in the boot of a car.
+alt_de: Ein Mann liegt mit einem Hund im Kofferraum eines Autos.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: GOPR3560-4.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man asleep with a dog on a sofa.
+alt_de: Ein Mann schläft mit einem Hund auf einem Sofa.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: GOPR5428-4.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying beneath a climbing wall with coloured holds.
+alt_de: Ein Mann liegt unter einer Kletterwand mit bunten Griffen.
 place:
 when:
 credit:
@@ -247,8 +247,8 @@ file: Howwemet.jpg
 size: 1800x972
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A small child touching a man's face, a lake behind them.
+alt_de: Ein kleines Kind fasst einem Mann ins Gesicht, dahinter ein See.
 place:
 when:
 credit:
@@ -260,8 +260,8 @@ file: IMG_3356-3.jpg
 size: 1800x1345
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing in a hall beside a helicopter.
+alt_de: Ein Mann steht in einer Halle neben einem Hubschrauber.
 place:
 when:
 credit:
@@ -273,8 +273,8 @@ file: IMG_3553-3.jpg
 size: 1800x1345
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting at the window of a moving train.
+alt_de: Ein Mann sitzt am Fenster eines fahrenden Zuges.
 place:
 when:
 credit:
@@ -286,8 +286,8 @@ file: IMG_8294.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting at a table in a backyard.
+alt_de: Zwei Männer sitzen an einem Tisch in einem Hinterhof.
 place:
 when:
 credit:
@@ -299,8 +299,8 @@ file: Megafon_Ya_Vernus.mp4_snapshot_09.35.000-2.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A child looking out of a car window.
+alt_de: Ein Kind schaut aus dem Fenster eines Autos.
 place:
 when:
 credit:
@@ -312,8 +312,8 @@ file: Tapas Yummy.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting by a busy street in the evening.
+alt_de: Ein Mann sitzt abends an einer belebten Straße.
 place:
 when:
 credit:
@@ -325,8 +325,8 @@ file: vcm_s_kf_repr_832x624-3054.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses lying in a hammock.
+alt_de: Ein Mann mit Sonnenbrille liegt in einer Hängematte.
 place:
 when:
 credit:
@@ -338,8 +338,8 @@ file: vcm_s_kf_repr_832x624-3074.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting on a bench in front of a wide alpine landscape.
+alt_de: Zwei Männer sitzen auf einer Bank vor einer weiten Almlandschaft.
 place:
 when:
 credit:
@@ -351,8 +351,8 @@ file: vcm_s_kf_repr_882x588-2166.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a suit sitting at a bar.
+alt_de: Ein Mann im Anzug sitzt an einer Bar.
 place:
 when:
 credit:
@@ -364,8 +364,8 @@ file: vcm_s_kf_repr_882x588-2170.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four people standing together in front of a van.
+alt_de: Vier Leute stehen vor einem Transporter beieinander.
 place:
 when:
 credit:
@@ -377,8 +377,8 @@ file: IMG_4441!.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en: Three people with drinks in a bar, one of them giving a double thumbs-up to the camera.
-alt_de: Drei Leute mit Drinks in einer Bar, einer zeigt zwei Daumen hoch in die Kamera.
+alt_en: Three people with drinks in a bar, one giving a thumbs-up.
+alt_de: Drei Leute mit Drinks in einer Bar, einer hebt den Daumen.
 place:
 when:
 credit:

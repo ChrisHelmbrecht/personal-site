@@ -13,8 +13,8 @@ file: 2004-07-11 040-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men posing close to the camera in a room.
+alt_de: Zwei Männer posieren dicht vor der Kamera in einem Raum.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 2004-07-21 132.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man turning to the camera at a table in a café.
+alt_de: Ein Mann dreht sich an einem Tisch in einem Café zur Kamera um.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 2004-08-28 022.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bare-chested man on a beach, people in the water behind him.
+alt_de: Ein Mann mit nacktem Oberkörper am Strand, hinter ihm Leute im Wasser.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Flo_Chris.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men playfully shouting into each other's faces.
+alt_de: Zwei Männer brüllen sich im Spaß ins Gesicht.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMAG0056-4.jpg
 size: 1800x1204
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A shelf full of records, a yellow sign reading Records beside it.
+alt_de: Ein Regal voller Schallplatten, daneben ein gelbes Schild mit der Aufschrift Records.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMAG0089-2.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in a white T-shirt looking into the camera in a room.
+alt_de: Ein junger Mann im weißen T-Shirt blickt in einem Zimmer in die Kamera.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMGP0802-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man making a hand sign, people sitting behind him.
+alt_de: Ein Mann macht ein Handzeichen, hinter ihm sitzen Leute.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMGP2265.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple in winter hats on a street.
+alt_de: Ein Paar mit Wintermützen auf einer Straße.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMGP2393.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A drummer playing in a club.
+alt_de: Ein Schlagzeuger spielt in einem Club.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMGP2463.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flat cap on a New York street, the Empire State Building behind.
+alt_de: Ein Mann mit Schiebermütze auf einer New Yorker Straße, dahinter das Empire State Building.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: IMGP2510.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People pressed together at a party, one making a sign at the camera.
+alt_de: Leute drängen sich auf einer Party, einer macht ein Zeichen in die Kamera.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMGP2692.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowy road at night under orange street lamps.
+alt_de: Eine verschneite Straße bei Nacht unter orangefarbenen Laternen.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Chris_DJChorme.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men close together at a party in warm light.
+alt_de: Zwei Männer dicht beieinander auf einer Party in warmem Licht.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMGP2409.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on a leather sofa, looking to one side.
+alt_de: Ein Mann sitzt auf einem Ledersofa und schaut zur Seite.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMGP2471.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with glasses in hand, one pointing at the camera.
+alt_de: Zwei Männer mit Gläsern, einer zeigt in die Kamera.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: IMGP3048.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a black cap and hooded top against a plain wall.
+alt_de: Ein Mann mit schwarzer Mütze und Kapuzenpulli vor einer schlichten Wand.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: IMGP3844.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People at a table under a string of fairy lights.
+alt_de: Leute an einem Tisch unter einer Lichterkette.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: ispo party July 3rd 083-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in red light at a party.
+alt_de: Zwei Männer in rotem Licht auf einer Party.
 place:
 when:
 credit:

@@ -13,8 +13,8 @@ file: 0AF42607-44E7-4266-82CE-A44E8819D432.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ with headphones round his neck in violet light.
+alt_de: Ein DJ mit Kopfhörern um den Hals in violettem Licht.
 place:
 when:
 credit:
@@ -54,8 +54,8 @@ file: 55D0E395-D1F8-4EFD-ADF9-B4942B18104E.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap in front of a high concrete wall.
+alt_de: Ein Mann mit Cap vor einer hohen Betonwand.
 place:
 when:
 credit:
@@ -67,8 +67,8 @@ file: 94E42F4D-11EE-47ED-B4E8-85C00B8C7A94.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in an orange beanie on a street in front of a pale building.
+alt_de: Ein Mann mit oranger Mütze auf einer Straße vor einem hellen Haus.
 place:
 when:
 credit:
@@ -94,8 +94,8 @@ file: 2696C263-0282-4292-A12B-A403E189FADC.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a Berlin cap indoors.
+alt_de: Ein Mann mit Berlin-Cap in einem Innenraum.
 place:
 when:
 credit:
@@ -107,8 +107,8 @@ file: 11666189_1628989597342081_4850674653107645180_n.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people posing in a club.
+alt_de: Drei Leute posieren in einem Club.
 place:
 when:
 credit:
@@ -120,8 +120,8 @@ file: 11692687_850556665018374_739936440396468262_n.jpg
 size: 1800x1197
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with headphones giving a thumbs-up behind the decks.
+alt_de: Ein Mann mit Kopfhörern hebt hinter dem Pult den Daumen.
 place:
 when:
 credit:
@@ -133,8 +133,8 @@ file: A52377A6-6EB1-4BEE-90D2-971D33C0840B.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in an orange beanie and a fox terrier in autumn woods.
+alt_de: Ein Mann mit oranger Mütze und ein Foxterrier im herbstlichen Wald.
 place:
 when:
 credit:
@@ -146,8 +146,8 @@ file: ABA95ECB-7629-4F75-BDDC-CBC26C8DA0A4.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding up a litre of wheat beer to the camera.
+alt_de: Ein Mann hält eine Maß Weißbier in die Kamera.
 place:
 when:
 credit:
@@ -159,8 +159,8 @@ file: April_03__2017_at_0542PM_-_Nightparty_-.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in evening dress with a certificate against a black background.
+alt_de: Eine Gruppe in festlicher Kleidung mit einer Urkunde vor schwarzem Hintergrund.
 place:
 when:
 credit:
@@ -172,8 +172,8 @@ file: DSC_8858.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks in blue and red light.
+alt_de: Ein DJ am Pult in blauem und rotem Licht.
 place:
 when:
 credit:
@@ -199,8 +199,8 @@ file: EEC98994-1842-432D-9147-7C1060BE5B3A.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting at the wheel of an orange vintage car.
+alt_de: Ein Mann sitzt am Steuer eines orangefarbenen Oldtimers.
 place:
 when:
 credit:
@@ -226,8 +226,8 @@ file: IMG_0663.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man writing on a whiteboard covered with notes.
+alt_de: Ein Mann schreibt an ein Whiteboard mit Notizen.
 place:
 when:
 credit:
@@ -253,8 +253,8 @@ file: IMG_1558.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding up a booklet and giving a thumbs-up.
+alt_de: Ein Mann zeigt ein Heft in die Kamera und hebt den Daumen.
 place:
 when:
 credit:
@@ -308,8 +308,8 @@ file: IMG_3965.jpg
 size: 1352x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap in a bar lit in red, guests behind him.
+alt_de: Ein Mann mit Cap in einer rot beleuchteten Bar, dahinter Gäste.
 place:
 when:
 credit:
@@ -335,8 +335,8 @@ file: IMG_4611.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A camera crew filming two people in a room with a brick wall.
+alt_de: Ein Kamerateam filmt zwei Leute in einem Raum mit Backsteinwand.
 place:
 when:
 credit:
@@ -348,8 +348,8 @@ file: IMG_4662 (2).jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men raising their beers in a pub.
+alt_de: Drei Männer stoßen in einem Lokal mit Bier an.
 place:
 when:
 credit:
@@ -361,8 +361,8 @@ file: IMG_4727-2.jpg
 size: 1800x1354
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four people close together in red light.
+alt_de: Vier Leute dicht beieinander in rotem Licht.
 place:
 when:
 credit:
@@ -388,8 +388,8 @@ file: IMG_5361.jpg
 size: 1800x1354
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people sitting side by side in a pub.
+alt_de: Zwei Leute sitzen nebeneinander in einem Lokal.
 place:
 when:
 credit:
@@ -415,8 +415,8 @@ file: IMG_8112.jpg
 size: 1354x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap in front of the bonnet of a dark limousine.
+alt_de: Ein Mann mit Cap vor der Kühlerhaube einer dunklen Limousine.
 place:
 when:
 credit:
@@ -470,8 +470,8 @@ file: IMG_8953 (2).jpg
 size: 1354x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in the auditorium of an ornate theatre.
+alt_de: Ein Mann im Zuschauerraum eines prunkvollen Theaters.
 place:
 when:
 credit:
@@ -511,8 +511,8 @@ file: N24WeltNov2019.jpg
 size: 1800x1009
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A news item with the caption Chris Helmbrecht, DJ in Moscow.
+alt_de: Ein Nachrichtenbeitrag mit der Einblendung Chris Helmbrecht, DJ in Moskau.
 place:
 when:
 credit:
@@ -524,8 +524,8 @@ file: September_28__2016_at_1018PM_-_Suzuran_-.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a man in a dark club.
+alt_de: Schwarzweiß: ein Mann in einem dunklen Club.
 place:
 when:
 credit:

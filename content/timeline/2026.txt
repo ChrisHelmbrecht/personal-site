@@ -13,8 +13,8 @@ file: 0e4b06be-b8d7-4d70-b671-7a183259b3fe.jpg
 size: 1013x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in traditional dress at a funfair.
+alt_de: Zwei Männer in Tracht auf einem Volksfest.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 2b45f34b-dedf-412a-a58d-90318343e37a.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a laid table with a fondue.
+alt_de: Zwei Männer an einem gedeckten Tisch mit Fondue.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 2N6A0048.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People in front of a screen showing a presentation for a chocolate brand.
+alt_de: Leute vor einer Leinwand mit einer Präsentation, darauf eine Schokoladenmarke.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: 2N6A9345.jpg
 size: 1440x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man speaking at a lectern in front of an audience.
+alt_de: Ein Mann spricht an einem Stehpult vor Publikum.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: 2N6A9346.jpg
 size: 1440x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at a lectern in front of a wall with lettering.
+alt_de: Ein Mann am Rednerpult vor einer Wand mit Schriftzug.
 place:
 when:
 credit:
@@ -92,8 +92,8 @@ file: 2N6A9668.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people talking at a trade fair.
+alt_de: Drei Leute im Gespräch auf einer Messe.
 place:
 when:
 credit:
@@ -105,8 +105,8 @@ file: 2N6A9999.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man speaking into a microphone at a meeting, listeners around him.
+alt_de: Ein Mann spricht in einer Sitzung ins Mikrofon, um ihn herum Zuhörer.
 place:
 when:
 credit:
@@ -132,8 +132,8 @@ file: C9B5C2F6-6D1C-474E-988B-41BCE6304B99.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men toasting with litre beer mugs.
+alt_de: Zwei Männer stoßen mit Maßkrügen an.
 place:
 when:
 credit:
@@ -173,8 +173,8 @@ file: IMG_0636.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together, the woman smiling at the camera.
+alt_de: Ein Paar dicht nebeneinander, die Frau lächelt in die Kamera.
 place:
 when:
 credit:
@@ -200,8 +200,8 @@ file: IMG_1445.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap by a river, colourful houses and mountains behind.
+alt_de: Ein Mann mit Cap an einem Fluss, dahinter bunte Häuser und Berge.
 place:
 when:
 credit:
@@ -213,8 +213,8 @@ file: IMG_1638.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man drinking a beer at the shore of a lake.
+alt_de: Ein Mann trinkt am Ufer eines Sees ein Bier.
 place:
 when:
 credit:
@@ -226,8 +226,8 @@ file: IMG_1877.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a dog and a suitcase in a mirrored lift.
+alt_de: Ein Mann mit Hund und Koffer in einem Aufzug mit Spiegelwänden.
 place:
 when:
 credit:
@@ -239,8 +239,8 @@ file: IMG_3025.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with glasses and a mug beneath flowering plants.
+alt_de: Ein Mann mit Brille und Tasse unter blühenden Blumen.
 place:
 when:
 credit:
@@ -252,8 +252,8 @@ file: IMG_5300.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in front of a banner announcing an event on 11 July 2026 in Friedland.
+alt_de: Zwei Männer vor einem Banner, das eine Veranstaltung am 11.07.2026 in Friedland ankündigt.
 place:
 when:
 credit:
@@ -265,8 +265,8 @@ file: IMG_5333.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people outdoors, both pointing at the camera.
+alt_de: Zwei Leute im Freien, beide zeigen in die Kamera.
 place:
 when:
 credit:
@@ -306,8 +306,8 @@ file: IMG_7354.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman fooling around in front of a yellow wall.
+alt_de: Ein Mann und eine Frau albern vor einer gelben Hauswand herum.
 place:
 when:
 credit:
@@ -319,8 +319,8 @@ file: IMG_7521.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple raising their mugs on a balcony, mountains behind.
+alt_de: Ein Paar hebt auf einem Balkon die Tassen, dahinter die Berge.
 place:
 when:
 credit:
@@ -332,8 +332,8 @@ file: IMG_8004.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap beside a blue convertible in front of a rock face.
+alt_de: Ein Mann mit Cap an einem blauen Cabrio vor einer Felswand.
 place:
 when:
 credit:
@@ -359,8 +359,8 @@ file: IMG_8313.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a bottle at a desk full of equipment.
+alt_de: Ein Mann mit Flasche an einem Schreibtisch mit Technik.
 place:
 when:
 credit:
@@ -372,8 +372,8 @@ file: IMG_8329.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in front of the Bavaria statue.
+alt_de: Zwei Männer vor der Bavaria-Statue.
 place:
 when:
 credit:
@@ -399,8 +399,8 @@ file: IMG_8382.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a green beanie on an underground platform.
+alt_de: Ein Mann mit grüner Mütze auf einem U-Bahn-Steig.
 place:
 when:
 credit:
@@ -412,8 +412,8 @@ file: photo-20389_singular_display_fullPicture.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in the snow on a slope among trees.
+alt_de: Ein Mann sitzt im Schnee an einem Hang zwischen Bäumen.
 place:
 when:
 credit:

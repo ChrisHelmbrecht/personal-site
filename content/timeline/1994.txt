@@ -13,8 +13,8 @@ file: Timeline_02.jpg
 size: 1205x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a blond young man in sunglasses, snowy mountains behind.
+alt_de: Porträt eines blonden jungen Mannes mit Sonnenbrille, dahinter verschneite Berge.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_2_01.jpg
 size: 1136x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder in the air in front of a rock face.
+alt_de: Ein Snowboarder springt vor einer Felswand durch die Luft.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_32_01.jpg
 size: 1800x1173
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A car boot packed full, people unloading gear beside it.
+alt_de: Ein vollgepackter Kofferraum, daneben packen Leute Ausrüstung aus.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_33_01.jpg
 size: 1800x1184
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping over a ridge, a wide mountain panorama below.
+alt_de: Ein Snowboarder springt über einen Grat, darunter ein weites Bergpanorama.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_33_02.jpg
 size: 1202x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder high in the air against a blue sky.
+alt_de: Ein Snowboarder hoch in der Luft vor blauem Himmel.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_34_01.jpg
 size: 1800x1173
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping in front of a long mountain range.
+alt_de: Ein Snowboarder springt vor einer langen Bergkette.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_36_01.jpg
 size: 1181x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder sliding across a barrel in the snow.
+alt_de: Ein Snowboarder rutscht über ein Fass im Schnee.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_36_02.jpg
 size: 1212x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding a wooden obstacle in the snow.
+alt_de: Ein Snowboarder fährt über ein Holzgerüst im Schnee.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_41_01.jpg
 size: 1800x1160
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two young men with drinks in a room, snowboards on the wall behind.
+alt_de: Zwei junge Männer mit Getränken in einem Raum, an der Wand Snowboards.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_85_01.jpg
 size: 1673x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a helicopter standing in the snow, a man walking past.
+alt_de: Schwarzweiß: ein Hubschrauber steht im Schnee, ein Mann geht daran vorbei.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: Timeline_108_03.jpg
 size: 1073x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in sunglasses eating from a bowl, a crowd behind him.
+alt_de: Ein junger Mann mit Sonnenbrille isst aus einer Schale, dahinter eine Menschenmenge.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: Timeline_115_02.jpg
 size: 1800x1248
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two snowboarders with their boards in front of a banner.
+alt_de: Zwei Snowboarder mit ihren Brettern vor einem Banner.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Timeline_116_01.jpg
 size: 1800x1196
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men on a mountain road, one giving a thumbs-up.
+alt_de: Zwei Männer auf einer Bergstraße, einer hebt den Daumen.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: Timeline_116_02.jpg
 size: 1800x1238
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people standing with a snowboard on a snowy ridge.
+alt_de: Drei Leute stehen mit einem Snowboard auf einem verschneiten Grat.
 place:
 when:
 credit:

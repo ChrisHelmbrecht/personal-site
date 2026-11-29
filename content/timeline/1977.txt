@@ -13,8 +13,8 @@ file: Timeline_29_01.jpg
 size: 1800x1344
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A boy in a red cap and T-shirt standing in a garden.
+alt_de: Ein Junge mit roter Mütze und T-Shirt steht in einem Garten.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_29_04.jpg
 size: 1800x1391
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A boy on a yellow piece of playground equipment in a sandpit.
+alt_de: Ein Junge an einem gelben Spielgerät in einem Sandkasten.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_30_04.jpg
 size: 1259x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A child with a rucksack standing on an empty road, mountains behind.
+alt_de: Ein Kind mit Rucksack steht auf einer leeren Straße, dahinter Berge.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_104_02.jpg
 size: 1800x1492
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A boy lying with a long-haired red-brown dog.
+alt_de: Ein Junge liegt mit einem rotbraunen, langhaarigen Hund.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_104_03.jpg
 size: 1800x1448
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A boy sitting on a beach beside an inflatable airbed.
+alt_de: Ein Junge sitzt am Strand neben einer aufblasbaren Luftmatratze.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_105_01.jpg
 size: 1800x1405
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A child in a hooded jacket on a bicycle beside a car, snow on the ground.
+alt_de: Ein Kind in Kapuzenjacke sitzt auf einem Fahrrad neben einem Auto, der Boden ist verschneit.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_105_03.jpg
 size: 1800x1459
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A boy in a red jacket standing in front of a hedge.
+alt_de: Ein Junge in roter Jacke steht vor einer Hecke.
 place:
 when:
 credit:

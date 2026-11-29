@@ -41,8 +41,8 @@ file: 7821_1059961998896_1821326275_122256_4616641_n.jpg
 size: 1800x1254
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie pointing at the camera in a club.
+alt_de: Ein Mann mit Mütze zeigt in einem Club mit dem Finger in die Kamera.
 place:
 when:
 credit:
@@ -54,8 +54,8 @@ file: _MG_1139.jpg
 size: 1201x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a man with a short beard, outdoors.
+alt_de: Porträt eines Mannes mit kurzem Bart im Freien.
 place:
 when:
 credit:
@@ -67,8 +67,8 @@ file: DSC00166.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in winter hats in falling snow at night.
+alt_de: Zwei Männer in Wintermützen bei Schneefall in der Nacht.
 place:
 when:
 credit:
@@ -80,8 +80,8 @@ file: DSCN0408.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bare-chested climber working his way up a rock face.
+alt_de: Ein Kletterer steigt mit nacktem Oberkörper eine Felswand hinauf.
 place:
 when:
 credit:
@@ -135,8 +135,8 @@ file: IMG_1299-7.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A city street full of traffic, a Stalin skyscraper behind.
+alt_de: Eine Stadtstraße mit dichtem Verkehr, dahinter ein Stalin-Hochhaus.
 place:
 when:
 credit:
@@ -162,8 +162,8 @@ file: IMG_1388-8.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The Historical Museum on Red Square at night, brightly lit.
+alt_de: Das Historische Museum am Roten Platz bei Nacht, hell angestrahlt.
 place:
 when:
 credit:
@@ -203,8 +203,8 @@ file: IMG_1462-8.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on a terrace, the city hazy behind him.
+alt_de: Ein Mann sitzt auf einer Terrasse, dahinter die Stadt im Dunst.
 place:
 when:
 credit:
@@ -216,8 +216,8 @@ file: IMG_1497-7.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People walking across Red Square in the evening light, the Kremlin wall to the right.
+alt_de: Leute gehen im Abendlicht über den Roten Platz, rechts die Kremlmauer.
 place:
 when:
 credit:
@@ -229,8 +229,8 @@ file: IMG_1563-6.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing with folded arms in front of a red limousine.
+alt_de: Ein Mann steht mit verschränkten Armen vor einer roten Limousine.
 place:
 when:
 credit:
@@ -340,8 +340,8 @@ file: IMG_1841-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone sitting by the window in a dark aircraft, the evening sun outside.
+alt_de: Jemand sitzt im dunklen Flugzeug am Fenster, draußen die Abendsonne.
 place:
 when:
 credit:
@@ -353,8 +353,8 @@ file: IMG_1916-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a scarf in front of a wall covered in graffiti.
+alt_de: Ein Mann mit Schal vor einer Wand mit Graffiti.
 place:
 when:
 credit:
@@ -408,8 +408,8 @@ file: IMG_2193-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ playing in a club, green lights above him.
+alt_de: Ein DJ legt in einem Club auf, über ihm grüne Lichter.
 place:
 when:
 credit:
@@ -435,8 +435,8 @@ file: IMG_2249-4.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ booth with turntable and mixer, glittering decoration above.
+alt_de: Ein DJ-Pult mit Plattenteller und Mischpult, darüber glitzernde Deko.
 place:
 when:
 credit:
@@ -462,8 +462,8 @@ file: IMG_2299-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in winter hats in front of colourful wooden houses.
+alt_de: Zwei Männer mit Wintermützen vor bunten Holzhäusern.
 place:
 when:
 credit:
@@ -475,8 +475,8 @@ file: IMG_2346-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ in a turquoise shirt behind his decks, arms spread wide.
+alt_de: Ein DJ im türkisen Shirt hinter seinem Pult, Arme ausgebreitet.
 place:
 when:
 credit:
@@ -516,8 +516,8 @@ file: IMG_2403-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ throwing his arms up behind the decks, the dance floor in front.
+alt_de: Ein DJ reißt hinter dem Pult die Arme hoch, davor die Tanzfläche.
 place:
 when:
 credit:
@@ -529,8 +529,8 @@ file: IMG_2444-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A hotel room with a brightly patterned bedspread and a lamp.
+alt_de: Ein Hotelzimmer mit bunt gemusterter Tagesdecke und Lampe.
 place:
 when:
 credit:
@@ -598,8 +598,8 @@ file: IMG_2754-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snow-covered plain with bare trees on the horizon.
+alt_de: Eine verschneite Ebene mit kahlen Bäumen am Horizont.
 place:
 when:
 credit:
@@ -611,8 +611,8 @@ file: IMG_2786-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a white woolly hat in a snowy forest.
+alt_de: Ein Mann mit weißer Mütze im verschneiten Wald.
 place:
 when:
 credit:
@@ -624,8 +624,8 @@ file: IMG_2850-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A guitarist playing on a stage in the spotlights.
+alt_de: Ein Gitarrist spielt auf einer Bühne im Scheinwerferlicht.
 place:
 when:
 credit:
@@ -651,8 +651,8 @@ file: IMG_3062-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two young women dancing in a crowded club.
+alt_de: Zwei junge Frauen tanzen in einem vollen Club.
 place:
 when:
 credit:
@@ -692,8 +692,8 @@ file: IMG_3277-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People dancing in coloured light, party decorations in their hair.
+alt_de: Leute tanzen in buntem Licht mit Partyschmuck im Haar.
 place:
 when:
 credit:
@@ -719,8 +719,8 @@ file: IMG_3376-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in shiny jackets posing in a bar.
+alt_de: Zwei Männer in glänzenden Jacken posieren in einer Bar.
 place:
 when:
 credit:
@@ -788,8 +788,8 @@ file: IMG_3497_498_499_500_tm.jpg
 size: 1800x1309
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A square in front of a station, a Stalin skyscraper under clouds behind.
+alt_de: Ein Platz vor einem Bahnhof, dahinter ein Stalin-Hochhaus unter Wolken.
 place:
 when:
 credit:
@@ -857,8 +857,8 @@ file: IMG_3824-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone teeing off on a golf course at dusk.
+alt_de: Jemand schlägt in der Abenddämmerung auf einem Golfplatz ab.
 place:
 when:
 credit:
@@ -912,8 +912,8 @@ file: IMG_4172.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in front of a monitor in a television studio.
+alt_de: Ein Mann sitzt vor einem Monitor in einem Fernsehstudio.
 place:
 when:
 credit:

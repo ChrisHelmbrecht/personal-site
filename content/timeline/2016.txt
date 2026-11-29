@@ -13,8 +13,8 @@ file: DSC01312.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in a vehicle at night.
+alt_de: Ein Mann sitzt bei Nacht in einem Fahrzeug.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: DSC_0010_15.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in sunglasses close to the camera.
+alt_de: Zwei Männer mit Sonnenbrillen dicht vor der Kamera.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: DSC_0012_6.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a coat in a corridor with a marble floor.
+alt_de: Ein Mann im Mantel in einem Flur mit Marmorboden.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: DSC_0012_18.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men giving thumbs-up at the shore of a lake.
+alt_de: Zwei Männer heben am Ufer eines Sees die Daumen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: DSC_0048_7.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man bathing in a small outdoor pool.
+alt_de: Ein Mann badet in einem kleinen Becken im Freien.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: DSC_2983.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men giving thumbs-up in a club.
+alt_de: Zwei Männer heben in einem Club die Daumen.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: DSC_3186.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men on a roof, a city with a domed church behind.
+alt_de: Zwei Männer auf einem Dach, dahinter eine Stadt mit Kuppelkirche.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: DSC_3252.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie behind a misted pane of glass.
+alt_de: Ein Mann mit Mütze hinter einer beschlagenen Scheibe.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: DSCF0678.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a parachuting suit on a field.
+alt_de: Ein Mann im Fallschirmsprung-Anzug auf einem Feld.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: DSCF0703.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in jump suits in front of a small aircraft.
+alt_de: Eine Gruppe in Sprunganzügen vor einem kleinen Flugzeug.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: DSCF0715.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in jump suits sitting in an aircraft.
+alt_de: Zwei Männer in Sprunganzügen sitzen in einem Flugzeug.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: DSCF0721.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four men in jump suits giving thumbs-up in the cabin.
+alt_de: Vier Männer in Sprunganzügen heben in der Kabine die Daumen.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: DSCF0769.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A tandem parachute jump in free fall high above the landscape.
+alt_de: Ein Tandemsprung im freien Fall hoch über der Landschaft.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: P_20170128_182923_BF.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man pulling a face at the camera in a room.
+alt_de: Ein Mann zieht in einem Zimmer eine Grimasse in die Kamera.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: P_20170401_120712_BF.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men taking a selfie in a car park.
+alt_de: Drei Männer machen auf einem Parkplatz ein Selfie.
 place:
 when:
 credit:

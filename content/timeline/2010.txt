@@ -27,8 +27,8 @@ file: 203.jpg
 size: 1800x1078
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a scarf round his neck in front of a green mountain landscape.
+alt_de: Ein Mann mit Tuch um den Hals vor einer grünen Berglandschaft.
 place:
 when:
 credit:
@@ -40,8 +40,8 @@ file: 20100917_Vibes-4817.jpg
 size: 850x566
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ with headphones at the decks in a club.
+alt_de: Ein DJ mit Kopfhörern am Pult in einem Club.
 place:
 when:
 credit:
@@ -53,8 +53,8 @@ file: Chris_1.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man between two women in front of a brightly painted wall.
+alt_de: Ein Mann zwischen zwei Frauen vor einer bunt bemalten Wand.
 place:
 when:
 credit:
@@ -122,8 +122,8 @@ file: DSCN0123.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A wintry harbour in haze, parked cars in front.
+alt_de: Ein winterlicher Hafen im Dunst, davor parkende Autos.
 place:
 when:
 credit:
@@ -177,8 +177,8 @@ file: IMG_1179-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men sitting close together in a car.
+alt_de: Drei Männer sitzen dicht nebeneinander in einem Auto.
 place:
 when:
 credit:
@@ -190,8 +190,8 @@ file: IMG_1241!.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A female DJ throwing both arms up behind the decks.
+alt_de: Eine DJane reißt hinter dem Pult beide Arme hoch.
 place:
 when:
 credit:
@@ -245,8 +245,8 @@ file: IMG_2742!.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks, trails of coloured light around him.
+alt_de: Ein DJ am Pult, um ihn herum bunte Lichtspuren.
 place:
 when:
 credit:
@@ -300,8 +300,8 @@ file: IMG_6681-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in winter jackets close to the camera.
+alt_de: Zwei Männer in Winterjacken dicht vor der Kamera.
 place:
 when:
 credit:
@@ -341,8 +341,8 @@ file: IMG_7747.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone in a snowsuit lying stretched out in the snow.
+alt_de: Jemand liegt im Schneeanzug ausgestreckt im Schnee.
 place:
 when:
 credit:
@@ -354,8 +354,8 @@ file: IMG_7776-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie and sunglasses in front of snowy mountains.
+alt_de: Ein Mann mit Mütze und Sonnenbrille vor verschneiten Bergen.
 place:
 when:
 credit:
@@ -367,8 +367,8 @@ file: IMG_7848.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young fox terrier curled up on a blanket.
+alt_de: Ein junger Foxterrier liegt zusammengerollt auf einer Decke.
 place:
 when:
 credit:
@@ -394,8 +394,8 @@ file: IMG_7935!.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman with a cocktail in red light.
+alt_de: Eine Frau mit einem Cocktail in rotem Licht.
 place:
 when:
 credit:
@@ -449,8 +449,8 @@ file: IMG_8023.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at a parapet above a river with bridges.
+alt_de: Ein Mann steht an einer Brüstung über einem Fluss mit Brücken.
 place:
 when:
 credit:
@@ -574,8 +574,8 @@ file: IMG_8487.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Looking down at a dog on a lead beside one's own shoes.
+alt_de: Blick nach unten auf einen Hund an der Leine neben den eigenen Schuhen.
 place:
 when:
 credit:
@@ -587,8 +587,8 @@ file: IMG_8554!.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: two men arm in arm.
+alt_de: Schwarzweiß: zwei Männer Arm in Arm.
 place:
 when:
 credit:
@@ -628,8 +628,8 @@ file: IMG_8707.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A fox terrier sitting on a wall, the city at dusk behind.
+alt_de: Ein Foxterrier sitzt auf einer Mauer, dahinter die Stadt in der Dämmerung.
 place:
 when:
 credit:
@@ -641,8 +641,8 @@ file: IMG_8713!.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman in a mask raising a finger in a club.
+alt_de: Eine Frau mit Maske hebt in einem Club den Finger.
 place:
 when:
 credit:
@@ -654,8 +654,8 @@ file: IMG_8753.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A monastery reflected in a pond in the evening light.
+alt_de: Ein Kloster spiegelt sich im Abendlicht in einem Teich.
 place:
 when:
 credit:
@@ -709,8 +709,8 @@ file: IMG_8832.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses on a meadow, a festival behind him.
+alt_de: Ein Mann mit Sonnenbrille auf einer Wiese, dahinter ein Festival.
 place:
 when:
 credit:
@@ -820,8 +820,8 @@ file: vcm_s_kf_repr_588x882-327.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people with snowboards in front of a jagged peak.
+alt_de: Zwei Leute mit Snowboards vor einem schroffen Gipfel.
 place:
 when:
 credit:
@@ -889,8 +889,8 @@ file: vcm_s_kf_repr_832x624-1243.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Red Square at dusk with Saint Basil's Cathedral.
+alt_de: Der Rote Platz in der Dämmerung mit der Basilius-Kathedrale.
 place:
 when:
 credit:
@@ -916,8 +916,8 @@ file: vcm_s_kf_repr_832x624-3111.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a suit working at a laptop at a table.
+alt_de: Ein Mann im Anzug arbeitet an einem Laptop an einem Tisch.
 place:
 when:
 credit:
@@ -985,8 +985,8 @@ file: vcm_s_kf_repr_850x566-240.jpg
 size: 850x566
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white, double exposed: a man in front of a blind.
+alt_de: Schwarzweiß, doppelt belichtet: ein Mann vor einer Jalousie.
 place:
 when:
 credit:
@@ -998,8 +998,8 @@ file: #4123dc5cf7ba
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People dancing closely together in coloured light.
+alt_de: Leute tanzen eng umschlungen in buntem Licht.
 place:
 when:
 credit:

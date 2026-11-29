@@ -58,8 +58,8 @@ file: DSC_0173-4.jpg
 size: 1800x1180
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A dark plume of smoke blowing from the burning towers across the skyline under a blue sky.
+alt_de: Eine dunkle Rauchfahne weht von den brennenden Türmen über die Skyline, darüber blauer Himmel.
 place:
 when:
 credit:
@@ -71,8 +71,8 @@ file: DSC_0192-6.jpg
 size: 1800x1179
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: White smoke hiding the towers, the rooftops of Manhattan below.
+alt_de: Weißer Rauch verdeckt die Türme, darunter die Dächer von Manhattan.
 place:
 when:
 credit:
@@ -110,8 +110,8 @@ file: DSC_0213-2.jpg
 size: 1800x1180
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A huge white cloud of dust where the towers stood, the skyline in front of it.
+alt_de: Eine riesige weiße Staubwolke dort, wo die Türme standen, davor die Skyline.
 place:
 when:
 credit:
@@ -123,8 +123,8 @@ file: Timeline_80_02.jpg
 size: 1800x715
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A sunny street in Brooklyn, people walking in the road, smoke standing at the far end.
+alt_de: Eine sonnige Straße in Brooklyn, Leute gehen auf der Fahrbahn, hinten steht Rauch.
 place:
 when:
 credit:
@@ -136,8 +136,8 @@ file: Timeline_80_03.jpg
 size: 1800x735
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A shopping street with trees, people on the pavement, a large cloud of smoke behind.
+alt_de: Eine Geschäftsstraße mit Bäumen, Passanten auf dem Gehweg, dahinter eine große Rauchwolke.
 place:
 when:
 credit:
@@ -155,8 +155,8 @@ file: NEWIMAGES23121.jpg
 size: 1800x1180
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A line of police in riot gear on a street, a stuffed toy sheep lying in front of them.
+alt_de: Eine Reihe Polizisten in Schutzausrüstung auf einer Straße, davor liegt ein Stoffschaf.
 place:
 when:
 credit:
@@ -168,8 +168,8 @@ file: Timeline_4_05.jpg
 size: 1800x1215
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A VW bus covered in graffiti at the water's edge, the Manhattan skyline behind.
+alt_de: Ein bunt besprühter VW-Bus am Ufer, dahinter die Skyline von Manhattan.
 place:
 when:
 credit:

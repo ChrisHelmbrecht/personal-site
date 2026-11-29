@@ -13,8 +13,8 @@ file: _MG_0281.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap standing in a landscape of red rock.
+alt_de: Ein Mann mit Cap steht in einer roten Felslandschaft.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: _MG_6255+.jpg
 size: 1800x1260
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bride and groom standing beside a harpist in a hall.
+alt_de: Ein Brautpaar steht neben einer Harfenspielerin in einem Saal.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: _MG_6270+.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bride signing at a table, the groom sitting beside her.
+alt_de: Eine Braut unterschreibt am Tisch, der Bräutigam sitzt daneben.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: _MG_6375+.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing man in a suit standing by a car.
+alt_de: Ein lachender Mann im Anzug steht an einem Auto.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: _MG_6414+.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple sitting in a car, the woman showing her ring.
+alt_de: Ein Paar sitzt im Auto, die Frau zeigt ihren Ring.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: DSC00217-4.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men raising wheat beers in a pub.
+alt_de: Zwei Männer stoßen in einem Wirtshaus mit Weißbier an.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: DSC05381.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses on a boat beneath a sail.
+alt_de: Ein Mann mit Sonnenbrille auf einem Boot unter einem Segel.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: DSC_8695.jpg
 size: 1800x1440
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people in suits standing arm in arm in front of a shop.
+alt_de: Drei Leute in Anzügen stehen Arm in Arm vor einem Geschäft.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: #3ac224df5a29
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a newborn baby in his arms in a hospital room.
+alt_de: Ein Mann hält ein Neugeborenes im Arm, in einem Krankenhauszimmer.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: GOPR7063-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in yellow sunglasses, photographed from below among bare trees.
+alt_de: Ein Mann mit gelber Sonnenbrille, von unten aufgenommen zwischen kahlen Bäumen.
 place:
 when:
 credit:
@@ -144,8 +144,8 @@ file: GOPR7065-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple photographing themselves in an autumn wood.
+alt_de: Ein Paar fotografiert sich in einem herbstlichen Wald selbst.
 place:
 when:
 credit:
@@ -157,8 +157,8 @@ file: IMAG0984.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a bicycle by a river, a dog beside him.
+alt_de: Ein Mann auf einem Fahrrad an einem Fluss, daneben ein Hund.
 place:
 when:
 credit:
@@ -170,8 +170,8 @@ file: IMG_3625-3.jpg
 size: 1345x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a hood standing in a hotel room.
+alt_de: Ein Mann mit Kapuze steht in einem Hotelzimmer.
 place:
 when:
 credit:
@@ -183,8 +183,8 @@ file: IMG_4286-3.jpg
 size: 1800x1345
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with sunglasses in his hair on a black beach.
+alt_de: Ein Mann mit Sonnenbrille im Haar an einem schwarzen Strand.
 place:
 when:
 credit:
@@ -196,8 +196,8 @@ file: MAD0357.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting alone at long tables in a bright room.
+alt_de: Ein Mann sitzt allein an langen Tischen in einem hellen Raum.
 place:
 when:
 credit:
@@ -209,8 +209,8 @@ file: MAD0505.jpg
 size: 1800x1197
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in front of a whiteboard on the wall.
+alt_de: Ein Mann sitzt vor einem Whiteboard an der Wand.
 place:
 when:
 credit:
@@ -222,8 +222,8 @@ file: Sat1.jpg
 size: 1800x1118
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People at a party in dim light.
+alt_de: Leute auf einer Party im gedämpften Licht.
 place:
 when:
 credit:

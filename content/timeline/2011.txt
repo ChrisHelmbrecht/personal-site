@@ -13,8 +13,8 @@ file: DSC01098-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people at a parapet above a river, a city behind.
+alt_de: Drei Leute an einer Brüstung über einem Fluss, dahinter eine Stadt.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: DSC01159-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman sitting side by side in a bar.
+alt_de: Ein Mann und eine Frau sitzen nebeneinander in einer Bar.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: exp4984.jpg
 size: 1242x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: full-length portrait of a man in a jacket against a white background.
+alt_de: Schwarzweiß: Ganzkörperporträt eines Mannes im Sakko vor weißem Hintergrund.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: GOPR0202.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a room whose walls are covered with stickers and photographs.
+alt_de: Ein Mann in einem Raum, dessen Wände voller Aufkleber und Fotos sind.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMG_3819.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A party, people dancing amid green decoration.
+alt_de: Eine Party, Leute tanzen zwischen grüner Dekoration.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_4086.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ dressed in white at the decks under green lights.
+alt_de: Ein DJ in Weiß am Pult unter grünen Lichtern.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_5032-2.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman with glasses at an event.
+alt_de: Ein Mann und eine Frau mit Gläsern auf einer Veranstaltung.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_5105-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman photographing themselves in a courtyard.
+alt_de: Ein Mann und eine Frau fotografieren sich in einem Innenhof selbst.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMG_5326-2.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting between two women on a sofa.
+alt_de: Ein Mann sitzt zwischen zwei Frauen auf einem Sofa.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMG_5811.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men in suits standing together.
+alt_de: Drei Männer in Anzügen stehen beieinander.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: rtl.jpg
 size: 1800x1163
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A television studio: a presenter beside a wall showing a still image.
+alt_de: Ein Fernsehstudio: eine Moderatorin, daneben eine Wand mit einem Standbild.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: SH_159.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a suit at an event, people around him.
+alt_de: Ein Mann im Anzug auf einer Veranstaltung, um ihn herum Leute.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: vcm_s_kf_repr_832x624-2323.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie and sunglasses at a hut in the snow.
+alt_de: Ein Mann mit Mütze und Sonnenbrille an einer Hütte im Schnee.
 place:
 when:
 credit:

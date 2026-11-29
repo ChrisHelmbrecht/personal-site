@@ -13,8 +13,8 @@ file: 1EBC11F9-CB8B-4D0A-B741-36CBFF15A5DC.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap holding a young dog in a car.
+alt_de: Ein Mann mit Cap hält im Auto einen jungen Hund im Arm.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 175ec733-2995-4b1e-8c9c-9560f14aa939.jpg
 size: 1347x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four men standing together in a bar.
+alt_de: Vier Männer stehen in einem Lokal beieinander.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 240c5568-b294-4770-9dbb-d4616a0abd0c.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ throwing both arms up behind the decks, a screen behind him.
+alt_de: Ein DJ reißt hinter dem Pult beide Arme hoch, dahinter eine Leinwand.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: 417c7c80-85c5-46aa-ad75-a5f3726436ba.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men in winter jackets on a snowy street at night.
+alt_de: Drei Männer in Winterjacken auf einer verschneiten Straße bei Nacht.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: 2021-07-15 17-51-22.jpg
 size: 1353x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing man in front of a brightly patterned blanket.
+alt_de: Ein lachender Mann vor einer bunt gemusterten Decke.
 place:
 when:
 credit:
@@ -92,8 +92,8 @@ file: 7362c236-972b-4775-ab47-3d59914b3752.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on a sofa covered in artificial grass in front of green lettering.
+alt_de: Ein Mann sitzt auf einem Sofa aus Kunstrasen vor einem grünen Schriftzug.
 place:
 when:
 credit:
@@ -105,8 +105,8 @@ file: 3179113f-3801-41f2-a014-35b4f5dc0b74.jpg
 size: 875x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man riding an electric scooter through the city at night.
+alt_de: Ein Mann fährt nachts auf einem E-Scooter durch die Stadt.
 place:
 when:
 credit:
@@ -118,8 +118,8 @@ file: 67021049-EF88-4784-8616-15A40983C2AA.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in an office, looking at the camera.
+alt_de: Ein Mann sitzt in einem Büro und blickt zur Kamera.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: AC2D8CED-F38A-4001-BC08-976C02245765.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man wearing a medical mask outdoors.
+alt_de: Ein Mann mit medizinischer Maske im Freien.
 place:
 when:
 credit:
@@ -158,8 +158,8 @@ file: D0786E8D-A53B-470E-B63F-D38768DA778E.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together in violet light.
+alt_de: Ein Paar dicht beieinander in violettem Licht.
 place:
 when:
 credit:
@@ -171,8 +171,8 @@ file: DD6D8F4B-EA9F-486D-B579-A9AB1533ABAD.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young fox terrier lying beside a man on the bed.
+alt_de: Ein junger Foxterrier liegt neben einem Mann auf dem Bett.
 place:
 when:
 credit:
@@ -198,8 +198,8 @@ file: f290db42-2d76-4328-a55f-fd38bf339b66.jpg
 size: 1795x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People in suits standing in a lobby at an event.
+alt_de: Leute in Anzügen stehen bei einer Veranstaltung in einer Lobby.
 place:
 when:
 credit:
@@ -211,8 +211,8 @@ file: GOPR2592.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man paddling a red kayak on a river.
+alt_de: Ein Mann paddelt in einem roten Kajak auf einem Fluss.
 place:
 when:
 credit:
@@ -224,8 +224,8 @@ file: IMG_1266-2.jpg
 size: 1800x1250
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap talking to a man in a suit.
+alt_de: Ein Mann mit Cap im Gespräch mit einem Mann im Anzug.
 place:
 when:
 credit:
@@ -251,8 +251,8 @@ file: IMG_2460 (2).jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting in a shop with a brick wall.
+alt_de: Zwei Männer sitzen in einem Ladenlokal mit Backsteinwand.
 place:
 when:
 credit:
@@ -278,8 +278,8 @@ file: IMG_4095.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at an old lift gate in front of a red door.
+alt_de: Ein Mann steht an einem alten Aufzugsgitter vor einer roten Tür.
 place:
 when:
 credit:
@@ -291,8 +291,8 @@ file: IMG_4662.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a red jacket leaping in front of a red wall.
+alt_de: Ein Mann in roter Jacke springt vor einer roten Wand.
 place:
 when:
 credit:
@@ -318,8 +318,8 @@ file: IMG_8005.jpg
 size: 1352x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together in a room.
+alt_de: Ein Paar dicht nebeneinander in einem Raum.
 place:
 when:
 credit:
@@ -359,8 +359,8 @@ file: IMG_8919-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks on a roof terrace at dusk.
+alt_de: Ein DJ am Pult auf einer Dachterrasse in der Dämmerung.
 place:
 when:
 credit:
@@ -372,8 +372,8 @@ file: IMG_8970.jpg
 size: 1800x1352
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying on the bed with a dog.
+alt_de: Ein Mann liegt mit einem Hund auf dem Bett.
 place:
 when:
 credit:
@@ -385,8 +385,8 @@ file: IMG_9521.jpg
 size: 1352x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in front of glass tower blocks.
+alt_de: Zwei Männer vor Hochhäusern aus Glas.
 place:
 when:
 credit:
@@ -412,8 +412,8 @@ file: L1080806.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People standing and talking together in a room.
+alt_de: Leute stehen in einem Raum zusammen und unterhalten sich.
 place:
 when:
 credit:

@@ -13,8 +13,8 @@ file: Timeline_25_03.jpg
 size: 1800x1165
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone hanging on a rope beneath a helicopter.
+alt_de: Jemand hängt an einem Seil unter einem Hubschrauber.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_37_01.jpg
 size: 1800x1170
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder on an icy crest above a crevasse.
+alt_de: Ein Snowboarder auf einem eisigen Grat über einer Gletscherspalte.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_38_01.jpg
 size: 1800x1175
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding a steep slope, snowy peaks behind.
+alt_de: Ein Snowboarder fährt einen steilen Hang, dahinter verschneite Gipfel.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_38_02.jpg
 size: 1213x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping into the sun over a rock edge.
+alt_de: Ein Snowboarder springt gegen die Sonne über eine Felskante.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_39_01.jpg
 size: 1800x1180
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder in the air beside a lift pylon.
+alt_de: Ein Snowboarder springt neben einer Liftstütze durch die Luft.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_39_02.jpg
 size: 1800x1223
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder on a wide snowfield in front of a panorama.
+alt_de: Ein Snowboarder auf einem weiten Schneefeld vor einem Panorama.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_40_01.jpg
 size: 1211x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People sitting and standing on a stairway in the snow.
+alt_de: Leute sitzen und stehen auf einer Treppe im Schnee.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_40_03.jpg
 size: 1162x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People walking up a metal stairway.
+alt_de: Leute gehen eine Metalltreppe hinauf.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_49_02.jpg
 size: 1800x1217
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping over a crest, mountains behind.
+alt_de: Ein Snowboarder springt über eine Kuppe, dahinter Berge.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_55_01.jpg
 size: 1188x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding across a rocky ridge.
+alt_de: Ein Snowboarder fährt über einen felsigen Grat.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: Timeline_113_01.jpg
 size: 1800x1216
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a table, one holding a snowboard.
+alt_de: Zwei Männer an einem Tisch, einer hält ein Snowboard.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: Timeline_114_01.jpg
 size: 1800x1195
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people sitting in armchairs in a hotel lounge.
+alt_de: Zwei Leute sitzen in einer Hotellobby in Sesseln.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Timeline_114_02.jpg
 size: 1800x1238
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People at a table in a dark room, mugs and pots in front of them.
+alt_de: Leute an einem Tisch in einem dunklen Raum, davor Tassen und Kannen.
 place:
 when:
 credit:

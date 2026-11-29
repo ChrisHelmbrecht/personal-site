@@ -27,8 +27,8 @@ file: 05360029.jpg
 size: 1800x1193
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: two people sitting on a bench in front of a blind.
+alt_de: Schwarzweiß: zwei Leute sitzen vor einer Jalousie auf einer Bank.
 place:
 when:
 credit:
@@ -68,8 +68,8 @@ file: -®KM11-RP-MSwissPacha-4-0223-2.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A crowded club decorated with large snowflakes.
+alt_de: Ein voller Club mit großen Schneeflocken als Deko.
 place:
 when:
 credit:
@@ -95,8 +95,8 @@ file: -®KM11-RP-MSwissPacha-4-0523-2.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ playing in violet light.
+alt_de: Ein DJ legt in violettem Licht auf.
 place:
 when:
 credit:
@@ -108,8 +108,8 @@ file: -®KM11-RP-MSwissPacha-4-0567-2.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Dancers on a stage in front of a banner reading Swan Night.
+alt_de: Tänzerinnen auf einer Bühne vor einem Banner mit der Aufschrift Swan Night.
 place:
 when:
 credit:
@@ -149,8 +149,8 @@ file: DSC00630-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people making hand signs at the camera in a corridor.
+alt_de: Drei Leute machen in einem Gang Handzeichen in die Kamera.
 place:
 when:
 credit:
@@ -177,8 +177,8 @@ file: i17IMG_6330.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone throwing an arm up behind the DJ booth.
+alt_de: Jemand reißt hinter dem DJ-Pult einen Arm hoch.
 place:
 when:
 credit:
@@ -204,8 +204,8 @@ file: IMAG0036.jpg
 size: 1800x1069
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Film lighting set up on a street at night, equipment and crew behind.
+alt_de: Eine Filmbeleuchtung steht nachts an einer Straße, dahinter Technik und Leute.
 place:
 when:
 credit:
@@ -246,8 +246,8 @@ file: IMG_0817-3.jpg
 size: 1800x1199
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a gold jacket and sunglasses beside a laughing woman.
+alt_de: Ein Mann in goldener Jacke mit Sonnenbrille neben einer lachenden Frau.
 place:
 when:
 credit:
@@ -329,8 +329,8 @@ file: IMG_4889-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together in orange light.
+alt_de: Ein Paar dicht nebeneinander in orangefarbenem Licht.
 place:
 when:
 credit:
@@ -370,8 +370,8 @@ file: IMG_5246-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses lying by a pool beneath parasols.
+alt_de: Ein Mann mit Sonnenbrille liegt an einem Pool unter Sonnenschirmen.
 place:
 when:
 credit:
@@ -383,8 +383,8 @@ file: IMG_5435-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Sunset over the sea, palm trees in the foreground.
+alt_de: Sonnenuntergang über dem Meer, im Vordergrund Palmen.
 place:
 when:
 credit:
@@ -396,8 +396,8 @@ file: IMG_5573-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap looking out to sea from a cliff, a ship below.
+alt_de: Ein Mann mit Cap blickt von einer Klippe aufs Meer, unten ein Schiff.
 place:
 when:
 credit:
@@ -409,8 +409,8 @@ file: IMG_5856-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple sitting close together outdoors at dusk.
+alt_de: Ein Paar sitzt in der Dämmerung dicht beieinander im Freien.
 place:
 when:
 credit:
@@ -422,8 +422,8 @@ file: IMG_5885-3.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a man in sunglasses against a blue sky.
+alt_de: Porträt eines Mannes mit Sonnenbrille vor blauem Himmel.
 place:
 when:
 credit:
@@ -463,8 +463,8 @@ file: IMG_6146.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people posing side by side in a bar.
+alt_de: Drei Leute posieren nebeneinander in einer Bar.
 place:
 when:
 credit:
@@ -504,8 +504,8 @@ file: IMG_6264-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A view from above of a packed dance floor.
+alt_de: Blick von oben auf eine dicht gefüllte Tanzfläche.
 place:
 when:
 credit:
@@ -517,8 +517,8 @@ file: IMG_6301-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two women behind the DJ booth, one raising an arm.
+alt_de: Zwei Frauen hinter dem DJ-Pult, eine hebt den Arm.
 place:
 when:
 credit:
@@ -530,8 +530,8 @@ file: IMG_6304-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a blue shirt in a dark room.
+alt_de: Ein Mann im blauen Shirt in einem dunklen Raum.
 place:
 when:
 credit:
@@ -543,8 +543,8 @@ file: IMG_6320-3.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman sitting with a cup at a table in a café.
+alt_de: Eine Frau sitzt mit einer Tasse an einem Tisch in einem Café.
 place:
 when:
 credit:
@@ -753,8 +753,8 @@ file: IMG_9838.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young woman with headphones round her neck in a club.
+alt_de: Eine junge Frau mit Kopfhörern um den Hals in einem Club.
 place:
 when:
 credit:
@@ -780,8 +780,8 @@ file: IMG_9933.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks by a wall of windows in daylight.
+alt_de: Ein DJ am Pult an einer Fensterfront bei Tageslicht.
 place:
 when:
 credit:
@@ -793,8 +793,8 @@ file: moscow 045.jpg
 size: 1800x1069
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People working in an office with a camera and equipment.
+alt_de: Leute arbeiten in einem Büro mit Kamera und Technik.
 place:
 when:
 credit:
@@ -834,8 +834,8 @@ file: P1020274.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bust on a plinth in front of a brick building in the snow.
+alt_de: Eine Büste auf einem Sockel vor einem Backsteinhaus im Schnee.
 place:
 when:
 credit:
@@ -847,8 +847,8 @@ file: P1020288.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The smoking chimneys of a power station above a wintry city.
+alt_de: Rauchende Schornsteine eines Kraftwerks über einer winterlichen Stadt.
 place:
 when:
 credit:

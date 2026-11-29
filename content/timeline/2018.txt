@@ -13,8 +13,8 @@ file: 39b31754-a947-4c42-b74c-903e5c3b1e30.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing on a roof above the buildings of the city.
+alt_de: Ein Mann steht auf einem Dach über den Häusern der Stadt.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 80D4D0D3-997B-4F7B-A075-EC01A90A5D4F.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a champagne bottle up to the camera.
+alt_de: Ein Mann hält eine Champagnerflasche in die Kamera.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 2016-09-04 07.11.16-1.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man waving in an arena in front of blue-lit tiers of seats.
+alt_de: Ein Mann winkt in einer Arena vor blau beleuchteten Rängen.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: 05053197-0210-41A4-BE3E-2D7B8A46FFAE-2.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a fan of banknotes up to the camera.
+alt_de: Ein Mann hält einen Fächer Geldscheine in die Kamera.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: c77db646-bd74-495a-a65e-636584d0606a.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses on a roof, the city behind him.
+alt_de: Ein Mann mit Sonnenbrille auf einem Dach, dahinter die Stadt.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Chris_Fly2.jpg
 size: 1800x855
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A view from a cockpit: a pilot in a helmet, the landscape below.
+alt_de: Blick aus einem Cockpit: ein Pilot mit Helm, darunter die Landschaft.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Chris_Fly.jpg
 size: 1800x933
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A pilot in the cockpit of a small aircraft in the air.
+alt_de: Ein Pilot im Cockpit eines kleinen Flugzeugs in der Luft.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Chris_newheader.jpg
 size: 1800x1130
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man giving a thumbs-up in a studio in front of softboxes.
+alt_de: Ein Mann hebt in einem Studio vor Softboxen den Daumen.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMG_0081-1.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An editing program on a screen showing three men on a square.
+alt_de: Ein Schnittprogramm auf einem Bildschirm, im Bild drei Männer auf einem Platz.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMG_0884-4.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men on a red carpet in front of a helicopter.
+alt_de: Zwei Männer auf einem roten Teppich vor einem Hubschrauber.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: #7b70e1e5d133
 size: 1354x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses at the wheel, a child in the back.
+alt_de: Ein Mann mit Sonnenbrille am Steuer, hinten sitzt ein Kind.
 place:
 when:
 credit:
@@ -157,8 +157,8 @@ file: #05f29fe9ea55
 size: 1800x1354
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people laughing in a cable car, the forest outside.
+alt_de: Zwei Leute lachen in einer Gondel, draußen der Wald.
 place:
 when:
 credit:
@@ -171,8 +171,8 @@ file: #5ba1007392a5
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying beneath a tree, the sky above him.
+alt_de: Ein Mann liegt unter einem Baum, über ihm der Himmel.
 place:
 when:
 credit:
@@ -185,8 +185,8 @@ file: IMG_2058-3.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Several people eating at a table in a darkened room.
+alt_de: Mehrere Leute essen an einem Tisch in einem abgedunkelten Raum.
 place:
 when:
 credit:
@@ -198,8 +198,8 @@ file: IMG_2097.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses, tower blocks and building sites behind him.
+alt_de: Ein Mann mit Sonnenbrille, dahinter Hochhäuser und Baustellen.
 place:
 when:
 credit:
@@ -211,8 +211,8 @@ file: IMG_2373-4.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap in a room lit in red.
+alt_de: Ein Mann mit Cap in einem rot beleuchteten Raum.
 place:
 when:
 credit:
@@ -224,8 +224,8 @@ file: IMG_2537-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man walking along a dusty track in barren terrain.
+alt_de: Ein Mann geht über eine staubige Piste in kargem Gelände.
 place:
 when:
 credit:
@@ -237,8 +237,8 @@ file: IMG_2544-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and sunglasses, other people beside him.
+alt_de: Ein Mann mit Cap und Sonnenbrille, daneben weitere Leute.
 place:
 when:
 credit:
@@ -250,8 +250,8 @@ file: IMG_2584-4.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with headphones pulling faces in a studio.
+alt_de: Zwei Männer mit Kopfhörern in einem Studio schneiden Grimassen.
 place:
 when:
 credit:
@@ -263,8 +263,8 @@ file: IMG_2672.jpg
 size: 1354x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flying helmet against a blue sky.
+alt_de: Ein Mann mit Fliegerhelm vor blauem Himmel.
 place:
 when:
 credit:
@@ -276,8 +276,8 @@ file: IMG_2693-3.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a helmet and parachute harness waving at the camera.
+alt_de: Ein Mann mit Helm und Fallschirmgurt winkt in die Kamera.
 place:
 when:
 credit:
@@ -289,8 +289,8 @@ file: IMG_3501 (2).jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A film crew with camera and lights in a shop.
+alt_de: Ein Drehteam mit Kamera und Licht in einem Ladenlokal.
 place:
 when:
 credit:
@@ -302,8 +302,8 @@ file: IMG_4112-2.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two faces in pink light.
+alt_de: Zwei Gesichter in pinkfarbenem Licht.
 place:
 when:
 credit:
@@ -315,8 +315,8 @@ file: IMG_6859-4.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people posing on a meadow.
+alt_de: Drei Leute posieren auf einer Wiese.
 place:
 when:
 credit:
@@ -328,8 +328,8 @@ file: IMG_6871.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man crouching with a dog on a meadow.
+alt_de: Ein Mann hockt mit einem Hund auf einer Wiese.
 place:
 when:
 credit:
@@ -341,8 +341,8 @@ file: xa 35 aero.mxf_snapshot_04.26.792.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flying helmet waving from the cockpit.
+alt_de: Ein Mann mit Fliegerhelm winkt aus dem Cockpit.
 place:
 when:
 credit:
@@ -354,8 +354,8 @@ file: xa 35 aero.mxf_snapshot_04.28.027.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flying helmet laughing in the cockpit of an aircraft.
+alt_de: Ein Mann mit Fliegerhelm lacht im Cockpit eines Flugzeugs.
 place:
 when:
 credit:

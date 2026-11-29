@@ -13,8 +13,8 @@ file: CHRIS-SharpenAI-Focus.jpg
 size: 1523x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a woolly hat in front of the towers of the World Trade Center.
+alt_de: Ein Mann mit Wollmütze vor den Türmen des World Trade Center.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_12_03.jpg
 size: 1800x1455
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man working at a laptop in a living room lined with bookshelves.
+alt_de: Ein junger Mann arbeitet am Laptop in einem Wohnzimmer mit Bücherregalen.
 place:
 when:
 credit:

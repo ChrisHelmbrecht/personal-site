@@ -13,8 +13,8 @@ file: Timeline_105_02.jpg
 size: 1800x1453
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Children feeding pigeons on a large square lined with arcades.
+alt_de: Kinder füttern Tauben auf einem großen Platz mit Arkaden.
 place:
 when:
 credit:

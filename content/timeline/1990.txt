@@ -13,8 +13,8 @@ file: ef0c9946-5573-4fbb-a039-baeca9d4a13c.jpg
 size: 1800x1224
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in uniform wearing a headset in the cockpit of a helicopter.
+alt_de: Ein junger Mann in Uniform mit Headset im Cockpit eines Hubschraubers.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_18_04.jpg
 size: 1800x1270
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A line of men in uniform standing along the edge of a road.
+alt_de: Eine Reihe Uniformierter steht am Rand einer Straße.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_20_01.jpg
 size: 1800x1116
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in uniform standing on a meadow with equipment.
+alt_de: Eine Gruppe in Uniform steht mit Gerät auf einer Wiese.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_20_02.jpg
 size: 1800x1134
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a pair of combat boots standing in the corner of a corridor.
+alt_de: Schwarzweiß: ein Paar Springerstiefel steht in einer Flurecke.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_20_03.jpg
 size: 1205x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in a car at night in front of a lit shop.
+alt_de: Zwei Männer in einem Auto bei Nacht vor einem beleuchteten Geschäft.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_23_01.jpg
 size: 1800x1334
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Men in uniform on a misty field, one pointing with an outstretched arm.
+alt_de: Uniformierte auf einer nebligen Wiese, einer zeigt mit ausgestrecktem Arm.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_23_03.jpg
 size: 1800x1222
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Figures standing behind a fence on a misty field.
+alt_de: Gestalten stehen hinter einem Zaun auf einem nebligen Feld.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_23_04.jpg
 size: 1800x1226
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in uniform on a lawn in front of a large building.
+alt_de: Eine Gruppe in Uniform auf einer Wiese vor einem großen Gebäude.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_71_01.jpg
 size: 1800x1244
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group of young people with skateboards sitting and standing by a street.
+alt_de: Eine Gruppe Jugendlicher mit Skateboards sitzt und steht an einer Straße.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_98_04.jpg
 size: 1800x1259
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Close-up of the tip of a snowboard in the snow.
+alt_de: Nahaufnahme einer Snowboardspitze im Schnee.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: Timeline_105_04.jpg
 size: 1800x1254
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large group in uniform lined up for a group photograph in front of a building.
+alt_de: Eine große Gruppe in Uniform stellt sich vor einem Gebäude zum Gruppenfoto auf.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: Timeline_106_03.jpg
 size: 1800x1103
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large group in uniform in front of a helicopter.
+alt_de: Eine große Gruppe in Uniform vor einem Hubschrauber.
 place:
 when:
 credit:

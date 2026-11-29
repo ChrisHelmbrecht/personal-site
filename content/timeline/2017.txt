@@ -13,8 +13,8 @@ file: 8818_160042555309_563790309_4003592_4758122_n.jpg
 size: 1234x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man with a drink and a New York cap, leaning on a wall.
+alt_de: Ein junger Mann mit Drink und New-York-Cap an einer Wand.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 11253856_989297294416024_623277013_n.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People on a roof terrace, tower blocks behind them.
+alt_de: Leute auf einer Dachterrasse, dahinter Hochhäuser.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 26170924_1981314652115878_6584154700548542842_o.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a DJ with headphones at the decks.
+alt_de: Schwarzweiß: ein DJ mit Kopfhörern am Pult.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: G0024309-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man giving a thumbs-up in a rocky landscape.
+alt_de: Ein Mann hebt in einer felsigen Landschaft den Daumen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: G0082858.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing on an empty road in a barren landscape.
+alt_de: Ein Mann steht auf einer leeren Straße in karger Landschaft.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_1042-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a microphone beside a woman, apparently during an interview.
+alt_de: Ein Mann mit Mikrofon neben einer Frau, offenbar bei einem Interview.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_1179.jpg
 size: 1800x1198
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap against a pale background.
+alt_de: Ein Mann mit Cap vor hellem Hintergrund.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_3874.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men giving thumbs-up in a workshop hall.
+alt_de: Zwei Männer heben in einer Werkhalle die Daumen.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: P_20170128_182923_BF.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man pulling a face in a room.
+alt_de: Ein Mann zieht in einem Zimmer eine Grimasse.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: P_20170401_120713_BF.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men taking a selfie in a car park.
+alt_de: Drei Männer machen auf einem Parkplatz ein Selfie.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: P_20170423_155500_BF.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying on a sofa with a dog.
+alt_de: Ein Mann liegt mit einem Hund auf einem Sofa.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: P_20170617_100327.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Five men standing arm in arm in a bar.
+alt_de: Fünf Männer stehen in einer Bar Arm in Arm beieinander.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: P_20170623_175726_vHDR_On.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in suits and uniforms in front of a glass door.
+alt_de: Eine Gruppe in Anzügen und Uniformen vor einer Glastür.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: P_20170706_180858_BF.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman beneath a glass roof, buildings behind.
+alt_de: Ein Mann und eine Frau unter einem Glasdach, dahinter Häuser.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: P_20170726_152846_BF.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a car park, a yellow building behind him.
+alt_de: Ein Mann auf einem Parkplatz, dahinter ein gelbes Gebäude.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: P_20170726_164435_BF.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with headphones in an edit suite in front of monitors.
+alt_de: Ein Mann mit Kopfhörern sitzt in einem Schnittraum vor Monitoren.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: Paparazzi..jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing beside a space suit on display.
+alt_de: Ein Mann steht neben einem ausgestellten Raumanzug.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: rtl2.jpg
 size: 1800x1100
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A television still with the caption Chris Helmbrecht, party organiser.
+alt_de: Ein Fernsehbild mit der Einblendung Chris Helmbrecht, Partyveranstalter.
 place:
 when:
 credit:

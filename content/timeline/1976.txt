@@ -13,8 +13,8 @@ file: Timeline_93_04.jpg
 size: 1800x1404
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two children sitting outdoors on a wall, the younger one in a striped jacket.
+alt_de: Zwei Kinder sitzen draußen an einer Mauer, das jüngere in einer gestreiften Jacke.
 place:
 when:
 credit:

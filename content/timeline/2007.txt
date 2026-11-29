@@ -13,8 +13,8 @@ file: 467346208_49691fb146_o.jpg
 size: 1800x1577
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting at a café window, a graffiti-covered wall outside.
+alt_de: Ein Mann sitzt am Fenster eines Cafés, draußen eine Wand mit Graffiti.
 place:
 when:
 credit:
@@ -40,8 +40,8 @@ file: DSC01645.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A hand holding a pink guest pass for a Metallica concert.
+alt_de: Eine Hand hält einen pinkfarbenen Gästepass für ein Metallica-Konzert.
 place:
 when:
 credit:
@@ -137,8 +137,8 @@ file: DSC_4853.jpg
 size: 1800x1206
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a band playing in a small club, closely surrounded by the audience.
+alt_de: Schwarzweiß: eine Band spielt in einem kleinen Club, dicht umringt von Publikum.
 place:
 when:
 credit:
@@ -150,8 +150,8 @@ file: IMG_1919-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four people in brightly coloured shirts posing at a party.
+alt_de: Vier Leute in bunten Shirts posieren auf einer Party.
 place:
 when:
 credit:
@@ -219,8 +219,8 @@ file: IMG_2683.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone performing on a stage in green laser light.
+alt_de: Jemand tritt auf einer Bühne in grünem Laserlicht auf.
 place:
 when:
 credit:
@@ -260,8 +260,8 @@ file: IMG_2755.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People standing around a fire at night.
+alt_de: Leute stehen bei Nacht um ein Feuer.
 place:
 when:
 credit:
@@ -315,8 +315,8 @@ file: IMG_3771-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group in fancy dress with hats, ties and sunglasses.
+alt_de: Eine Gruppe in Verkleidung mit Hüten, Krawatten und Sonnenbrillen.
 place:
 when:
 credit:
@@ -328,8 +328,8 @@ file: IMG_4470.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie sitting in a car at night.
+alt_de: Ein Mann mit Mütze sitzt nachts in einem Auto.
 place:
 when:
 credit:
@@ -355,8 +355,8 @@ file: IMG_4482.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A shattered windscreen seen from inside a moving car.
+alt_de: Eine zersprungene Windschutzscheibe, von innen aus dem fahrenden Auto gesehen.
 place:
 when:
 credit:
@@ -382,8 +382,8 @@ file: IMG_4933.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A theatre stage with dancers against a red and gold set.
+alt_de: Eine Theaterbühne mit Tänzerinnen vor rot-goldener Kulisse.
 place:
 when:
 credit:
@@ -395,8 +395,8 @@ file: IMG_4961.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at a bar, a jet of flame in front of him during a fire show.
+alt_de: Ein Mann an einer Bar, vor ihm eine Stichflamme bei einer Feuershow.
 place:
 when:
 credit:
@@ -422,8 +422,8 @@ file: IMG_5134-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People sitting close together in a minibus.
+alt_de: Leute sitzen dicht nebeneinander in einem Kleinbus.
 place:
 when:
 credit:
@@ -463,8 +463,8 @@ file: IMG_5680.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A guitarist on stage in front of a large audience.
+alt_de: Ein Gitarrist auf der Bühne vor einem großen Publikum.
 place:
 when:
 credit:
@@ -476,8 +476,8 @@ file: IMG_5693.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A view from the side of a stadium stage and a huge audience.
+alt_de: Blick von der Seite auf eine Stadionbühne und ein riesiges Publikum.
 place:
 when:
 credit:
@@ -503,8 +503,8 @@ file: IMG_5852.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men leaping about in front of the camera at night.
+alt_de: Zwei Männer springen bei Nacht ausgelassen in die Kamera.
 place:
 when:
 credit:
@@ -516,8 +516,8 @@ file: IMG_5909.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men standing side by side, a rainbow behind them.
+alt_de: Zwei Männer stehen nebeneinander, hinter ihnen ein Regenbogen.
 place:
 when:
 credit:
@@ -543,8 +543,8 @@ file: IMG_6013.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An old car driving through a lit street at night.
+alt_de: Ein altes Auto fährt bei Nacht durch eine beleuchtete Straße.
 place:
 when:
 credit:
@@ -556,8 +556,8 @@ file: IMG_6048.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with headphones sitting at an aircraft window.
+alt_de: Ein Mann mit Kopfhörern sitzt am Fenster eines Flugzeugs.
 place:
 when:
 credit:
@@ -611,8 +611,8 @@ file: IMG_7050.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A beach with cliffs, a ship out on the sea.
+alt_de: Ein Strand mit Felsen, auf dem Meer ein Schiff.
 place:
 when:
 credit:
@@ -638,8 +638,8 @@ file: IMG_7546.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A monastery with towers reflected in a pond in autumn.
+alt_de: Ein Kloster mit Türmen spiegelt sich im Herbst in einem Teich.
 place:
 when:
 credit:
@@ -693,8 +693,8 @@ file: LabelFucker_Party (2007-09-08_04-03-31) - 009 - Edited - 560 pix.jpg
 size: 1800x1352
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A yellow note with the handwritten words Welcome, Labelfuckers.
+alt_de: Ein gelber Zettel mit der handgeschriebenen Aufschrift Welcome, Labelfuckers.
 place:
 when:
 credit:
@@ -734,8 +734,8 @@ file: IMG_1149-3.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing on black lava rocks by the sea.
+alt_de: Ein Mann steht auf schwarzen Lavafelsen am Meer.
 place:
 when:
 credit:
@@ -775,8 +775,8 @@ file: IMG_2976.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting with a beer at a table by a window.
+alt_de: Ein Mann sitzt mit einem Bier an einem Fenstertisch.
 place:
 when:
 credit:

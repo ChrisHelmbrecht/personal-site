@@ -13,8 +13,8 @@ file: IMG_0961-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An aircraft standing on the apron in heavy falling snow.
+alt_de: Ein Flugzeug steht bei dichtem Schneefall auf dem Vorfeld.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: IMG_1382_resize-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A city skyline at sunset with smoking chimneys behind.
+alt_de: Eine Stadtsilhouette im Abendrot, dahinter rauchende Schornsteine.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: IMGP3661-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a red-haired woman with tattoos at a party.
+alt_de: Ein Mann und eine rothaarige Frau mit Tattoos auf einer Party.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: IMGP4661.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Pedal boats on a lake, a beach bar with parasols on the shore.
+alt_de: Tretboote auf einem See, am Ufer eine Strandbar mit Sonnenschirmen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMGP4690.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The nose of a decommissioned airliner.
+alt_de: Die Nase eines ausgemusterten Verkehrsflugzeugs.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMGP4804.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a New York cap at a bar, people behind him.
+alt_de: Ein Mann mit New-York-Cap an einer Bar, dahinter Leute.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMGP4993.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with bottles on a roof terrace at dusk.
+alt_de: Zwei Männer mit Flaschen auf einer Dachterrasse in der Dämmerung.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMGP5079.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man barbecuing in a garden, a laid table in front.
+alt_de: Ein Mann grillt in einem Garten, davor ein gedeckter Tisch.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMGP5091.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A Moscow street with a Stalin skyscraper in the distance.
+alt_de: Eine Moskauer Straße, in der Ferne ein Stalin-Hochhaus.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMGP5262.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing man on a terrace at night, the lights of the city behind.
+alt_de: Ein lachender Mann auf einer Terrasse bei Nacht, dahinter Lichter der Stadt.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: IMGP5350.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The tail and engine of an airliner on the apron.
+alt_de: Leitwerk und Triebwerk eines Verkehrsflugzeugs auf dem Vorfeld.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMGP5540.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men working at mixing desks in a studio.
+alt_de: Zwei Männer arbeiten in einem Studio an Mischpulten.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: P9300062.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A meat counter in a market hall.
+alt_de: Eine Fleischtheke in einer Markthalle.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: PA020081-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting in a bar, pictures on the wall.
+alt_de: Zwei Männer sitzen in einer Bar, an der Wand Bilder.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: PA020119.jpg
 size: 1280x960
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A blue underground train standing at a platform.
+alt_de: Ein blauer U-Bahn-Zug steht an einem Bahnsteig.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: Rotation of thumb_CIMG3719.jpg
 size: 450x592
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a green-striped beanie at a bar.
+alt_de: Ein Mann mit grün gestreifter Mütze an einer Bar.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: IMG_0438-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man looking down in a dark room, people around him.
+alt_de: Ein Mann blickt in einem dunklen Raum nach unten, um ihn herum Leute.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: IMGP3938.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people standing in front of a red padded wall.
+alt_de: Zwei Leute stehen vor einer roten, gepolsterten Wand.
 place:
 when:
 credit:
@@ -247,8 +247,8 @@ file: IMGP5218.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people lying on a blanket in a dry landscape.
+alt_de: Zwei Leute liegen auf einer Decke in einer trockenen Landschaft.
 place:
 when:
 credit:
@@ -260,8 +260,8 @@ file: IMGP5380-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people posing side by side at a party.
+alt_de: Drei Leute posieren nebeneinander auf einer Party.
 place:
 when:
 credit:

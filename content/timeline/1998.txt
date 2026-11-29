@@ -13,8 +13,8 @@ file: Timeline_9_01.jpg
 size: 1800x1194
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a sun tattoo on his back in front of a ferris wheel at a funfair.
+alt_de: Ein Mann mit Sonnen-Tattoo auf dem Rücken vor einem Riesenrad auf einem Rummel.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_9_02.jpg
 size: 1800x1188
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone with a sun tattoo writing letters in the sand with a finger.
+alt_de: Jemand mit Sonnen-Tattoo schreibt mit dem Finger Buchstaben in den Sand.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_9_03.jpg
 size: 1800x1258
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a sun tattoo looking from the water towards a beach and tower blocks.
+alt_de: Ein Mann mit Sonnen-Tattoo blickt vom Wasser aus auf Strand und Hochhäuser.
 place:
 when:
 credit:

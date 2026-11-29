@@ -13,8 +13,8 @@ file: 1FD95C1F-A102-4315-B339-E87B8A72F6CA-2.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses with a puppy on his lap in a car.
+alt_de: Ein Mann mit Sonnenbrille hält im Auto einen Welpen auf dem Schoß.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 2-8.jpg
 size: 1800x1013
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in an arena in front of blue-lit tiers.
+alt_de: Ein Mann in einer Arena vor blau beleuchteten Rängen.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 3-7.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks in a dark room.
+alt_de: Ein DJ am Pult in einem dunklen Raum.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: 6.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with headphones round his neck in front of a poster on the wall.
+alt_de: Ein Mann mit Kopfhörern um den Hals vor einem Plakat an der Wand.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: 80CC7C66-2466-4792-B5D7-C3E8158D2927.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men close together in a dark room.
+alt_de: Zwei Männer dicht nebeneinander in einem dunklen Raum.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: #5f2350c07bf0
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing with a child at a bridge railing.
+alt_de: Ein Mann steht mit einem Kind an einem Brückengeländer.
 place:
 when:
 credit:
@@ -92,8 +92,8 @@ file: 2021-10-12 23-03-25.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a boldly printed top in a room.
+alt_de: Ein Mann in einem großflächig bedruckten Oberteil in einem Zimmer.
 place:
 when:
 credit:
@@ -105,8 +105,8 @@ file: 2022-01-01 06-17-36.jpg
 size: 1800x1353
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a bottle close to the camera.
+alt_de: Ein Mann hält eine Flasche dicht vor die Kamera.
 place:
 when:
 credit:
@@ -118,8 +118,8 @@ file: 2022-04-14 19-32-53.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a printed T-shirt standing in a hallway.
+alt_de: Ein Mann im bedruckten T-Shirt steht in einem Flur.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: 021186B7-BCD4-4540-8C8D-A1518B53A861.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and a printed top looking upwards.
+alt_de: Ein Mann mit Mütze und bedrucktem Oberteil blickt nach oben.
 place:
 when:
 credit:
@@ -144,8 +144,8 @@ file: 78744895-2d00-4e9e-903d-2761d075894d-2.jpg
 size: 1800x1193
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men posing, one giving a thumbs-up.
+alt_de: Zwei Männer posieren, einer hebt den Daumen.
 place:
 when:
 credit:
@@ -157,8 +157,8 @@ file: b7f054d9-f749-4e19-91ab-376b00275474-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing between two women in an event space.
+alt_de: Ein Mann steht zwischen zwei Frauen in einem Veranstaltungsraum.
 place:
 when:
 credit:
@@ -170,8 +170,8 @@ file: c6eb4ca3-ba83-45ba-9a34-5228777cf81a.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a Santa hat at a laptop beneath a string of fairy lights.
+alt_de: Ein Mann mit Weihnachtsmütze am Laptop unter einer Lichterkette.
 place:
 when:
 credit:
@@ -183,8 +183,8 @@ file: d7687afb-05fb-42a5-9d40-db304ab83dd8.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man being filmed in a bright flat.
+alt_de: Ein Mann wird in einer hellen Wohnung gefilmt.
 place:
 when:
 credit:
@@ -196,8 +196,8 @@ file: GPTempDownload-27-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man looking out of a car window on the motorway.
+alt_de: Ein Mann schaut auf der Autobahn aus dem Autofenster.
 place:
 when:
 credit:
@@ -209,8 +209,8 @@ file: IMG_1922.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple close together in a room.
+alt_de: Ein Paar dicht nebeneinander in einem Zimmer.
 place:
 when:
 credit:
@@ -222,8 +222,8 @@ file: IMG_2241.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying on a bench in a dark room.
+alt_de: Ein Mann liegt in einem dunklen Raum auf einer Bank.
 place:
 when:
 credit:
@@ -235,8 +235,8 @@ file: IMG_2955.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at the DJ booth in a bar.
+alt_de: Zwei Männer am DJ-Pult in einer Bar.
 place:
 when:
 credit:
@@ -248,8 +248,8 @@ file: IMG_3834.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying fully dressed in an empty bathtub.
+alt_de: Ein Mann liegt angezogen in einer leeren Badewanne.
 place:
 when:
 credit:
@@ -261,8 +261,8 @@ file: IMG_4942.jpg
 size: 1800x1353
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in a darkened room.
+alt_de: Zwei Männer in einem abgedunkelten Raum.
 place:
 when:
 credit:
@@ -274,8 +274,8 @@ file: IMG_5262.jpg
 size: 1800x1353
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a table with glasses of sparkling wine.
+alt_de: Zwei Männer an einem Tisch mit Sektgläsern.
 place:
 when:
 credit:
@@ -287,8 +287,8 @@ file: IMG_5939.jpg
 size: 1800x1353
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a studio microphone.
+alt_de: Zwei Männer an einem Studiomikrofon.
 place:
 when:
 credit:
@@ -300,8 +300,8 @@ file: IMG_6365.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man giving a thumbs-up in front of bright studio lights.
+alt_de: Ein Mann hebt vor hellen Studiolichtern den Daumen.
 place:
 when:
 credit:
@@ -313,8 +313,8 @@ file: IMG_6367.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap holding two glasses in a club.
+alt_de: Ein Mann mit Cap hält in einem Club zwei Gläser.
 place:
 when:
 credit:

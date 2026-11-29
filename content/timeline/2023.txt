@@ -13,8 +13,8 @@ file: 183F71B2-7F1A-4A15-A97C-4BD8A9EEA011.jpg
 size: 1440x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lighting a fire outdoors.
+alt_de: Ein Mann entzündet im Freien eine Feuerstelle.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 533df0a8-bb69-40e2-8657-44841ba5fea1.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with ice-cream cones making wide eyes.
+alt_de: Zwei Männer mit Eistüten reißen die Augen auf.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: B044C429-9683-4BC2-AD83-FDE689AD76C2.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A female DJ at the decks, a blue screen behind her.
+alt_de: Eine DJane am Pult, dahinter eine blaue Leinwand.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: F9B760A7-218A-4B0E-9B70-727702A3A58E.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and sunglasses in front of green alpine pasture.
+alt_de: Ein Mann mit Cap und Sonnenbrille vor einer grünen Almlandschaft.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMG_3501.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and sunglasses in front of a window.
+alt_de: Ein Mann mit Cap und Sonnenbrille vor einem Fenster.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_3593.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a blue beanie at a mountain lift in the snow.
+alt_de: Ein Mann mit blauer Mütze an einer Bergbahn im Schnee.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_3603.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding up a beer on a terrace in the snow.
+alt_de: Ein Mann hält auf einer Terrasse im Schnee ein Bier hoch.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_4044.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man drinking at a window, the sun setting outside.
+alt_de: Ein Mann trinkt am Fenster, draußen geht die Sonne unter.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMG_6679.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a wooden jetty leading out into the water.
+alt_de: Ein Mann auf einem Holzsteg, der ins Wasser führt.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMG_6729_jpg.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and a dog on a path.
+alt_de: Ein Mann mit Cap und ein Hund auf einem Weg.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: IMG_7127.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in front of a brightly painted wall.
+alt_de: Ein Mann vor einer bunt bemalten Hauswand.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMG_7296.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with sunglasses in his hair on open ground.
+alt_de: Ein Mann mit Sonnenbrille im Haar auf einem offenen Gelände.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: IMG_8044.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting at the window of a train.
+alt_de: Ein Mann sitzt am Fenster eines Zuges.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMG_8548.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a meadow, wooded mountains behind.
+alt_de: Ein Mann auf einer Wiese, dahinter bewaldete Berge.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMG_9048_jpg.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a dog in a harness.
+alt_de: Ein Mann hält einen Hund mit Geschirr im Arm.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: Snapshot_20230499_190400.jpg
 size: 1800x900
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting in a wide mountain landscape beneath high clouds.
+alt_de: Ein Mann sitzt in einer weiten Berglandschaft unter hohen Wolken.
 place:
 when:
 credit:

@@ -13,8 +13,8 @@ file: Timeline_13_01.jpg
 size: 1800x1227
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in a parka at a viewpoint, a hazy city behind him.
+alt_de: Ein junger Mann im Parka an einem Aussichtspunkt, dahinter eine Stadt im Dunst.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_70_02.jpg
 size: 1800x1252
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A climber abseiling down a pale rock face.
+alt_de: Ein Kletterer seilt sich an einer hellen Felswand ab.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_70_03.jpg
 size: 1800x1248
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A climber hanging on the rope on an overgrown rock face.
+alt_de: Ein Kletterer hängt im Seil an einer bewachsenen Felswand.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_101_04.jpg
 size: 1800x1283
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man kneeling on a golf green, lining up a putt.
+alt_de: Ein junger Mann kniet auf einem Golfgrün und zielt auf das Loch.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_117_01.jpg
 size: 1800x1770
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man sitting on a concrete wall, the skyline of San Francisco across the water.
+alt_de: Ein junger Mann sitzt auf einer Betonmauer, dahinter über dem Wasser die Skyline von San Francisco.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_117_04.jpg
 size: 1800x1300
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in sunglasses standing in front of the Golden Gate Bridge.
+alt_de: Ein junger Mann mit Sonnenbrille steht vor der Golden Gate Bridge.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: USA5.jpg
 size: 1201x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Passengers boarding an American Airlines aircraft by the stairs.
+alt_de: Fluggäste steigen über eine Gangway in eine Maschine von American Airlines.
 place:
 when:
 credit:

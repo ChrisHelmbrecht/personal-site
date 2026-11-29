@@ -13,8 +13,8 @@ file: 1panorama_03_Terrasse_ohne_dubel_25cm_72dpi.jpg
 size: 1800x579
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People standing on a terrace by the sea at sunset.
+alt_de: Leute stehen bei Sonnenuntergang auf einer Terrasse am Meer.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Copy of IMGP0956.jpg
 size: 1800x1348
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A white roof terrace looking out to sea.
+alt_de: Eine weiße Dachterrasse mit Blick aufs Meer.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: F1000031-3.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Red Square at night, the Historical Museum and a Kremlin tower lit up.
+alt_de: Der Rote Platz bei Nacht, das Historische Museum und ein Kremlturm beleuchtet.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: IMAG0144-5.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a long-haired man on a Moscow street with cars.
+alt_de: Porträt eines Mannes mit langen Haaren an einer Moskauer Straße mit Autos.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMAG0165.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A Stalin skyscraper in silhouette at sunset, a bright flare of light beside it.
+alt_de: Ein Stalin-Hochhaus als Silhouette im Sonnenuntergang, daneben ein greller Lichtschein.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMGP1282-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a dark jacket on a dark ridge in the evening light.
+alt_de: Ein Mann in dunkler Jacke auf einem dunklen Grat im Abendlicht.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMGP7868.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman with a drink beside a yellow surfboard.
+alt_de: Eine Frau mit einem Getränk neben einem gelben Surfbrett.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMGP8115.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a rucksack in a dry mountain landscape.
+alt_de: Ein Mann mit Rucksack in einer trockenen Berglandschaft.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: PICT0051-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large terraced hotel complex with palm trees.
+alt_de: Eine große, terrassenförmige Hotelanlage mit Palmen.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: PICT0064.jpg
 size: 1800x1348
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A view across the sea with surf, palm trees in the foreground.
+alt_de: Blick über das Meer mit Brandung, im Vordergrund Palmen.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: PICT0134-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The Teide above a town, its summit under snow.
+alt_de: Der Teide über einer Stadt, der Gipfel verschneit.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: PICT0161.jpg
 size: 1800x1328
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A steep dark coastline with spray and haze in front of it.
+alt_de: Eine steile dunkle Küste, Gischt und Dunst davor.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Timeline_89_03.jpg
 size: 1800x1283
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a coastline, someone sitting in the foreground.
+alt_de: Schwarzweiß: eine Küstenlinie, im Vordergrund sitzt jemand.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMAG0008.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man resting his head on his hand, an ornate bar behind him.
+alt_de: Ein Mann stützt den Kopf in die Hand, hinter ihm eine verzierte Bar.
 place:
 when:
 credit:

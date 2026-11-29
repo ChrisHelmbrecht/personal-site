@@ -13,8 +13,8 @@ file: Timeline_19_01.jpg
 size: 1800x1089
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in sunglasses leaning in the open door of a vehicle.
+alt_de: Ein junger Mann mit Sonnenbrille lehnt in der geöffneten Tür eines Fahrzeugs.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_23_05.jpg
 size: 1287x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in uniform standing by a patrol car with a blue light.
+alt_de: Ein Mann in Uniform steht an einem Einsatzfahrzeug mit Blaulicht.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_24_01.jpg
 size: 1800x1108
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A helicopter lifting off just above the roof of a house.
+alt_de: Ein Hubschrauber startet dicht über einem Hausdach.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_24_02.jpg
 size: 1800x1087
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A helicopter with its doors open standing on a lawn, men beside it.
+alt_de: Ein Hubschrauber mit offenen Türen steht auf einer Wiese, Männer daneben.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_24_03.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A yard with equipment lined up in front of a long building.
+alt_de: Ein Hof mit aufgereihtem Gerät vor einem langen Gebäude.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_53_05.jpg
 size: 1800x1279
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone sitting in the snow on a slope with ski lifts.
+alt_de: Jemand sitzt im Schnee an einem Hang mit Skiliften.
 place:
 when:
 credit:

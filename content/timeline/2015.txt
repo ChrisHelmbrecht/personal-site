@@ -13,8 +13,8 @@ file: 2015-08-13 15.38.55.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men photographing themselves on a meadow.
+alt_de: Zwei Männer fotografieren sich auf einer Wiese selbst.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: DSC00499.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses in front of a glacier.
+alt_de: Ein Mann mit Sonnenbrille vor einem Gletscher.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: DSC00836.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men on a golf course, one taking a shot.
+alt_de: Zwei Männer auf einem Golfplatz, einer schlägt ab.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: DSC01170.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people in front of a map showing the sectors of Berlin.
+alt_de: Zwei Leute vor einer Karte mit den Sektoren Berlins.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: DSC03525.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man photographing himself on an alpine pasture.
+alt_de: Ein Mann fotografiert sich auf einer Alm selbst.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: DSC_0554.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks in front of a window wall with the city lights beyond.
+alt_de: Ein DJ am Pult vor einer Fensterfront mit Lichtern der Stadt.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: DSC_0697.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with bottles in a shop.
+alt_de: Zwei Männer mit Flaschen in einem Laden.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: g0010396.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man swimming underwater towards the camera.
+alt_de: Ein Mann schwimmt unter Wasser auf die Kamera zu.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: #cbfcd632f802
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A DJ at the decks with a child standing beside him.
+alt_de: Ein DJ am Pult, neben ihm steht ein Kind.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: IMG_2898-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man and a woman in a fur coat at a party.
+alt_de: Ein Mann und eine Frau im Pelzmantel auf einer Party.
 place:
 when:
 credit:
@@ -144,8 +144,8 @@ file: #41f646f5fb8a
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a jumper and scarf in a room.
+alt_de: Ein Mann in Pullover und Schal in einem Raum.
 place:
 when:
 credit:
@@ -158,8 +158,8 @@ file: #9b149175fbfe
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man, a child and a woman drawing together at a table.
+alt_de: Ein Mann, ein Kind und eine Frau malen gemeinsam an einem Tisch.
 place:
 when:
 credit:
@@ -172,8 +172,8 @@ file: #66e224f4f413
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Black and white: a man and a child on a bed, a dog in front of them.
+alt_de: Schwarzweiß: ein Mann und ein Kind auf einem Bett, davor ein Hund.
 place:
 when:
 credit:
@@ -186,8 +186,8 @@ file: Фото11.jpg
 size: 1800x1518
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a suit and a woman with a glass of sparkling wine at a party.
+alt_de: Ein Mann im Anzug und eine Frau mit Sektglas auf einer Feier.
 place:
 when:
 credit:

@@ -13,8 +13,8 @@ file: 14021-2.jpg
 size: 1800x1206
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A crowded party beneath a large paper lantern.
+alt_de: Eine volle Party unter einer großen Papierlampe.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: IMG_0368-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man photographing himself in a car on a city street.
+alt_de: Ein Mann fotografiert sich im Auto auf einer Stadtstraße selbst.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: IMG_0649.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People in a flat, records and bottles on the table.
+alt_de: Leute in einer Wohnung, auf dem Tisch Platten und Flaschen.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: IMG_0854.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An event ground at sunset with a marquee beside it.
+alt_de: Ein Veranstaltungsgelände im Abendrot, daneben ein Zelt.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMG_0894-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A bar with someone dancing on a podium above the guests.
+alt_de: Eine Bar, über den Gästen tanzt jemand auf einem Podest.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_0909.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A crowd standing in a dark hall.
+alt_de: Eine Menschenmenge steht in einem dunklen Saal.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_1032-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flat cap and tracksuit top in a room.
+alt_de: Ein Mann mit Schiebermütze und Trainingsjacke in einem Raum.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_1070-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A winter fair strung with lights, people skating.
+alt_de: Ein Winterjahrmarkt mit Lichterketten, Leute laufen Schlittschuh.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMG_1108-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two women dancing in front of a painted wall.
+alt_de: Zwei Frauen tanzen vor einer bemalten Wand.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMG_1110-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowy square at night, people in the light of the lamps.
+alt_de: Ein verschneiter Platz bei Nacht, Leute im Licht der Laternen.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: IMG_1133-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An underpass lined with kiosks, people walking through.
+alt_de: Eine Unterführung mit Kiosken, Leute gehen hindurch.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMG_1160-4.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A huge crowd in a vaulted hall.
+alt_de: Eine riesige Menschenmenge in einer gewölbten Halle.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: IMG_1181-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men posing at a party.
+alt_de: Drei Männer posieren auf einer Party.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMG_1273.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A table covered with glasses, candles and ashtrays.
+alt_de: Ein Tisch voller Gläser, Kerzen und Aschenbecher.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMG_1351-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: An airliner standing on a snowy apron.
+alt_de: Ein Verkehrsflugzeug steht auf einem verschneiten Vorfeld.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: IMG_1362-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses and a flat cap sitting in a golf cart.
+alt_de: Ein Mann mit Sonnenbrille und Schiebermütze sitzt in einem Golfwagen.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: IMG_1416-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A dark room in red light, people along the wall.
+alt_de: Ein dunkler Raum in rotem Licht, Leute an der Wand.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: IMG_1424-6.jpg
 size: 1800x1351
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing at a reception desk in a gallery.
+alt_de: Ein Mann steht an einem Empfangstresen in einer Galerie.
 place:
 when:
 credit:
@@ -247,8 +247,8 @@ file: IMG_1562-3.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: At a party, a woman with lettering on her lower back.
+alt_de: Auf einer Party, eine Frau mit einem Schriftzug auf dem unteren Rücken.
 place:
 when:
 credit:
@@ -260,8 +260,8 @@ file: IMG_1563.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman showing lettering on her lower back.
+alt_de: Eine Frau zeigt einen Schriftzug auf ihrem unteren Rücken.
 place:
 when:
 credit:
@@ -273,8 +273,8 @@ file: IMG_1700.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a flat cap at night, trails of light around him.
+alt_de: Ein Mann mit Schiebermütze bei Nacht, um ihn herum Lichtspuren.
 place:
 when:
 credit:
@@ -286,8 +286,8 @@ file: IMGP6233.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A turntable standing on a sideboard.
+alt_de: Ein Plattenspieler steht auf einer Kommode.
 place:
 when:
 credit:
@@ -299,8 +299,8 @@ file: IMGP6300.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A dance floor in blue light.
+alt_de: Eine Tanzfläche in blauem Licht.
 place:
 when:
 credit:
@@ -312,8 +312,8 @@ file: IMGP6316.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A river at night with lit bridges and a boat.
+alt_de: Ein Fluss bei Nacht mit beleuchteten Brücken und einem Schiff.
 place:
 when:
 credit:
@@ -325,8 +325,8 @@ file: IMGP6564.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie and sunglasses on the beach.
+alt_de: Ein Mann mit Mütze und Sonnenbrille am Strand.
 place:
 when:
 credit:
@@ -338,8 +338,8 @@ file: IMGP6599.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: The sign of an elevated railway station reading Rockaway Park Beach 116 St.
+alt_de: Das Schild einer Hochbahnstation mit der Aufschrift Rockaway Park Beach 116 St.
 place:
 when:
 credit:
@@ -365,8 +365,8 @@ file: PICT0006-8.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three men in ski goggles sitting on a chairlift.
+alt_de: Drei Männer mit Skibrillen sitzen in einem Sessellift.
 place:
 when:
 credit:
@@ -378,8 +378,8 @@ file: SoccerRedHook_PortmannF0286-3.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Seen from below: someone lying with their feet up beneath trees.
+alt_de: Blick von unten: jemand liegt mit hochgelegten Füßen unter Bäumen.
 place:
 when:
 credit:
@@ -405,8 +405,8 @@ file: IMG_0369-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting side by side in a car.
+alt_de: Zwei Männer sitzen nebeneinander in einem Auto.
 place:
 when:
 credit:

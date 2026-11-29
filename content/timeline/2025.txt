@@ -13,8 +13,8 @@ file: IMG_0266.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men at a summit cross against a blue sky.
+alt_de: Zwei Männer an einem Gipfelkreuz vor blauem Himmel.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: IMG_1060.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in helmets, photographed from above.
+alt_de: Zwei Männer mit Helmen, von oben fotografiert.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: IMG_1188.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in white sunglasses and a beanie outdoors.
+alt_de: Ein Mann mit weißer Sonnenbrille und Mütze im Freien.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: IMG_1410.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a platform beneath a sign reading Würzburg Hbf.
+alt_de: Ein Mann am Bahnsteig unter dem Schild Würzburg Hbf.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMG_1611.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a man with tousled hair in front of a written-on blackboard.
+alt_de: Porträt eines Mannes mit zerzaustem Haar vor einer beschriebenen Tafel.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_1715.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a blue beanie drinking a beer.
+alt_de: Ein Mann mit blauer Mütze trinkt ein Bier.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_2048.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a climbing helmet on a rope on a via ferrata.
+alt_de: Ein Mann mit Kletterhelm am Seil in einem Klettersteig.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_2312.jpg
 size: 1084x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man photographing himself in the mirror of a hotel room.
+alt_de: Ein Mann fotografiert sich im Spiegel eines Hotelzimmers.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: #e30697c5074a
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people on a busy shopping street.
+alt_de: Drei Leute auf einer belebten Einkaufsstraße.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: IMG_2819_jpg.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap in a room with wooden furniture.
+alt_de: Ein Mann mit Cap in einem Raum mit Holzmöbeln.
 place:
 when:
 credit:
@@ -144,8 +144,8 @@ file: IMG_3107.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and sunglasses in front of green trees.
+alt_de: Ein Mann mit Cap und Sonnenbrille vor grünen Bäumen.
 place:
 when:
 credit:
@@ -157,8 +157,8 @@ file: IMG_4450.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men with bottles on the street at night.
+alt_de: Zwei Männer mit Flaschen bei Nacht auf der Straße.
 place:
 when:
 credit:
@@ -170,8 +170,8 @@ file: IMG_4735.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a man with tousled hair against a yellow background.
+alt_de: Porträt eines Mannes mit zerzaustem Haar vor gelbem Hintergrund.
 place:
 when:
 credit:
@@ -183,8 +183,8 @@ file: IMG_4801.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Three people in a club in coloured light.
+alt_de: Drei Leute in einem Club in buntem Licht.
 place:
 when:
 credit:
@@ -196,8 +196,8 @@ file: IMG_6070.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men on an escalator.
+alt_de: Zwei Männer auf einer Rolltreppe.
 place:
 when:
 credit:
@@ -209,8 +209,8 @@ file: IMG_8938_jpg.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a long stick like a bat.
+alt_de: Ein Mann hält einen langen Stock wie einen Schläger.
 place:
 when:
 credit:
@@ -222,8 +222,8 @@ file: IMG_9192.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on a bench in an underground carriage.
+alt_de: Ein Mann sitzt auf einer Bank in einem U-Bahn-Wagen.
 place:
 when:
 credit:
@@ -235,8 +235,8 @@ file: photo-3504_singular_display_fullPicture.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing in a lift with mirrored walls.
+alt_de: Ein Mann steht in einem Aufzug mit Spiegelwänden.
 place:
 when:
 credit:

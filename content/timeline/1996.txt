@@ -13,8 +13,8 @@ file: pirol-3.jpg
 size: 1800x1199
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Close-up of a laughing man in a white helmet with a throat microphone.
+alt_de: Nahaufnahme eines lachenden Mannes mit weißem Helm und Kehlkopfmikrofon.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_21_05.jpg
 size: 1800x1166
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A Federal Border Guard helicopter standing on rocky ground in the mountains.
+alt_de: Ein Hubschrauber des Bundesgrenzschutzes steht auf felsigem Boden im Gebirge.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_22_01.jpg
 size: 1233x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A helicopter hovering just above rocky ground, a man standing in the doorway.
+alt_de: Ein Hubschrauber schwebt dicht über felsigem Boden, ein Mann steht in der Tür.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_22_02.jpg
 size: 1800x1262
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in uniform sitting in the open door of a helicopter.
+alt_de: Ein Mann in Uniform sitzt in der offenen Tür eines Hubschraubers.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_22_03.jpg
 size: 1800x1213
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People in colourful mountain gear with rucksacks beside a helicopter.
+alt_de: Leute mit Rucksäcken in bunter Bergkleidung steigen an einem Hubschrauber aus.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_25_02.jpg
 size: 1800x1252
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a white helmet with a red rucksack, a mountain cirque behind.
+alt_de: Ein Mann mit weißem Helm und rotem Rucksack, dahinter ein Kar.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_35_02.jpg
 size: 1800x1114
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Snowboarders on a slope with flags and obstacles.
+alt_de: Snowboarder auf einem Hang mit Fähnchen und Hindernissen.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_102_02.jpg
 size: 1215x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A skateboarder riding along a street lined with palm trees.
+alt_de: Ein Skateboarder fährt eine Straße zwischen Palmen entlang.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_113_02.jpg
 size: 1800x1233
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two young men with bleached hair at a picnic table, caravans behind them.
+alt_de: Zwei junge Männer mit hell gefärbten Haaren an einem Biertisch, dahinter Wohnwagen.
 place:
 when:
 credit:

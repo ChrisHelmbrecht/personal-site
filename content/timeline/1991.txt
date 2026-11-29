@@ -13,8 +13,8 @@ file: Timeline_23_02.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in uniform side by side, the older one in a light shirt.
+alt_de: Zwei Männer in Uniform nebeneinander, der ältere im hellen Hemd.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_24_04.jpg
 size: 1800x1269
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A helicopter flying over an open field.
+alt_de: Ein Hubschrauber fliegt über ein weites Feld.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_32_02.jpg
 size: 1267x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping over a snowy crest.
+alt_de: Ein Snowboarder springt über eine verschneite Kuppe.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_32_03.jpg
 size: 1800x1173
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman at the wheel of a small red car.
+alt_de: Eine Frau sitzt am Steuer eines roten Kleinwagens.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_109_01.png
 size: 1800x1301
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large group in uniform in several rows in front of a building.
+alt_de: Eine große Gruppe in Uniform in mehreren Reihen vor einem Gebäude.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_109_02.png
 size: 1800x1090
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group photograph of a unit in uniform in front of a building.
+alt_de: Ein Gruppenfoto einer Einheit in Uniform vor einem Gebäude.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_110_01.png
 size: 1800x1198
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A row of men in uniform lined up against the wall of a building.
+alt_de: Eine Reihe Uniformierter steht aufgestellt vor einer Hauswand.
 place:
 when:
 credit:

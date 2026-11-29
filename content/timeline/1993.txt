@@ -13,8 +13,8 @@ file: Timeline_19_02.jpg
 size: 1800x1208
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A helicopter flying low over fields.
+alt_de: Ein Hubschrauber fliegt tief über Felder.
 place:
 when:
 credit:
@@ -40,8 +40,8 @@ file: Timeline_47_01.jpg
 size: 1800x1236
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Snowboarders on a snowy slope, one strapping in.
+alt_de: Snowboarder auf einem verschneiten Hang, einer schnallt sich an.
 place:
 when:
 credit:
@@ -53,8 +53,8 @@ file: Timeline_107_01-Edit.jpg
 size: 1800x1371
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Men in uniform kneeling in the snow at the roadside.
+alt_de: Uniformierte knien im Schnee am Straßenrand.
 place:
 when:
 credit:

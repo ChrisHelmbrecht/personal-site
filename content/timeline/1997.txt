@@ -13,8 +13,8 @@ file: IMGP1846.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large sun tattoo on someone's back.
+alt_de: Ein großes Sonnen-Tattoo auf einem Rücken.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_6_01.jpg
 size: 1800x1192
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on the bed of a pickup truck in a car park.
+alt_de: Ein Mann sitzt auf der Ladefläche eines Pick-ups auf einem Parkplatz.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_35_01.jpg
 size: 1222x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man with papers in his hand standing in a doorway.
+alt_de: Ein junger Mann mit Unterlagen in der Hand steht in einer Tür.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_35_03.jpg
 size: 1800x1152
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone with a rucksack standing on a ridge above a wide valley.
+alt_de: Jemand mit Rucksack steht auf einem Grat über einem weiten Tal.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_40_02.jpg
 size: 1800x1181
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder sliding a rail at night, a flag beside it.
+alt_de: Ein Snowboarder rutscht bei Nacht über eine Rail, daneben eine Fahne.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_48_01.jpg
 size: 1800x1192
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing man in a red jacket and a striped woolly hat.
+alt_de: Ein lachender Mann in roter Jacke und gestreifter Mütze.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_50_01.jpg
 size: 1800x1176
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder jumping off a wooden kicker, mountains behind.
+alt_de: Ein Snowboarder springt von einer hölzernen Schanze, dahinter Berge.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_50_02.jpg
 size: 1800x1212
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder disappearing into the fog on a snowy slope.
+alt_de: Ein Snowboarder verschwindet im Nebel auf einem Schneehang.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_52_02.jpg
 size: 1800x1210
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding a wooden obstacle in the snow.
+alt_de: Ein Snowboarder fährt über ein Holzhindernis im Schnee.
 place:
 when:
 credit:

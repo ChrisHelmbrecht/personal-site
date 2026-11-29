@@ -13,8 +13,8 @@ file: Timeline_8_02.jpg
 size: 1800x1193
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man at a desk with a computer in an office.
+alt_de: Ein junger Mann sitzt an einem Schreibtisch mit Computer in einem Büro.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_10_01.jpg
 size: 1800x1196
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Four people sitting close together in a dim room.
+alt_de: Vier Leute sitzen eng nebeneinander in einem dunklen Raum.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_10_02.jpg
 size: 1201x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A street at night with neon signs, two people walking past.
+alt_de: Eine Straße bei Nacht mit Leuchtreklame, zwei Leute gehen vorbei.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_12_01.jpg
 size: 1800x1208
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two young men pulling faces close to the camera.
+alt_de: Zwei junge Männer schneiden dicht vor der Kamera Grimassen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_12_02.jpg
 size: 1248x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone in a yellow jacket on a snowy ridge beneath a chairlift.
+alt_de: Jemand in gelber Jacke steht auf einem verschneiten Grat unter einem Sessellift.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_55_02.jpg
 size: 1800x1282
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone with a rucksack on a snowy summit, a mountain range behind.
+alt_de: Jemand mit Rucksack steht auf einem verschneiten Gipfel, dahinter eine Bergkette.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_65_02.jpg
 size: 1800x1237
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman leaning against a man in a yellow shirt and cap.
+alt_de: Eine Frau lehnt sich an einen Mann im gelben Shirt mit Cap.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_66_03.jpg
 size: 1800x1165
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People standing behind a table under a tarpaulin at night.
+alt_de: Leute stehen bei Nacht hinter einem Tisch unter einer Plane.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_67_02.jpg
 size: 1800x1158
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People loading planks into an estate car.
+alt_de: Leute laden Bretter in einen Kombi.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_69_01.jpg
 size: 1558x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A polaroid: portrait of a smiling person in a dark coat.
+alt_de: Ein Polaroid: Porträt eines lächelnden Menschen im dunklen Mantel.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: CHRIS-SharpenAI-Focus.jpg
 size: 1523x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a woolly hat in front of the towers of the World Trade Center.
+alt_de: Ein Mann mit Wollmütze vor den Türmen des World Trade Center.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMAG0023.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people in winter hats close together outdoors.
+alt_de: Zwei Leute mit Wintermützen dicht beieinander im Freien.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: IMAG0047-3.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in a corridor, one raising an arm.
+alt_de: Zwei Männer in einem Flur, einer hebt den Arm.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMAG0143.jpg
 size: 1800x1205
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a scarf on a balcony above a street full of traffic.
+alt_de: Ein Mann mit Schal auf einem Balkon über einer Straße mit dichtem Verkehr.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMAG0240.jpg
 size: 1205x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Portrait of a man with long blond hair in a black rollneck.
+alt_de: Porträt eines Mannes mit langen blonden Haaren im schwarzen Rollkragen.
 place:
 when:
 credit:

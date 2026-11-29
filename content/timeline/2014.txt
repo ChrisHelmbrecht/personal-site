@@ -13,8 +13,8 @@ file: 020B2430.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a parka with a fur hood in front of a wooden wall.
+alt_de: Ein Mann im Parka mit Fellkapuze vor einer Holzwand.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: 020B2433.jpg
 size: 1200x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Close portrait of a man with the fur hood of his parka up.
+alt_de: Nahes Porträt eines Mannes mit hochgeschlagener Fellkapuze.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: 020B2475.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple in heavy winter jackets in front of a wooden wall.
+alt_de: Ein Paar in dicken Winterjacken vor einer Holzwand.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: #7f973dc02934
 size: 1015x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a yellow raincoat carrying a child on his chest.
+alt_de: Ein Mann im gelben Regenmantel trägt ein Kind vor der Brust.
 place:
 when:
 credit:
@@ -66,8 +66,8 @@ file: 2014-11-06 23.10.07.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting at a table in a dimly lit bar.
+alt_de: Ein Mann sitzt an einem Tisch in einer schummrigen Bar.
 place:
 when:
 credit:
@@ -79,8 +79,8 @@ file: DSC00164-5.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a room bathed entirely in red light.
+alt_de: Ein Mann in einem ganz in Rot getauchten Raum.
 place:
 when:
 credit:
@@ -92,8 +92,8 @@ file: #5a077b1a9993
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man DJing with a baby in a carrier on his chest.
+alt_de: Ein Mann legt auf, vor der Brust trägt er ein Baby in einer Trage.
 place:
 when:
 credit:
@@ -106,8 +106,8 @@ file: DSC01496.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a fox terrier puppy in a kitchen.
+alt_de: Ein Mann hält in einer Küche einen Foxterrier-Welpen im Arm.
 place:
 when:
 credit:
@@ -119,8 +119,8 @@ file: #cd1503ade6b7
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman holding a baby behind a counter.
+alt_de: Eine Frau mit einem Baby auf dem Arm hinter einem Tresen.
 place:
 when:
 credit:
@@ -133,8 +133,8 @@ file: DSC02187-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a printed T-shirt sitting outdoors in front of trees.
+alt_de: Ein Mann im bedruckten T-Shirt sitzt im Freien vor Bäumen.
 place:
 when:
 credit:
@@ -146,8 +146,8 @@ file: DSC02649-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man holding a bottle up to the camera.
+alt_de: Ein Mann hält eine Flasche in die Kamera.
 place:
 when:
 credit:
@@ -159,8 +159,8 @@ file: DSC02650-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men toasting with bottles on a path.
+alt_de: Zwei Männer stoßen mit Flaschen auf einem Weg an.
 place:
 when:
 credit:
@@ -172,8 +172,8 @@ file: DSC02938-2.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses in a snowy landscape.
+alt_de: Ein Mann mit Sonnenbrille in einer verschneiten Landschaft.
 place:
 when:
 credit:
@@ -185,8 +185,8 @@ file: FHF_3754.jpg
 size: 1201x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two people standing in a hall with tall columns.
+alt_de: Zwei Leute stehen in einer Halle mit hohen Säulen.
 place:
 when:
 credit:
@@ -198,8 +198,8 @@ file: FHF_3802.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two women posing in front of a large mural crowded with figures.
+alt_de: Zwei Frauen posieren vor einem großen Wandgemälde mit vielen Figuren.
 place:
 when:
 credit:
@@ -211,8 +211,8 @@ file: #3eb1d9175faa
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man carrying a child in a back carrier through a wood.
+alt_de: Ein Mann trägt ein Kind in einer Rückentrage durch einen Wald.
 place:
 when:
 credit:
@@ -225,8 +225,8 @@ file: image5-6.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a bandaged head and grazes on his face.
+alt_de: Ein Mann mit verbundenem Kopf und Schürfwunden im Gesicht.
 place:
 when:
 credit:

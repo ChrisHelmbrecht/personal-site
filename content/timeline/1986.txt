@@ -27,8 +27,8 @@ file: Timeline_28_05.jpg
 size: 1208x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A teenager in a checked shirt beside a cabinet with a model on top.
+alt_de: Ein Jugendlicher in kariertem Hemd steht neben einem Schrank, darauf ein Modell.
 place:
 when:
 credit:
@@ -40,8 +40,8 @@ file: Timeline_29_05.jpg
 size: 1800x1331
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in a red tracksuit and cap in a hall, standing in front of a net.
+alt_de: Ein junger Mann in rotem Trainingsanzug und Cap steht in einer Halle vor einem Netz.
 place:
 when:
 credit:
@@ -53,8 +53,8 @@ file: Timeline_100_03.jpg
 size: 1800x1500
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group of teenagers sitting and lying about in a wood-panelled room.
+alt_de: Eine Gruppe Jugendlicher sitzt und liegt in einem holzvertäfelten Raum.
 place:
 when:
 credit:

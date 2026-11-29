@@ -13,8 +13,8 @@ file: IMG_0032.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a blue beanie in heavy falling snow.
+alt_de: Ein Mann mit blauer Mütze im dichten Schneetreiben.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: IMG_0182.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with headphones round his neck in front of a tower block.
+alt_de: Ein Mann mit Kopfhörern um den Hals vor einem Hochhaus.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: IMG_0187.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in green sunglasses in a lift.
+alt_de: Ein Mann mit grüner Sonnenbrille in einem Aufzug.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: IMG_0794.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a rucksack on an alpine meadow below mountains.
+alt_de: Ein Mann mit Rucksack auf einer Almwiese vor Bergen.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: IMG_0917.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple on a boat, a Turkish flag behind them.
+alt_de: Ein Paar auf einem Boot, dahinter eine türkische Flagge.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: IMG_1676.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone standing at the foot of a rock face, a climber above.
+alt_de: Jemand steht am Fuß einer Felswand, oben klettert eine Person.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: IMG_1689.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A couple lying close together.
+alt_de: Ein Paar liegt dicht nebeneinander.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: IMG_1701.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man pointing at the entrance of a cave among autumn leaves.
+alt_de: Ein Mann zeigt auf einen Höhleneingang im Herbstlaub.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: IMG_2423.jpg
 size: 1800x1200
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a suit in a hall with a gallery.
+alt_de: Ein Mann im Anzug in einem Saal mit Galerie.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: IMG_3117.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a path, a group in uniform behind him.
+alt_de: Ein Mann auf einem Weg, hinter ihm eine Gruppe in Uniform.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: IMG_4598.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man asleep with a dog on the pillow.
+alt_de: Ein Mann schläft mit einem Hund auf dem Kissen.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: IMG_5222.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a pink shirt in front of a rock face, a climber behind.
+alt_de: Ein Mann im pinken Shirt vor einer Felswand, dahinter ein Kletterer.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: IMG_5421.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man at a summit cross above the mountains.
+alt_de: Ein Mann an einem Gipfelkreuz über den Bergen.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: IMG_5426.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a climbing harness and rope above a wide valley.
+alt_de: Ein Mann mit Klettergurt und Seil vor einem weiten Tal.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMG_6317.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap and sunglasses by a lake.
+alt_de: Ein Mann mit Cap und Sonnenbrille an einem See.
 place:
 when:
 credit:
@@ -208,8 +208,8 @@ file: IMG_8201.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with windswept hair in front of tower blocks by the water.
+alt_de: Ein Mann mit zerzaustem Haar vor Hochhäusern am Wasser.
 place:
 when:
 credit:
@@ -221,8 +221,8 @@ file: IMG_8583.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man on a beach at sunset.
+alt_de: Ein Mann am Strand bei Sonnenuntergang.
 place:
 when:
 credit:
@@ -234,8 +234,8 @@ file: IMG_9363.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in winter jackets at a mountain station.
+alt_de: Zwei Männer in Winterjacken an einer Bergstation.
 place:
 when:
 credit:
@@ -247,8 +247,8 @@ file: Snapshot_20240251_170200.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding a slope between snowy trees.
+alt_de: Ein Snowboarder fährt einen Hang zwischen verschneiten Bäumen.
 place:
 when:
 credit:
@@ -260,8 +260,8 @@ file: Snapshot_202312363_161200.jpg
 size: 1012x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A snowboarder riding down a slope in falling snow.
+alt_de: Ein Snowboarder fährt bei Schneefall einen Hang hinunter.
 place:
 when:
 credit:

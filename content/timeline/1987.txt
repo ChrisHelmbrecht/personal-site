@@ -13,8 +13,8 @@ file: Timeline_70_01.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A teenager in a straw hat and red T-shirt in a room with posters and a bookshelf.
+alt_de: Ein Jugendlicher mit Strohhut und rotem T-Shirt in einem Zimmer mit Postern und Bücherregal.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_108_01.jpg
 size: 1800x1484
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A teenager in a red T-shirt sitting on a bed in front of a wall of graffiti.
+alt_de: Ein Jugendlicher in rotem T-Shirt sitzt auf einem Bett vor einer Wand mit Graffiti.
 place:
 when:
 credit:

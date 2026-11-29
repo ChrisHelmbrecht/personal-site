@@ -13,8 +13,8 @@ file: Timeline_15_02.jpg
 size: 1800x1280
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Reeds and grass in a field in the evening light, a mast behind.
+alt_de: Schilf und Gras auf einer Wiese in der Abendsonne, dahinter ein Mast.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: Timeline_15_05.jpg
 size: 1800x1295
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A large group in green uniforms lined up in rows for a group photograph outdoors.
+alt_de: Eine große Gruppe in grünen Uniformen steht in Reihen für ein Gruppenfoto im Freien.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: Timeline_18_01.jpg
 size: 1137x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in uniform standing in front of an armoured vehicle.
+alt_de: Ein Mann in Uniform steht vor einem gepanzerten Fahrzeug.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: Timeline_18_02.jpg
 size: 1800x1100
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Eight young men in green uniforms standing side by side.
+alt_de: Acht junge Männer in grünen Uniformen stehen nebeneinander.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_18_03.jpg
 size: 1800x1240
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A border crossing in fog, a German and an American flag beside it.
+alt_de: Ein Grenzübergang im Nebel, daneben eine deutsche und eine amerikanische Fahne.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_18_05.jpg
 size: 1245x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A young man in a denim jacket at the open boot of a car.
+alt_de: Ein junger Mann in Jeansjacke steht am offenen Kofferraum eines Autos.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_20_04.jpg
 size: 1800x1239
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group of men in uniform standing together outdoors in winter.
+alt_de: Eine Gruppe Uniformierter steht im Winter im Freien zusammen.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_28_03.jpg
 size: 1800x1214
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A skateboarder riding a ramp, onlookers behind.
+alt_de: Ein Skateboarder fährt eine Rampe, dahinter Zuschauer.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_47_03.jpg
 size: 1800x1238
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in uniform sitting on a bed in a barrack room.
+alt_de: Ein Mann in Uniform sitzt auf einem Bett in einem Stubenzimmer.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_48_01.jpg
 size: 1800x1192
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing young man in a red jacket and woolly hat.
+alt_de: Ein lachender junger Mann in roter Jacke und Wollmütze.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: Timeline_54_03.jpg
 size: 1800x1201
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People unpacking gear from the open boot of a car, snow and mountains behind.
+alt_de: Leute packen am offenen Kofferraum Ausrüstung aus, dahinter Schnee und Berge.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: Timeline_54_04.jpg
 size: 1800x1221
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A skateboarder on a ramp in front of a graffiti wall.
+alt_de: Ein Skateboarder auf einer Rampe vor einer Graffitiwand.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Timeline_101_02.jpg
 size: 1800x1345
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in uniform lying on stony ground behind a large kit bag.
+alt_de: Ein Mann in Uniform liegt auf steinigem Boden hinter einer großen Tasche.
 place:
 when:
 credit:

@@ -13,8 +13,8 @@ file: #ffd8d89a425e
 size: 1440x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man, a child and a dog on a hiking path in the mountains.
+alt_de: Ein Mann, ein Kind und ein Hund auf einem Wanderweg in den Bergen.
 place:
 when:
 credit:
@@ -27,8 +27,8 @@ file: 14CBD6D5-DA7E-47AC-A46B-0E27D336D6F8.jpg
 size: 1800x1356
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie in front of a snowy slope.
+alt_de: Ein Mann mit Mütze vor einer verschneiten Piste.
 place:
 when:
 credit:
@@ -40,8 +40,8 @@ file: 62C37EE2-2FF0-455E-807A-7AB9E8C08C8C.jpg
 size: 1800x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a blue beanie pulling a face.
+alt_de: Ein Mann mit blauer Mütze zieht eine Grimasse.
 place:
 when:
 credit:
@@ -53,8 +53,8 @@ file: 2022-11-05 20-56-09.jpg
 size: 1778x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting with a dog on a train.
+alt_de: Ein Mann sitzt mit einem Hund im Zug.
 place:
 when:
 credit:
@@ -66,8 +66,8 @@ file: C7E6110D-DA59-4404-99A7-08AC278F08E2.jpg
 size: 1013x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in sunglasses and earphones outdoors.
+alt_de: Ein Mann mit Sonnenbrille und Kopfhörern im Freien.
 place:
 when:
 credit:
@@ -79,8 +79,8 @@ file: c14b3823-2317-4c4c-a692-d13951ee18e7.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men in front of Munich's town hall.
+alt_de: Zwei Männer vor dem Münchner Rathaus.
 place:
 when:
 credit:
@@ -92,8 +92,8 @@ file: D0FA33DA-4EEE-4F9F-B317-9E744A6F8B68.jpg
 size: 1800x1015
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man drinking from a cup at a market.
+alt_de: Ein Mann trinkt auf einem Markt aus einer Tasse.
 place:
 when:
 credit:
@@ -105,8 +105,8 @@ file: DSC09780.jpg
 size: 1800x1011
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: People working at laptops at a long table.
+alt_de: Leute arbeiten an Laptops an einem langen Tisch.
 place:
 when:
 credit:
@@ -118,8 +118,8 @@ file: GOPR5518.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a hooded crow on his shoulder in a park.
+alt_de: Ein Mann mit einer Nebelkrähe auf der Schulter im Park.
 place:
 when:
 credit:
@@ -131,8 +131,8 @@ file: IMG-20220606-WA0023.jpg
 size: 1347x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man feeding a crow perched on his hand.
+alt_de: Ein Mann füttert eine Krähe, die auf seiner Hand sitzt.
 place:
 when:
 credit:
@@ -144,8 +144,8 @@ file: IMG_0693_jpg.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man nestling against a dog.
+alt_de: Ein Mann schmiegt sich an einen Hund.
 place:
 when:
 credit:
@@ -157,8 +157,8 @@ file: IMG_2212.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A crow in a flat, a man laughing beside it.
+alt_de: Eine Krähe sitzt in einer Wohnung, daneben lacht ein Mann.
 place:
 when:
 credit:
@@ -170,8 +170,8 @@ file: IMG_3491-2.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A television showing a man in a cap being interviewed.
+alt_de: Ein Fernseher zeigt einen Mann mit Cap im Interview.
 place:
 when:
 credit:
@@ -183,8 +183,8 @@ file: IMG_6829.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a dog on his lap on a train.
+alt_de: Ein Mann hält in einem Zug einen Hund auf dem Schoß.
 place:
 when:
 credit:
@@ -196,8 +196,8 @@ file: IMG_7548.jpg
 size: 1353x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man with a crow on his shoulder.
+alt_de: Ein Mann mit einer Krähe auf der Schulter.
 place:
 when:
 credit:
@@ -209,8 +209,8 @@ file: IMG_8924.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting beside an old television set in a room.
+alt_de: Ein Mann sitzt neben einem alten Fernseher in einem Zimmer.
 place:
 when:
 credit:
@@ -222,8 +222,8 @@ file: IMG_9402.jpg
 size: 1350x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a beanie in a lift.
+alt_de: Ein Mann mit Mütze in einem Aufzug.
 place:
 when:
 credit:
@@ -235,8 +235,8 @@ file: Snapshot_20230240_210200.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A wide-angle shot of a room in warm light.
+alt_de: Weitwinkelaufnahme eines Zimmers in warmem Licht.
 place:
 when:
 credit:
@@ -248,8 +248,8 @@ file: Untitled-13.jpg
 size: 1800x1012
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a cap beside a sign reading Staff only.
+alt_de: Ein Mann mit Cap, daneben ein Schild mit der Aufschrift Staff only.
 place:
 when:
 credit:

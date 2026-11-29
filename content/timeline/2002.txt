@@ -13,8 +13,8 @@ file: CHINESENYEAR368.jpg
 size: 1800x1181
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a yellow shirt standing in the cabin of an old aircraft.
+alt_de: Ein Mann im gelben Shirt steht in der Kabine eines alten Flugzeugs.
 place:
 when:
 credit:
@@ -26,8 +26,8 @@ file: IMAG0018-7.jpg
 size: 1203x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man walking across a wide, empty beach.
+alt_de: Ein Mann geht über einen weiten, leeren Strand.
 place:
 when:
 credit:
@@ -39,8 +39,8 @@ file: IMGP1512.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man leaning on a wall, looking out over a coastal town.
+alt_de: Ein Mann lehnt an einer Mauer und blickt über eine Küstenstadt.
 place:
 when:
 credit:
@@ -52,8 +52,8 @@ file: PICT0069.jpg
 size: 1800x1348
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A tabby cat lying on a bed beside a laptop.
+alt_de: Eine getigerte Katze liegt auf einem Bett neben einem Laptop.
 place:
 when:
 credit:
@@ -65,8 +65,8 @@ file: Timeline_57_02.jpg
 size: 1800x1237
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Someone standing on Red Square in winter, the Kremlin wall and its towers behind.
+alt_de: Jemand steht im Winter auf dem Roten Platz, dahinter die Kremlmauer und ihre Türme.
 place:
 when:
 credit:
@@ -78,8 +78,8 @@ file: Timeline_58_01.jpg
 size: 1800x1181
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a green jacket in front of the long red building on Red Square.
+alt_de: Ein Mann in grüner Jacke vor dem langen roten Gebäude am Roten Platz.
 place:
 when:
 credit:
@@ -91,8 +91,8 @@ file: Timeline_59_01.jpg
 size: 1800x1165
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A group standing at night on a terrace above the lights of the city.
+alt_de: Eine Gruppe steht nachts auf einer Terrasse über den Lichtern der Stadt.
 place:
 when:
 credit:
@@ -104,8 +104,8 @@ file: Timeline_88_03.jpg
 size: 1165x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man lying bare-chested on rocks by the sea.
+alt_de: Ein Mann liegt mit nacktem Oberkörper auf Felsen am Meer.
 place:
 when:
 credit:
@@ -117,8 +117,8 @@ file: Timeline_89_01.jpg
 size: 1800x1197
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man sitting on rocks on a rugged coast.
+alt_de: Ein Mann sitzt auf Felsen an einer rauen Küste.
 place:
 when:
 credit:
@@ -130,8 +130,8 @@ file: Timeline_90_02.jpg
 size: 1800x1242
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man standing in a volcanic landscape with pines, a mountain behind.
+alt_de: Ein Mann steht in einer Vulkanlandschaft mit Kiefern, dahinter ein Berg.
 place:
 when:
 credit:
@@ -143,8 +143,8 @@ file: Timeline_90_03.jpg
 size: 1183x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man in a sleeveless shirt on a terrace by the sea at dusk.
+alt_de: Ein Mann im ärmellosen Shirt auf einer Terrasse in der Dämmerung am Meer.
 place:
 when:
 credit:
@@ -156,8 +156,8 @@ file: Timeline_91_03.jpg
 size: 1800x1185
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A laughing man with sunglasses pushed into his hair, sitting at a table.
+alt_de: Ein lachender Mann mit Sonnenbrille im Haar an einem Tisch.
 place:
 when:
 credit:
@@ -169,8 +169,8 @@ file: Timeline_95_01.jpg
 size: 1800x1197
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A man crouching among pale boulders.
+alt_de: Ein Mann kauert zwischen hellen Felsbrocken.
 place:
 when:
 credit:
@@ -182,8 +182,8 @@ file: 4ac4528d-e0d2-462b-bb6d-4a627f08429e.jpg
 size: 1800x1350
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: Two men sitting at a bar table at night.
+alt_de: Zwei Männer sitzen nachts an einem Bartisch.
 place:
 when:
 credit:
@@ -195,8 +195,8 @@ file: IMGP7868_1.jpg
 size: 1800x1352
 caption_en:
 caption_de:
-alt_en:
-alt_de:
+alt_en: A woman standing in a room beside a yellow surfboard.
+alt_de: Eine Frau steht in einem Raum neben einem gelben Surfbrett.
 place:
 when:
 credit:
