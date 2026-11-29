@@ -326,6 +326,26 @@ def hang():
     return tiles, (max(ends) - G if tiles else 0), R * (H + G) - G, span
 
 
+# The marker on the line: a Moscow metro car of the 1970s, from the side, drawn in the site's own line (ribbed below the windows,
+# four double doors, vents on the roof). Like the real ones it carries a four-digit number on its side: here that is the year
+# the wall is at. Lines take the text colour, the body the ground it stands on, so it is ink on paper and paper on ink alike.
+def car():
+    doors = ''.join(f'M{x} 11.5h14v21M{x} 11.5v21M{x + 7} 11.5v21' for x in (19, 46, 90, 117))
+    panes = ''.join(f'<rect x="{x + 1.6}" y="13.6" width="3.8" height="7" rx=".8"/><rect x="{x + 8.6}" y="13.6" width="3.8" height="7" rx=".8"/>' for x in (19, 46, 90, 117))
+    windows = ''.join(f'<rect x="{x}" y="13.2" width="{w}" height="7.4" rx="1"/>' for x, w in ((9, 6.5), (36.5, 6), (62.5, 11.5), (76, 11.5), (107.5, 6), (134.5, 6.5)))
+    spans = ((5.5, 13.5), (33, 13), (104, 13), (131, 13.5))
+    ribs = ''.join(f'M{x} {y}h{w}' for y in (26.2, 29.4) for x, w in spans)
+    wheels = ''.join(f'<circle class="body" cx="{x}" cy="38.6" r="3.3"/>' for x in (21, 37, 113, 129))
+    return ('<span class="mw-car" id="mw-car" aria-hidden="true" hidden><svg viewBox="0 0 150 44" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" focusable="false">'
+            '<path d="M23 6.2h9M51 6.2h9M90 6.2h9M118 6.2h9" stroke-width="2.2"/>'
+            '<path class="body" d="M11 8.5h128a5.5 5.5 0 0 1 5.5 5.5v18.5h-139V14A5.5 5.5 0 0 1 11 8.5z"/>'
+            f'<path d="{"".join(f"M{x} 22.6h{w}" for x, w in spans)}M60 22.6h30" stroke-width="1"/><path d="{ribs}" stroke-width=".7" opacity=".6"/>'
+            f'<path d="{doors}" stroke-width="1"/><g stroke-width=".9">{panes}{windows}</g>'
+            '<rect class="body" x="5.5" y="32.5" width="139" height="10.4" stroke="none"/>'      # nothing of the line's stations shows between the wheels
+            '<path d="M2 30.5h3.5M144.5 30.5H148"/><path d="M60 32.5v3.6h30v-3.6M15 36.2h28M107 36.2h28" stroke-width="1"/>'
+            f'{wheels}</svg><b id="mw-car-no"></b></span>')
+
+
 def wall(lang):
     t = T[lang]
     tiles, W, HH, span = hang()
@@ -352,7 +372,7 @@ def wall(lang):
     <div class="mw-foot" id="mw-foot">
       <p class="mw-tools"><span class="mw-now tag" id="mw-now" aria-live="polite"></span><span class="tag mw-touch" id="mw-touch" hidden>{t["touch"]}</span>
         <button type="button" id="mw-light" aria-pressed="false" aria-label="{esc(t["light_hint"])}" hidden>{t["light_on"]}</button><button type="button" id="mw-mode" aria-label="{esc(t["calm_hint"])}" hidden>{t["calm"]}</button></p>
-      <nav class="metro" id="metro" aria-label="{t["years"]}"><ol>{stations}</ol></nav>
+      <nav class="metro" id="metro" aria-label="{t["years"]}">{car()}<ol>{stations}</ol></nav>
     </div>
     <ol class="tl-years mw-years" id="mw-years">{lis}</ol>
     <p class="tag tl-notice">{t["notice"]}</p>

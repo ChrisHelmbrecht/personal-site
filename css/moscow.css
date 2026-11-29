@@ -31,6 +31,14 @@
 .metro a[aria-current] b { text-decoration: underline; text-underline-offset: 4px; }
 .mw-years { margin-top: 44px; }
 
+/* the car on the line: a Moscow metro car of the 1970s, its number the year the wall is at. It rides with the wall (js/moscow.js) */
+.mw-car { position: absolute; left: 0; top: 0; z-index: 1; width: var(--cw); pointer-events: none; --cw: 168px; }
+.mw-car[hidden] { display: none; }
+.mw-car svg { display: block; width: 100%; height: auto; overflow: visible; }
+.mw-car .body { fill: var(--ground); }
+.mw-car b { position: absolute; left: 40%; width: 20%; top: 53%; height: 20%; display: grid; place-items: center; font: 500 calc(var(--cw) * .068)/1 var(--mono); letter-spacing: .05em; }
+.mw-car::after { content: ""; position: absolute; left: 3%; right: 3%; top: 95.2%; height: 14px; margin-top: -1.5px; background: var(--ground); border-top: 1.5px solid currentColor; }      /* under the car the line is plain track: the car is the station there */
+
 /* --- the wall: only once the script has built it */
 .mw-wall[hidden] { display: none; }
 html.mw-on, html.mw-on body { height: 100%; overflow: hidden; }
@@ -52,7 +60,8 @@ html.mw-on .mw-foot > * { pointer-events: auto; }
 html.mw-on .mw-foot .tag { color: rgba(230, 232, 229, .86); }
 html.mw-on .mw-tools button { color: var(--card); border-color: var(--card); }
 html.mw-on .mw-tools button:hover, html.mw-on .mw-tools button[aria-pressed="true"] { background: var(--card); border-color: var(--card); color: var(--ink-deep); }
-html.mw-on .metro { color: var(--card); --ground: #0d1b46; }
+html.mw-on .metro { position: relative; color: var(--card); --ground: #0d1b46; }
+html.mw-on .metro ol { position: relative; padding-top: calc(var(--cw, 168px) * .293 - 6px); }
 html.mw-on .metro a span { color: rgba(230, 232, 229, .8); }
 html.mw-on .metro ol { scrollbar-width: none; }
 html.mw-on .metro ol::-webkit-scrollbar { display: none; }
@@ -83,6 +92,8 @@ html.mw-on .mw :focus-visible { outline-color: var(--card); }
   html.mw-on .mw-head { top: calc(92px + env(safe-area-inset-top, 0px)); }
   html.mw-on .mw-foot { padding-top: 46px; }
   .metro a { min-width: 54px; }
+  .mw-car { --cw: 150px; }
+  html.mw-on .metro ol { padding-top: calc(150px * .293 - 6px); }
 }
 @media (max-height: 520px) and (orientation: landscape) {
   html.mw-on .mw-head { display: none; }
@@ -91,6 +102,9 @@ html.mw-on .mw :focus-visible { outline-color: var(--card); }
   .mw-touch { display: none; }
   .metro a { min-height: 50px; gap: 4px; padding-top: 7px; }
   .metro li::before { top: 13px; }
+  .mw-car { --cw: 116px; }
+  .mw-car::after { height: 8px; }
+  html.mw-on .metro ol { padding-top: calc(116px * .293 - 6px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .mw-tile img, .mw-dark, .mw-dark::before, .mw-lamp { transition: none; }

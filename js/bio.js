@@ -269,12 +269,13 @@
     large: ['assets/pano/tenerife-4k.mp4', PANO[0]], small: ['assets/pano/tenerife-2k.mp4', PANO[1]] }, b)).catch(() => {});
   document.querySelectorAll('.plate[data-plate="tenerife"] .secret').forEach(b => b.addEventListener('click', () => around(b)));
   // Saint Basil's is the door to "After hours", the party photographs from Moscow (moscow.html). The door is a plain link over
-  // the engraving, like New York's; here it is given its entrance. The three large domes open like doors, each as two leaves
-  // turning on their outer edges, the dark behind them takes the page, and only then does the page change, into a room that is
-  // dark from its first moment. A good second, once, on a click. With reduced motion, or a click that asks for a new tab, the
-  // link is just a link. The leaves are cut from the plate by scripts/domes.py, which also prints this table.
-  const DOMES = { w: 353, h: 129, domes: [{ box: [4.667, 43.035, 18, 14.609], axis: 62.96, h: 129, leaves: [[0, 68], [70, 40]] }, { box: [21.833, 37.826, 20.5, 14.383], axis: 52.85, h: 127, leaves: [[112, 65], [179, 58]] },
-    { box: [74.833, 37.826, 18.667, 14.383], axis: 51.79, h: 127, leaves: [[239, 58], [299, 54]] }] };
+  // the engraving, like New York's; here it is given its entrance. The cathedral's own doors are the way in: the black
+  // archways at its foot grow, each in its own shape, until their dark has taken the page, and only then does the page change,
+  // into a room that is dark from its first moment. A second, once, on a click. With reduced motion, or a click that asks for a
+  // new tab, the link is just a link. (First it was the domes that opened; Chris: the doors, not the towers.)
+  // Where the archways are on the plate, in percent of it: left, top, width, height, and how much of the height the arch's curve
+  // takes. The large middle one leads. Read off assets/bio/moscow.webp (600 x 883); to be read again if the plate is drawn anew
+  const DOORS = [[42, 90.6, 10, 8.49, 40], [10.33, 91.73, 9.17, 7.13, 43.7], [61.17, 88.56, 5.5, 4.53, 41]];
   // Until the photographs are chosen the door is not in the page: nothing leads to moscow.html. Whoever knows to add ?moskau
   // to the bio's address gets it, to try the way in (Chris, 29 November 2026). Once bio.html carries the link itself, this line goes.
   if (new URLSearchParams(location.search).has('moskau')) document.querySelectorAll('.plate[data-plate="moscow"] .live').forEach(live => {
@@ -282,39 +283,25 @@
     const a = document.createElement('a'); a.className = 'secret'; a.href = root.lang === 'de' ? 'moscow/de/index.html' : 'moscow.html'; a.setAttribute('aria-label', TEXT.door); live.append(a);
   });
   document.querySelectorAll('.plate[data-plate="moscow"] a.secret').forEach(a => {
-    const live = a.closest('.live'); let going = false, flood = null;
-    const build = () => {                                    // the leaves lie exactly on their domes and stay unseen until they are needed
-      if (live.querySelector('.dome')) return;
-      DOMES.domes.forEach((d, k) => {
-        const el = document.createElement('span'); el.className = 'dome'; el.setAttribute('aria-hidden', 'true');
-        el.style.cssText = `left:${d.box[0]}%;top:${d.box[1]}%;width:${d.box[2]}%;height:${d.box[3]}%;--d:${k * 70}ms`;
-        d.leaves.forEach(([x, w], side) => {
-          const cut = `${DOMES.w / w * 100}% ${DOMES.h / d.h * 100}%`, at = `${x / (DOMES.w - w) * 100}% 0`, frame = `left:${side ? d.axis : 0}%;width:${side ? 100 - d.axis : d.axis}%`;
-          const dark = document.createElement('i'), leaf = document.createElement('i');
-          dark.className = 'in'; dark.style.cssText = `${frame};-webkit-mask:url(assets/bio/domes.webp) ${at} / ${cut} no-repeat;mask:url(assets/bio/domes.webp) ${at} / ${cut} no-repeat`;
-          leaf.className = side ? 'leaf r' : 'leaf l'; leaf.style.cssText = `${frame};background:url(assets/bio/domes.webp) ${at} / ${cut} no-repeat`;
-          el.append(dark, leaf);
-        });
-        live.insertBefore(el, a);
-      });
-    };
-    const reset = () => { going = false; live.classList.remove('opening'); if (flood) { flood.remove(); flood = null; } };
-    if (!calm) {
-      if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { build(); io.disconnect(); } }, { rootMargin: '300px' }); io.observe(live); }
-      a.addEventListener('pointerenter', build); a.addEventListener('focus', build);
-    }
+    const live = a.closest('.live'); let going = false, dark = [];
+    const reset = () => { going = false; dark.forEach(el => el.remove()); dark = []; };
     a.addEventListener('click', e => {
       if (calm || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
       e.preventDefault(); if (going) return; going = true;
-      build(); void live.offsetWidth;                        // the leaves are in place before they turn
-      live.classList.add('opening');
-      const r = live.getBoundingClientRect(), cx = r.left + r.width * .5, cy = r.top + r.height * .46, far = Math.hypot(Math.max(cx, innerWidth - cx), Math.max(cy, innerHeight - cy)) + 24;
-      flood = document.createElement('i'); flood.className = 'flood'; flood.style.cssText = `left:${cx - far}px;top:${cy - far}px;width:${far * 2}px;height:${far * 2}px`;
-      document.body.append(flood);
-      setTimeout(() => { if (flood) flood.classList.add('on'); }, 520);
-      setTimeout(() => { if (going) location.href = a.href; }, 1200);
+      const r = live.getBoundingClientRect();
+      dark = DOORS.map(([l, t, w, h, arc], k) => {            // each archway at its full size from the start, made small: so its edge stays sharp while it grows
+        const dw = r.width * w / 100, dh = r.height * h / 100, cx = r.left + r.width * (l + w / 2) / 100, cy = r.top + r.height * (t + h / 2) / 100;
+        const s = 1.7 * Math.max(Math.max(cx, innerWidth - cx) / (dw / 2), Math.max(cy, innerHeight - cy) / (dh / 2));
+        const el = document.createElement('i'); el.className = 'flood';
+        el.style.cssText = `left:${cx - dw * s / 2}px;top:${cy - dh * s / 2}px;width:${dw * s}px;height:${dh * s}px;border-radius:50% 50% 0 0 / ${arc}% ${arc}% 0 0;transform:scale(${1 / s});transition-delay:${k * 110}ms`;
+        document.body.append(el); return el;
+      });
+      const all = document.createElement('i'); all.className = 'flood all'; document.body.append(all); dark.push(all);      // and at the end the whole window, whatever the arches left
+      void document.body.offsetWidth;
+      dark.forEach(el => { if (el === all) el.classList.add('on'); else el.style.transform = 'none'; });
+      setTimeout(() => { if (going) location.href = a.href; }, 1050);
     });
-    addEventListener('pageshow', e => { if (e.persisted) reset(); });      // back from the wall the way the browser keeps pages: the cathedral stands shut again
+    addEventListener('pageshow', e => { if (e.persisted) reset(); });      // back from the wall the way the browser keeps pages: the cathedral stands as it was
   });
   // Easter egg: when the snowboarder leans into his turn (pointer over his chapter, or a tap on him), powder flies off his back
   // foot towards the words of the headline: a cloud of very fine blue dots, the way the spray in the engraving is stippled

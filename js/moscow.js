@@ -23,7 +23,7 @@
   if (!main || !store) return root.classList.remove('mw-on');
   const $ = id => document.getElementById('mw-' + id);
   const L = JSON.parse(main.dataset.labels), D = JSON.parse(store.textContent);
-  const wall = $('wall'), view = $('view'), plane = $('plane'), dark = $('dark'), foot = $('foot'), bLight = $('light'), bMode = $('mode'), now = $('now'), hint = $('touch');
+  const wall = $('wall'), view = $('view'), plane = $('plane'), dark = $('dark'), foot = $('foot'), bLight = $('light'), bMode = $('mode'), now = $('now'), hint = $('touch'), car = $('car'), carNo = $('car-no');
   const metro = document.getElementById('metro'), line = metro.querySelector('ol'), stations = [...metro.querySelectorAll('a[data-year]')];
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const conn = navigator.connection || {}, thrifty = !!conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '');
@@ -86,8 +86,23 @@
     const n = +a.querySelector('span').textContent, open = document.createElement('a'), year = document.createElement('strong');
     year.textContent = cur; open.href = a.href; open.textContent = L.open_year.replace('{y}', cur);
     now.replaceChildren(year, ' · ' + count(n) + ' · ', open);
-    const r = a.getBoundingClientRect(), b = line.getBoundingClientRect();                  // keep the station in sight on its line
-    if (r.left < b.left + 8 || r.right > b.right - 8) line.scrollLeft += r.left - b.left - (b.width - r.width) / 2;
+    carNo.textContent = cur;                              // the car's number is the year, as real cars carry theirs on the side
+  };
+  // the car on the line rides with the wall: at a year's station when the wall is where that year begins, on its way to the next
+  // one as the wall moves through the year. On a line longer than the window the line moves under the car, so it stays in sight
+  let stops = null;
+  const ride = follow => {
+    if (!stops) stops = new Map(stations.map(a => [+a.dataset.year, a.parentNode.offsetLeft + a.parentNode.offsetWidth / 2]));
+    const c = (eye(view.scrollLeft) - padX) / u;
+    let i = 0; while (i + 1 < zones.length && zones[i + 1][1] <= c) i++;
+    const a = stops.get(zones[i][0]), z = zones[i + 1], b = z ? stops.get(z[0]) : a, t = z ? Math.min(1, Math.max(0, (c - zones[i][1]) / Math.max(1, z[1] - zones[i][1]))) : 0;
+    const x = a + (b - a) * t, over = line.scrollWidth - line.clientWidth;
+    if (follow && over > 0) line.scrollLeft = Math.max(0, Math.min(over, x - line.clientWidth / 2));
+    car.style.transform = `translate3d(${Math.round((x - line.scrollLeft + line.offsetLeft - car.offsetWidth / 2) * 10) / 10}px,0,0)`;
+  };
+  const park = () => {                                    // the car's wheels on the line, whatever size the window gives it
+    const li = line.querySelector('li'), track = li.offsetTop + line.offsetTop + (parseFloat(getComputedStyle(li, '::before').top) || 15) + .75;
+    stops = null; car.style.top = Math.round((track - car.offsetHeight * .952) * 10) / 10 + 'px';
   };
   const go = (z, instant) => {                            // bring a year to the mark, and leave a light where it begins
     const s = Math.max(0, Math.min(reach(), (padX + z[1] * u + 2 - view.clientWidth * .12) / (1 + .76 * view.clientWidth / (reach() || 1))));
@@ -114,7 +129,8 @@
   // ---- moving about. The view scrolls the browser's own way (finger, trackpad, arrow keys); the mouse may also drag it
   let ptype = 'mouse', drag = null, dragged = false;
   const within = e => { const b = view.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
-  view.addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; if (!on) return; render(); mark(); place(); }); }, { passive: true });
+  view.addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; if (!on) return; render(); mark(); ride(true); place(); }); }, { passive: true });
+  line.addEventListener('scroll', () => { if (on) ride(false); }, { passive: true });      // the line moved by hand: the car stays at its place on it
   view.addEventListener('pointerdown', e => { ptype = e.pointerType || 'mouse'; if (ptype === 'mouse' && e.button === 0) drag = { x: e.clientX, y: e.clientY, sl: view.scrollLeft, st: view.scrollTop, moved: false }; });
   view.addEventListener('pointermove', e => {
     if (e.pointerType !== 'touch') { clearTimeout(fade); aim(...within(e)); }
@@ -161,13 +177,13 @@
     if (!on) return;
     const at = (view.scrollLeft - padX) / u, top = (view.scrollTop - padTop) / u;
     measure(); live.forEach(el => el.remove()); live.clear();
-    view.scrollTo({ left: at * u + padX, top: top * u + padTop, behavior: 'instant' }); render(); cur = null; mark();
+    view.scrollTo({ left: at * u + padX, top: top * u + padTop, behavior: 'instant' }); render(); cur = null; mark(); park(); ride(true);
   }, 150); });
 
   // ---- the wall on, the wall off
   const start = () => {
     on = true; root.classList.add('mw-on'); wall.hidden = false; scrollTo(0, 0);
-    bMode.textContent = L.calm; bMode.setAttribute('aria-label', L.calm_hint); bLight.hidden = false;
+    bMode.textContent = L.calm; bMode.setAttribute('aria-label', L.calm_hint); bLight.hidden = false; car.hidden = false;
     measure();
     wall.classList.toggle('soft', fine.matches && !thrifty && keep.get('mw-soft') !== false && typeof CSS !== 'undefined' && (CSS.supports('backdrop-filter', 'blur(1px)') || CSS.supports('-webkit-backdrop-filter', 'blur(1px)')));
     lights(thrifty || !!(keep.get('mw-all')));
@@ -182,14 +198,14 @@
       }
       keep.set('mw', { ...was, back: false });
     } else if (z) go(z, true);
-    render(); cur = null; mark();
+    render(); cur = null; mark(); park(); ride(true);
     if (!dark.classList.contains('lit')) aim(view.clientWidth * .5, mid(), true);      // a first light, so the dark says what it is
   };
   const stop = () => {
     on = false; root.classList.remove('mw-on'); wall.hidden = true; clearTimeout(fade);
     live.forEach(el => el.remove()); live.clear(); now.replaceChildren(); hint.hidden = true;
     stations.forEach(a => a.removeAttribute('aria-current')); cur = null;
-    bMode.textContent = L.to_wall; bMode.removeAttribute('aria-label'); bLight.hidden = true;
+    bMode.textContent = L.to_wall; bMode.removeAttribute('aria-label'); bLight.hidden = true; car.hidden = true;
   };
   bMode.hidden = false;
   bMode.addEventListener('click', () => { if (on) stop(); else start(); keep.set('mw-mode', on ? 'wall' : 'calm'); bMode.focus(); });
