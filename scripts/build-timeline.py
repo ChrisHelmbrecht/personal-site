@@ -64,6 +64,7 @@ T = {
             photo='Photo {a} of {n}, {y}', large='Photo {a} of {n}, open large', desc='Timeline: {n} photographs from {y} years. Chris Helmbrecht, DJ, author of Fucking Moskau and brand consultant in Munich.',
             desc_year='{y}: {c}. From the timeline of Chris Helmbrecht.', dialog='Photo, large', close='Close', prev='Previous photo', next='Next photo',
             zoom_in='Full size', zoom_out='Fit to window', count='{a} / {n}', end='That was {y}.', again='View again', onward='On to {y}', album='Back to the album',
+            notice='Are you in one of these pictures and would rather not be? <a href="mailto:chris@chrishelmbrecht.com">Write to me</a>, best with a copy of the photograph, and I will take you out.',
             failed='This photo did not load.', retry='Try again', by='Photo: {c}', skull='Back to the skull'),
  'de': dict(nav='Timeline', h1='Ein Leben in Bildern.', lead='München, New York, Teneriffa, Moskau und zurück. Die <a href="de/bio.html">Bio</a> erzählt den Weg. Hier sind die Bilder.',
             sum_='{n} Fotos · {y} Jahre', n1='1 Foto', nn='{n} Fotos', open='Jahr öffnen', open_aria='{y} öffnen: {c}', soon='Fotos folgen',
@@ -71,6 +72,7 @@ T = {
             photo='Foto {a} von {n}, {y}', large='Foto {a} von {n}, groß öffnen', desc='Timeline: {n} Fotos aus {y} Jahren. Chris Helmbrecht, DJ, Autor von Fucking Moskau und Markenberater in München.',
             desc_year='{y}: {c}. Aus der Timeline von Chris Helmbrecht.', dialog='Foto, groß', close='Schließen', prev='Vorheriges Foto', next='Nächstes Foto',
             zoom_in='Volle Größe', zoom_out='Ins Fenster einpassen', count='{a} / {n}', end='Das war {y}.', again='Noch einmal ansehen', onward='Weiter zu {y}', album='Zurück zum Album',
+            notice='Du bist auf einem der Fotos und möchtest das nicht? <a href="mailto:chris@chrishelmbrecht.com">Schreib mir kurz</a>, am besten mit einer Kopie des Fotos, dann nehme ich dich heraus.',
             failed='Dieses Foto konnte nicht geladen werden.', retry='Noch einmal versuchen', by='Foto: {c}', skull='Zurück zum Schädel'),
 }
 JS_LABELS = ('close', 'prev', 'next', 'zoom_in', 'zoom_out', 'count', 'end', 'again', 'onward', 'album', 'failed', 'retry', 'by', 'choose')
@@ -263,6 +265,7 @@ def overview(lang):
     <div class="tl-body">
       {picker(lang)}
       <ol class="tl-years">{lis}</ol>
+      <p class="tag tl-notice">{t["notice"]}</p>
     </div>
   </article>
 </main>'''
@@ -309,6 +312,7 @@ def year_page(y, lang):
     </header>
     {sheets}
     <nav class="al-foot" aria-label="{t["years"]}"><a href="{home(lang)}#{y["year"]}">← {t["back"]}</a><span class="al-step">{step}</span></nav>
+    <p class="tag tl-notice">{t["notice"]}</p>
   </article>
 </main>
 <dialog class="lb" id="lb" aria-label="{t["dialog"]}">

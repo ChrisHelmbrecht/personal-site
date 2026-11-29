@@ -11,6 +11,8 @@
 .tl-lead { font-size: 1.32rem; line-height: 1.4; max-width: 44ch; }
 .room .tl-sum { margin: 14px 0 0; }
 .tl-body { margin-top: 40px; }
+.room .tl-notice { max-width: 46rem; margin: 64px 0 0; text-transform: none; letter-spacing: normal; line-height: 1.6; opacity: .72; }
+.room .tl-notice a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 
 /* --- the years, on one fine line */
 .tl-years { list-style: none; margin: 0; padding: 0; }
