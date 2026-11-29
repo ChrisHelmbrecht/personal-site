@@ -1,0 +1,129 @@
+year: 2019
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2019-01
+file: #51b975481ea7
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2019, a colour field with a number.
+alt_de: Testbild 1 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2019-02
+file: #e7175c42a80b
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2019, a colour field with a number.
+alt_de: Testbild 2 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2019-03
+file: #57c6cc1e0deb
+size: 800x800
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2019-04
+file: #2272b2b50444
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2019, a colour field with a number.
+alt_de: Testbild 4 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2019-05
+file: #4660be16aaa4
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2019, a colour field with a number.
+alt_de: Testbild 5 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2019-06
+file: #31ad8e023603
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2019-07
+file: #810edd8ae6a2
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2019, a colour field with a number.
+alt_de: Testbild 7 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2019-08
+file: #de6e0e68768e
+size: 900x675
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2019, a colour field with a number.
+alt_de: Testbild 8 aus 2019, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no

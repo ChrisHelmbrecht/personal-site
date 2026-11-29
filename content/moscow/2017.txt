@@ -1,0 +1,414 @@
+year: 2017
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2017-01
+file: #cf1124ce721a
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2017, a colour field with a number.
+alt_de: Testbild 1 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-02
+file: #46b479a8849d
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2017, a colour field with a number.
+alt_de: Testbild 2 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-03
+file: #8b17c5a62924
+size: 675x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-04
+file: #df072541b606
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2017, a colour field with a number.
+alt_de: Testbild 4 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-05
+file: #51d5fad21a5c
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2017, a colour field with a number.
+alt_de: Testbild 5 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-06
+file: #83a75025dd1c
+size: 900x675
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-07
+file: #2fc02d889341
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2017, a colour field with a number.
+alt_de: Testbild 7 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-08
+file: #436b0aee5219
+size: 1200x500
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2017, a colour field with a number.
+alt_de: Testbild 8 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-09
+file: #170bbc80369a
+size: 800x800
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-10
+file: #e9d29a548857
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 10 of 2017, a colour field with a number.
+alt_de: Testbild 10 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-11
+file: #986f97f67439
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 11 of 2017, a colour field with a number.
+alt_de: Testbild 11 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-12
+file: #6fbd978f2c51
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-13
+file: #a23bdee9536c
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 13 of 2017, a colour field with a number.
+alt_de: Testbild 13 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-14
+file: #1651b440969b
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 14 of 2017, a colour field with a number.
+alt_de: Testbild 14 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-15
+file: #5a1e08bbb281
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-16
+file: #5f9dc8b98ffd
+size: 1200x500
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 16 of 2017, a colour field with a number.
+alt_de: Testbild 16 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-26
+file: #96d0a2c8bd93
+size: 800x800
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: no
+wall: no
+
+photo: 2017-17
+file: #df67d12013de
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-18
+file: #08d78480225b
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 19 of 2017, a colour field with a number.
+alt_de: Testbild 19 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-19
+file: #9ed316665ba6
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 20 of 2017, a colour field with a number.
+alt_de: Testbild 20 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-20
+file: #9c4f1c4ef44a
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-21
+file: #bd9e2bea538b
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 22 of 2017, a colour field with a number.
+alt_de: Testbild 22 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-27
+file: #811b3d31f200
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 23 of 2017, a colour field with a number.
+alt_de: Testbild 23 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: yes
+checked: yes
+wall: yes
+
+photo: 2017-22
+file: #89fda19bac12
+size: 1200x500
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-23
+file: #c2ddd021e8a6
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 25 of 2017, a colour field with a number.
+alt_de: Testbild 25 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2017-24
+file: #1bfc16348f7a
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 26 of 2017, a colour field with a number.
+alt_de: Testbild 26 aus 2017, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2017-25
+file: #cb849363176f
+size: 675x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes

@@ -1,0 +1,369 @@
+year: 2022
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2022-01
+file: #a93bbef3f6e8
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2022, a colour field with a number.
+alt_de: Testbild 1 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-02
+file: #fc1cd889a6c8
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2022, a colour field with a number.
+alt_de: Testbild 2 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-03
+file: #61d995d89ae3
+size: 900x675
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-04
+file: #7e4fda69430b
+size: 600x900
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2022, a colour field with a number.
+alt_de: Testbild 4 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-05
+file: #0669200d1fcc
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2022, a colour field with a number.
+alt_de: Testbild 5 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-06
+file: #873e8e78681f
+size: 800x800
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-07
+file: #2bf0ef865b15
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2022, a colour field with a number.
+alt_de: Testbild 7 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-08
+file: #16226c7e533a
+size: 675x900
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2022, a colour field with a number.
+alt_de: Testbild 8 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-09
+file: #a64645267014
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-10
+file: #fa84540a01d7
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 10 of 2022, a colour field with a number.
+alt_de: Testbild 10 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-11
+file: #bfc2aa51b344
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 11 of 2022, a colour field with a number.
+alt_de: Testbild 11 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-12
+file: #2efe2ea514dc
+size: 600x900
+caption_en: Short one.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-13
+file: #342acdd3b7dd
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 13 of 2022, a colour field with a number.
+alt_de: Testbild 13 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-14
+file: #e8f8d7e4fc4e
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 14 of 2022, a colour field with a number.
+alt_de: Testbild 14 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-15
+file: #7dda3ecfc004
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-16
+file: #6a442ed0d7da
+size: 675x900
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 16 of 2022, a colour field with a number.
+alt_de: Testbild 16 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-23
+file: #ea176de1405a
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: no
+wall: no
+
+photo: 2022-17
+file: #7b3d4dec0b9f
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-18
+file: #b80cf8ef4ba9
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 19 of 2022, a colour field with a number.
+alt_de: Testbild 19 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-19
+file: #2f8500462fc1
+size: 600x900
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 20 of 2022, a colour field with a number.
+alt_de: Testbild 20 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-20
+file: #f85b2d072f3e
+size: 1200x500
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2022-21
+file: #02311776ea88
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 22 of 2022, a colour field with a number.
+alt_de: Testbild 22 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2022-24
+file: #e5acd5dfdbbd
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 23 of 2022, a colour field with a number.
+alt_de: Testbild 23 aus 2022, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: yes
+checked: yes
+wall: yes
+
+photo: 2022-22
+file: #58e9ab359ce1
+size: 675x900
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no

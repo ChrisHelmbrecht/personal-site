@@ -1,0 +1,174 @@
+year: 2021
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2021-01
+file: #6b919ddff02d
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2021, a colour field with a number.
+alt_de: Testbild 1 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2021-02
+file: #5fb2ec881678
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2021, a colour field with a number.
+alt_de: Testbild 2 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2021-03
+file: #0f35f9f6e862
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2021-04
+file: #769d1fb644ff
+size: 1200x500
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2021, a colour field with a number.
+alt_de: Testbild 4 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2021-05
+file: #a9f41b708f5f
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2021, a colour field with a number.
+alt_de: Testbild 5 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2021-06
+file: #e750f35f52b9
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2021-07
+file: #2d6787514a5a
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2021, a colour field with a number.
+alt_de: Testbild 7 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2021-08
+file: #3f074f4b69cd
+size: 900x600
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2021, a colour field with a number.
+alt_de: Testbild 8 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2021-09
+file: #3fa156a3debc
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2021-10
+file: #1b65fda92cc3
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 10 of 2021, a colour field with a number.
+alt_de: Testbild 10 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2021-11
+file: #791dd09cb013
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 11 of 2021, a colour field with a number.
+alt_de: Testbild 11 aus 2021, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes

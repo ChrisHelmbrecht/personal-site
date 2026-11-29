@@ -1,0 +1,144 @@
+year: 2004
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2004-01
+file: #d63c629ba3b6
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2004, a colour field with a number.
+alt_de: Testbild 1 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2004-02
+file: #6a45c6d4fa8b
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2004, a colour field with a number.
+alt_de: Testbild 2 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2004-03
+file: #4f18104e024e
+size: 1200x500
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2004-04
+file: #e4a27fd8decf
+size: 800x800
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2004, a colour field with a number.
+alt_de: Testbild 4 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2004-05
+file: #f2f3a801095e
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2004, a colour field with a number.
+alt_de: Testbild 5 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2004-06
+file: #cd6442038df2
+size: 675x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2004-07
+file: #97a5474b09d6
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2004, a colour field with a number.
+alt_de: Testbild 7 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2004-08
+file: #958a79856daa
+size: 900x600
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2004, a colour field with a number.
+alt_de: Testbild 8 aus 2004, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2004-09
+file: #e29594239189
+size: 900x675
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes

@@ -1,0 +1,279 @@
+year: 2011
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2011-01
+file: #467e7ae3ad2c
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2011, a colour field with a number.
+alt_de: Testbild 1 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-02
+file: #490aa1bc3407
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2011, a colour field with a number.
+alt_de: Testbild 2 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-03
+file: #2871ed4daafe
+size: 800x800
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-04
+file: #b1e4f5a48dd8
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2011, a colour field with a number.
+alt_de: Testbild 4 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-05
+file: #c2bf23999fb3
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2011, a colour field with a number.
+alt_de: Testbild 5 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-06
+file: #34cf5fb35d51
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-07
+file: #3a0143ecebc5
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2011, a colour field with a number.
+alt_de: Testbild 7 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-08
+file: #97a80fd09ea2
+size: 900x675
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2011, a colour field with a number.
+alt_de: Testbild 8 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-09
+file: #b0b60ae3625d
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-10
+file: #fd92c5ce8cf5
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 10 of 2011, a colour field with a number.
+alt_de: Testbild 10 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-11
+file: #b330c179ce8a
+size: 800x800
+caption_en:
+caption_de:
+alt_en: Test picture 11 of 2011, a colour field with a number.
+alt_de: Testbild 11 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-12
+file: #487503ec9d71
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-13
+file: #c17269c9c6a8
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 13 of 2011, a colour field with a number.
+alt_de: Testbild 13 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-14
+file: #0acad51adf57
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 14 of 2011, a colour field with a number.
+alt_de: Testbild 14 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-15
+file: #8ed0e05ebad6
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2011-16
+file: #f03a3876a961
+size: 900x675
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 16 of 2011, a colour field with a number.
+alt_de: Testbild 16 aus 2011, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2011-18
+file: #5ca1236f1252
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: no
+wall: no
+
+photo: 2011-17
+file: #60aa33884015
+size: 1200x500
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no

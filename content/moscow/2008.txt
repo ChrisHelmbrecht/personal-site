@@ -1,0 +1,465 @@
+year: 2008
+title_en:
+title_de:
+text_en:
+text_de:
+places:
+lead:
+previews:
+draft: no
+
+photo: 2008-01
+file: #4fdb3bd7f533
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 1 of 2008, a colour field with a number.
+alt_de: Testbild 1 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-02
+file: #2d047576a143
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 2 of 2008, a colour field with a number.
+alt_de: Testbild 2 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-03
+file: #9b4db99559ac
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-04
+file: #95179db24388
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 4 of 2008, a colour field with a number.
+alt_de: Testbild 4 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-05
+file: #b803c6273388
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 5 of 2008, a colour field with a number.
+alt_de: Testbild 5 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-06
+file: #da90089afc0d
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-07
+file: #73bb3ba69d86
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 7 of 2008, a colour field with a number.
+alt_de: Testbild 7 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-08
+file: #00cfc073f0ac
+size: 800x800
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 8 of 2008, a colour field with a number.
+alt_de: Testbild 8 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-09
+file: #349c395fe272
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-10
+file: #fd789e577ef9
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 10 of 2008, a colour field with a number.
+alt_de: Testbild 10 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+chapter: test-evening
+title_en: A made-up evening
+title_de: Ein erfundener Abend
+place: Testville
+when: some Saturday
+
+photo: 2008-11
+file: #a41b90498a60
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 11 of 2008, a colour field with a number.
+alt_de: Testbild 11 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-12
+file: #9569ff415a80
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-13
+file: #69f4e0487474
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 13 of 2008, a colour field with a number.
+alt_de: Testbild 13 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-14
+file: #e6540d988ebe
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 14 of 2008, a colour field with a number.
+alt_de: Testbild 14 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-15
+file: #b52c8260dd68
+size: 1200x500
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-16
+file: #cc6226390c8b
+size: 800x800
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en: Test picture 16 of 2008, a colour field with a number.
+alt_de: Testbild 16 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-29
+file: #859abef52bfe
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: no
+wall: no
+
+photo: 2008-17
+file: #12af80ebc79c
+size: 675x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-18
+file: #8fc7dca032d8
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 19 of 2008, a colour field with a number.
+alt_de: Testbild 19 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-19
+file: #5e1284e9c4fd
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 20 of 2008, a colour field with a number.
+alt_de: Testbild 20 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-20
+file: #b90dcda96899
+size: 900x675
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-21
+file: #67da64d96d26
+size: 600x900
+caption_en:
+caption_de:
+alt_en: Test picture 22 of 2008, a colour field with a number.
+alt_de: Testbild 22 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-30
+file: #e2d7ab9ad314
+size: 1200x500
+caption_en:
+caption_de:
+alt_en: Test picture 23 of 2008, a colour field with a number.
+alt_de: Testbild 23 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: yes
+checked: yes
+wall: yes
+
+photo: 2008-22
+file: #fbd26566bf4b
+size: 800x800
+caption_en: A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart, A caption that goes on and on, because some nights do not fit into six words and the page has to carry that too without falling apart.
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-23
+file: #9b29d5da7d15
+size: 900x600
+caption_en:
+caption_de:
+alt_en: Test picture 25 of 2008, a colour field with a number.
+alt_de: Testbild 25 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-24
+file: #c8ed75513a5c
+size: 675x900
+caption_en:
+caption_de:
+alt_en: Test picture 26 of 2008, a colour field with a number.
+alt_de: Testbild 26 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-25
+file: #3e684a178302
+size: 900x600
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit: A. Tester
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-26
+file: #61a5ffbf4ad7
+size: 900x600
+caption_en: Short one.
+caption_de:
+alt_en: Test picture 28 of 2008, a colour field with a number.
+alt_de: Testbild 28 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
+
+photo: 2008-27
+file: #f9515c6348e4
+size: 900x675
+caption_en:
+caption_de:
+alt_en: Test picture 29 of 2008, a colour field with a number.
+alt_de: Testbild 29 aus 2008, eine Farbfläche mit einer Zahl.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: yes
+
+photo: 2008-28
+file: #295338a5e1e2
+size: 600x900
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+checked: yes
+wall: no
