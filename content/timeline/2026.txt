@@ -43,7 +43,7 @@ alt_en: People in front of a screen showing a presentation for a chocolate brand
 alt_de: Leute vor einer Leinwand mit einer Präsentation, darauf eine Schokoladenmarke.
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
@@ -56,7 +56,7 @@ alt_en: A man speaking at a lectern in front of an audience.
 alt_de: Ein Mann spricht an einem Stehpult vor Publikum.
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
@@ -69,7 +69,7 @@ alt_en: A man at a lectern in front of a wall with lettering.
 alt_de: Ein Mann am Rednerpult vor einer Wand mit Schriftzug.
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
@@ -82,7 +82,7 @@ alt_en:
 alt_de:
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: yes
 note: zurueckgestellt beim Ausduennen, 29.11.2026
@@ -96,7 +96,7 @@ alt_en: Three people talking at a trade fair.
 alt_de: Drei Leute im Gespräch auf einer Messe.
 place:
 when:
-credit:
+credit: BI Norwegian Business School
 focus: 50% 50%
 draft: no
 
