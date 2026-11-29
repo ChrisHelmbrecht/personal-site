@@ -371,3 +371,16 @@ when:
 credit:
 focus: 50% 50%
 draft: no
+
+photo: 2012-29
+file: IMG_4441!.jpg
+size: 1800x1200
+caption_en:
+caption_de:
+alt_en: Three people with drinks in a bar, one of them giving a double thumbs-up to the camera.
+alt_de: Drei Leute mit Drinks in einer Bar, einer zeigt zwei Daumen hoch in die Kamera.
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no

@@ -98,3 +98,55 @@ when:
 credit:
 focus: 50% 50%
 draft: no
+
+photo: 2001-08
+file: NewImages22948.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: The Manhattan skyline in haze, seen from the water, the wake of a boat in front.
+alt_de: Die Skyline von Manhattan im Dunst, vom Wasser aus gesehen, davor das Kielwasser eines Boots.
+place: New York
+when: 24. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-09
+file: NewImages22967.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: A bicycle wheel locked to a lamp post, yellow cabs on the street behind.
+alt_de: Ein Fahrradreifen an einem Laternenmast angeschlossen, dahinter gelbe Taxis auf der Straße.
+place: New York
+when: 22. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-10
+file: NewImages23004.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: Buildings of lower Manhattan in thick haze, seen from the water.
+alt_de: Häuser von Lower Manhattan in dichtem Dunst, vom Wasser aus gesehen.
+place: New York
+when: 24. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-11
+file: NewImages23005.jpg
+size: 1181x1800
+caption_en:
+caption_de:
+alt_en: Looking down a street between two dark towers towards Ground Zero: cranes, barriers and the standing remains of the World Trade Center facade.
+alt_de: Blick durch eine Straße zwischen zwei dunklen Hochhäusern Richtung Ground Zero: Kräne, Absperrungen und die stehen gebliebenen Reste der Fassade des World Trade Center.
+place: New York
+when: 24. September 2001
+credit:
+focus: 50% 50%
+draft: no

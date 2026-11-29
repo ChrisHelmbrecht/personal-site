@@ -33,3 +33,29 @@ when:
 credit:
 focus: 50% 50%
 draft: no
+
+photo: 1999-03
+file: SPITZINGSEE_WINTER_2.jpg
+size: 1600x1200
+caption_en:
+caption_de:
+alt_en: Snow-covered slope with firs above a frozen lake, mountains behind.
+alt_de: Verschneiter Hang mit Fichten über einem zugefrorenen See, dahinter die Berge.
+place: Spitzingsee
+when: Dezember 1999
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1999-04
+file: SPITZINGSEEIMWINTER.jpg
+size: 1600x871
+caption_en:
+caption_de:
+alt_en: Snowy mountains reflected in the open water of a lake in winter.
+alt_de: Verschneite Berge spiegeln sich im offenen Wasser eines Sees im Winter.
+place: Spitzingsee
+when: November 1999
+credit:
+focus: 50% 50%
+draft: no

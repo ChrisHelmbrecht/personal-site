@@ -98,3 +98,133 @@ when:
 credit:
 focus: 50% 50%
 draft: no
+
+photo: 1988-08
+file: USA1.jpg
+size: 1430x1019
+caption_en:
+caption_de:
+alt_en: Young man standing at the surf line on a wide, empty beach under an overcast sky.
+alt_de: Junger Mann am Spülsaum eines weiten, leeren Strands unter bedecktem Himmel.
+place: San Francisco
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-09
+file: USA2.jpg
+size: 1430x1022
+caption_en:
+caption_de:
+alt_en: Young man in shorts and a cap stretched out on a lounger behind a metal fence.
+alt_de: Junger Mann in Shorts und Cap, ausgestreckt auf einer Liege hinter einem Metallzaun.
+place: Kalifornien
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-10
+file: USA3.jpg
+size: 1034x1466
+caption_en:
+caption_de:
+alt_en: Young man with sunglasses and luggage beside a bronze statue of a cowboy on a street.
+alt_de: Junger Mann mit Sonnenbrille und Gepäck neben einer bronzenen Cowboy-Statue an einer Straße.
+place: San Francisco
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-11
+file: USA4.jpg
+size: 793x1139
+caption_en:
+caption_de:
+alt_en: Young man standing in shallow surf, turning back towards the camera.
+alt_de: Junger Mann steht in der flachen Brandung und dreht sich zur Kamera um.
+place: Kalifornien
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-12
+file: USA6.jpg
+size: 1488x1008
+caption_en:
+caption_de:
+alt_en: Young man sitting at night in a car packed with luggage.
+alt_de: Junger Mann sitzt nachts in einem mit Gepäck beladenen Auto.
+place: Kalifornien
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-13
+file: USA7.jpg
+size: 1463x1014
+caption_en:
+caption_de:
+alt_en: Young man at a café table, palm trees and other guests behind him.
+alt_de: Junger Mann an einem Cafétisch, dahinter Palmen und andere Gäste.
+place: Kalifornien
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-14
+file: USA8.jpg
+size: 1474x998
+caption_en:
+caption_de:
+alt_en: Young man leaning on the edge of a swimming pool, loungers behind him.
+alt_de: Junger Mann lehnt am Rand eines Swimmingpools, dahinter Liegestühle.
+place: Kalifornien
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-15
+file: USA10.jpg
+size: 1302x1022
+caption_en:
+caption_de:
+alt_en: Young man leaning on a wooden pier railing, Alcatraz in the bay behind him.
+alt_de: Junger Mann lehnt an einem hölzernen Steggeländer, dahinter Alcatraz in der Bucht.
+place: San Francisco
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-16
+file: USA11.jpg
+size: 1489x1057
+caption_en:
+caption_de:
+alt_en: Young man in front of an airport window, an American Airlines aircraft on the apron behind.
+alt_de: Junger Mann vor einem Flughafenfenster, dahinter eine Maschine von American Airlines auf dem Vorfeld.
+place: San Francisco
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 1988-17
+file: USA12.jpg
+size: 1036x1296
+caption_en:
+caption_de:
+alt_en: Young man walking along a beach with a yellow bag, the harbour behind him.
+alt_de: Junger Mann geht mit einer gelben Tasche über einen Strand, dahinter der Hafen.
+place: San Francisco
+when: April 1988
+credit:
+focus: 50% 50%
+draft: no
