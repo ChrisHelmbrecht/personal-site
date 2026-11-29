@@ -32,7 +32,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-03
 file: 37EA34C0-DA64-4410-84C2-192D27129C93.jpg
@@ -45,7 +46,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-04
 file: 55D0E395-D1F8-4EFD-ADF9-B4942B18104E.jpg
@@ -84,7 +86,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-07
 file: 2696C263-0282-4292-A12B-A403E189FADC.jpg
@@ -188,7 +191,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-15
 file: EEC98994-1842-432D-9147-7C1060BE5B3A.jpg
@@ -214,7 +218,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-17
 file: IMG_0663.jpg
@@ -240,7 +245,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-19
 file: IMG_1558.jpg
@@ -266,7 +272,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-21
 file: IMG_2975.jpg
@@ -279,7 +286,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-22
 file: IMG_3541-2.jpg
@@ -292,7 +300,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-23
 file: IMG_3965.jpg
@@ -318,7 +327,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-25
 file: IMG_4611.jpg
@@ -370,7 +380,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-29
 file: IMG_5361.jpg
@@ -396,7 +407,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-31
 file: IMG_8112.jpg
@@ -422,7 +434,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-33
 file: IMG_8182-2.jpg
@@ -435,7 +448,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-34
 file: IMG_8680 (2).jpg
@@ -448,7 +462,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-35
 file: IMG_8953 (2).jpg
@@ -474,7 +489,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-37
 file: IMG_9946.jpg
@@ -487,7 +503,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2019-38
 file: N24WeltNov2019.jpg

@@ -84,7 +84,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-07
 file: 7362c236-972b-4775-ab47-3d59914b3752.jpg
@@ -149,7 +150,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-12
 file: D0786E8D-A53B-470E-B63F-D38768DA778E.jpg
@@ -188,7 +190,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-15
 file: f290db42-2d76-4328-a55f-fd38bf339b66.jpg
@@ -240,7 +243,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-19
 file: IMG_2460 (2).jpg
@@ -266,7 +270,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-21
 file: IMG_4095.jpg
@@ -305,7 +310,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-24
 file: IMG_8005.jpg
@@ -331,7 +337,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-26
 file: IMG_8153.jpg
@@ -344,7 +351,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-27
 file: IMG_8919-2.jpg
@@ -396,7 +404,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2020-31
 file: L1080806.jpg

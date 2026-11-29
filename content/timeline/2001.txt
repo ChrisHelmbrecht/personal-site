@@ -8,6 +8,38 @@ lead:
 previews:
 draft: no
 
+chapter: september11
+title_en: 11 September
+title_de: 11. September
+text_en:
+text_de:
+
+photo: 2001-15
+file: NewImages20614.jpg
+size: 1181x1800
+caption_en:
+caption_de:
+alt_en: Both towers of the World Trade Center burning, the gashes in the facades clearly visible.
+alt_de: Beide Türme des World Trade Center brennen, die Einschläge in den Fassaden sind deutlich zu sehen.
+place: New York
+when: 11. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-13
+file: NewImages20573.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: Smoke rising from the World Trade Center, seen past a chain-link fence and rooftops.
+alt_de: Rauch steigt vom World Trade Center auf, gesehen über einen Maschendrahtzaun und Dächer hinweg.
+place: New York
+when: 11. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
 photo: 2001-01
 file: DSC_0173-4.jpg
 size: 1800x1180
@@ -17,6 +49,19 @@ alt_en:
 alt_de:
 place:
 when:
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-12
+file: DSC_0187.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: A broad plume of smoke drifting from the burning towers of the World Trade Center across the skyline of lower Manhattan.
+alt_de: Eine breite Rauchfahne zieht von den brennenden Türmen des World Trade Center über die Skyline von Lower Manhattan.
+place: New York
+when: 11. September 2001
 credit:
 focus: 50% 50%
 draft: no
@@ -34,6 +79,19 @@ credit:
 focus: 50% 50%
 draft: no
 
+photo: 2001-16
+file: NewImages21154.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: A towering cloud of dust rising where the World Trade Center stood.
+alt_de: Eine mächtige Staubwolke steigt dort auf, wo das World Trade Center stand.
+place: New York
+when: 11. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
 photo: 2001-03
 file: DSC_0213-2.jpg
 size: 1800x1180
@@ -47,28 +105,15 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-04
-file: NEWIMAGES23121.jpg
-size: 1800x1180
+photo: 2001-14
+file: NewImages20580.jpg
+size: 1181x1800
 caption_en:
 caption_de:
-alt_en:
-alt_de:
-place:
-when:
-credit:
-focus: 50% 50%
-draft: no
-
-photo: 2001-05
-file: Timeline_4_05.jpg
-size: 1800x1215
-caption_en:
-caption_de:
-alt_en:
-alt_de:
-place:
-when:
+alt_en: A white cloud of dust covering the skyline of lower Manhattan after the collapse.
+alt_de: Eine weiße Staubwolke legt sich nach dem Einsturz über die Skyline von Lower Manhattan.
+place: New York
+when: 11. September 2001
 credit:
 focus: 50% 50%
 draft: no
@@ -99,15 +144,34 @@ credit:
 focus: 50% 50%
 draft: no
 
-photo: 2001-08
-file: NewImages22948.jpg
-size: 1800x1181
+chapter: danach
+title_en: The days after
+title_de: Die Tage danach
+text_en:
+text_de:
+
+photo: 2001-04
+file: NEWIMAGES23121.jpg
+size: 1800x1180
 caption_en:
 caption_de:
-alt_en: The Manhattan skyline in haze, seen from the water, the wake of a boat in front.
-alt_de: Die Skyline von Manhattan im Dunst, vom Wasser aus gesehen, davor das Kielwasser eines Boots.
-place: New York
-when: 24. September 2001
+alt_en:
+alt_de:
+place:
+when:
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-05
+file: Timeline_4_05.jpg
+size: 1800x1215
+caption_en:
+caption_de:
+alt_en:
+alt_de:
+place:
+when:
 credit:
 focus: 50% 50%
 draft: no
@@ -121,6 +185,19 @@ alt_en: A bicycle wheel locked to a lamp post, yellow cabs on the street behind.
 alt_de: Ein Fahrradreifen an einem Laternenmast angeschlossen, dahinter gelbe Taxis auf der Straße.
 place: New York
 when: 22. September 2001
+credit:
+focus: 50% 50%
+draft: no
+
+photo: 2001-08
+file: NewImages22948.jpg
+size: 1800x1181
+caption_en:
+caption_de:
+alt_en: The Manhattan skyline in haze, seen from the water, the wake of a boat in front.
+alt_de: Die Skyline von Manhattan im Dunst, vom Wasser aus gesehen, davor das Kielwasser eines Boots.
+place: New York
+when: 24. September 2001
 credit:
 focus: 50% 50%
 draft: no

@@ -32,7 +32,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-03
 file: DSC01645.jpg
@@ -58,7 +59,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-05
 file: DSC05012.jpg
@@ -71,7 +73,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-06
 file: DSC05041.jpg
@@ -84,7 +87,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-07
 file: DSC_3576.jpg
@@ -97,7 +101,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-08
 file: DSC_3705.jpg
@@ -110,7 +115,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-09
 file: dsc_4777.jpg
@@ -123,7 +129,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-10
 file: DSC_4853.jpg
@@ -162,7 +169,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-13
 file: IMG_2501-3.jpg
@@ -175,7 +183,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-14
 file: IMG_2508-2.jpg
@@ -188,7 +197,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-15
 file: IMG_2672.jpg
@@ -201,7 +211,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-16
 file: IMG_2683.jpg
@@ -227,7 +238,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-18
 file: IMG_2724.jpg
@@ -240,7 +252,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-19
 file: IMG_2755.jpg
@@ -266,7 +279,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-21
 file: IMG_2814.jpg
@@ -279,7 +293,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-22
 file: IMG_3249.jpg
@@ -292,7 +307,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-23
 file: IMG_3771-3.jpg
@@ -331,7 +347,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-26
 file: IMG_4482.jpg
@@ -357,7 +374,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-28
 file: IMG_4933.jpg
@@ -396,7 +414,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-31
 file: IMG_5134-2.jpg
@@ -422,7 +441,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-33
 file: IMG_5246.jpg
@@ -435,7 +455,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-34
 file: IMG_5680.jpg
@@ -474,7 +495,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-37
 file: IMG_5852.jpg
@@ -513,7 +535,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-40
 file: IMG_6013.jpg
@@ -552,7 +575,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-43
 file: IMG_6633.jpg
@@ -565,7 +589,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-44
 file: IMG_7015-3.jpg
@@ -578,7 +603,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-45
 file: IMG_7050.jpg
@@ -631,7 +657,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-49
 file: IMG_7767.jpg
@@ -644,7 +671,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-50
 file: IMG_54042.jpg
@@ -657,7 +685,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-51
 file: LabelFucker_Party (2007-09-08_04-03-31) - 009 - Edited - 560 pix.jpg
@@ -683,7 +712,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-53
 file: DSC_3686.jpg
@@ -696,7 +726,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-54
 file: IMG_1149-3.jpg
@@ -722,7 +753,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-56
 file: IMG_2241-3.jpg
@@ -735,7 +767,8 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
 
 photo: 2007-57
 file: IMG_2976.jpg
@@ -761,4 +794,5 @@ place:
 when:
 credit:
 focus: 50% 50%
-draft: no
+draft: yes
+note: zurueckgestellt beim Ausduennen, 29.11.2026
