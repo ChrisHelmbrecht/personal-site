@@ -19,7 +19,8 @@ GOOGLE = 'v0j1T4DQSL-YS0ybD-LrN19pxVhRq4W2SPKLIUKfVW0'
 LANGS = ('en', 'de')
 PLAIN = ('index.html', 'bio.html', 'dj.html', 'writing.html', 'press.html', 'contact.html', 'making-of.html')   # the hand-written pages
 LEGAL = ('imprint.html', 'privacy.html')      # legal notice and privacy: linked small at the foot of every menu and every page. Not in the sitemap or the llms files, and marked noindex
-DE = {**{p: 'de/' + p for p in PLAIN + LEGAL}, 'blog.html': 'blog/de/index.html', 'timeline.html': 'timeline/de/index.html'}
+DE = {**{p: 'de/' + p for p in PLAIN + LEGAL}, 'blog.html': 'blog/de/index.html', 'timeline.html': 'timeline/de/index.html',
+      'moscow.html': 'moscow/de/index.html'}      # "After hours", behind Saint Basil's in the bio: in no menu, no sitemap and no llms file
 def de(href):
     """The German twin of an English address inside the site. Pages that exist in one language only stay as they are."""
     page, sep, rest = href.partition('#')

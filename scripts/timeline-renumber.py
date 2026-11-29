@@ -15,6 +15,7 @@ photograph (through temporary names, so a swap cannot overwrite anything).
     python3 scripts/timeline-renumber.py            # every year
     python3 scripts/timeline-renumber.py 2001 2018  # only these
     python3 scripts/timeline-renumber.py --dry      # only say what would change
+    python3 scripts/timeline-renumber.py --collection moscow    # "After hours" instead of the timeline
 
 Run it after taking photographs out, putting them back, reordering them, or
 adding new ones with timeline-pictures.py; then build-timeline.py. An id is
@@ -28,8 +29,10 @@ import sys
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DOCS = ROOT / 'content/timeline'
-PICS = ROOT / 'assets/timeline'
+WHICH = sys.argv[sys.argv.index('--collection') + 1] if '--collection' in sys.argv else 'timeline'
+assert WHICH in ('timeline', 'moscow'), __doc__
+DOCS = ROOT / 'content' / WHICH
+PICS = ROOT / 'assets' / WHICH
 SIZES = ('s', 'm', 'l')
 
 
@@ -39,7 +42,8 @@ def ident(block):
 
 
 def held(block):
-    return bool(re.search(r'(?m)^draft:\s*yes', block))
+    """Not on show: a draft, and in Moscow also whatever has not been checked yet."""
+    return bool(re.search(r'(?m)^draft:\s*yes', block)) or (WHICH == 'moscow' and not re.search(r'(?m)^checked:\s*yes', block))
 
 
 def plan(year):
@@ -84,7 +88,7 @@ def once(year, dry=False):
 
 def main(argv):
     dry = '--dry' in argv
-    years = [a for a in argv if a.isdigit()] or sorted(p.stem for p in DOCS.glob('*.txt'))
+    years = [a for a in argv if a.isdigit()] or sorted(p.stem for p in DOCS.glob('*.txt'))      # the collection's name is not a year, so it passes by here
     changed = pics = 0
     for y in years:
         n, f = once(y, dry)

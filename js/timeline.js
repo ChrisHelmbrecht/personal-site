@@ -5,7 +5,9 @@
    Album: a photograph opens large in the page's one dialog. It grows from its place on the sheet and goes back
    there. Arrows, keys and a swipe step through the year; nothing moves by itself, and after the last photograph
    comes a choice, not an exit. The open photograph is in the address (?photo=1997-03): one step back closes it.
-   "Full size" is a link to the large file in a new tab, where the browser's own viewer does the moving about. */
+   "Full size" is a link to the large file in a new tab, where the browser's own viewer does the moving about.
+   The albums of "After hours" (moscow/2008.html) are the same pages and use the same script: an album says where
+   its home is (data-home) and under which name the way back is remembered (data-keep). */
 (() => {
   const over = document.getElementById('tl'), album = document.getElementById('tl-album');
   if (!over && !album) return;
@@ -15,7 +17,8 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const plain = e => !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button);
   const arrived = (performance.getEntriesByType('navigation')[0] || {}).type;
-  const was = keep.get('tl');
+  const KEY = (album && album.dataset.keep) || 'tl';       // the timeline's memory, or the Moscow wall's
+  const was = keep.get(KEY);
   // what was clicked becomes the same thing on the next page, where the browser can do that (view transitions)
   const carry = (el, name) => { if (el && !calm.matches) el.style.viewTransitionName = name; };
   root.classList.add('tl-js');
@@ -88,7 +91,8 @@
   // ---- an album
   const L = JSON.parse(album.dataset.labels), year = album.dataset.year;
   const frames = [...album.querySelectorAll('.frame > a')], ids = frames.map(a => a.dataset.id), n = frames.length;
-  album.addEventListener('click', e => { const a = e.target.closest('a[href^="timeline.html"], a[href^="timeline/de/index.html"]'); if (a && plain(e) && was) keep.set('tl', { ...was, back: was.year === year }); });
+  const homeAt = album.dataset.home.split('#')[0];        // timeline.html, or moscow/de/index.html
+  album.addEventListener('click', e => { const a = e.target.closest(`a[href^="${homeAt}"]`); if (a && plain(e) && was) keep.set(KEY, { ...was, back: String(was.year) === year }); });
 
   const $ = id => document.getElementById('lb-' + id), lb = document.getElementById('lb');
   if (!lb || !lb.showModal || !n) return;                 // no dialogs here: the photographs stay plain links to their large files
