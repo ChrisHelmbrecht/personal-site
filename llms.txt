@@ -10,6 +10,7 @@ Every element of the skull is a door to a page. Clicking one zooms into it.
 - [DJ](https://chrishelmbrecht.com/dj.html): the moon. Eight recordings on a drawn turntable (they play through Mixcloud): Love Room London, Gleiskultur Friedland, a private party in Teheran, Gazgolder Moscow, LUMA Munich, a Munich subway station and two PLAY sessions. Melodic techno, indie dance and house, from exclusive events to the underground; a list of clubs, festivals and residencies; booking direct at dj@chrishelmbrecht.com.
 - [Bio](https://chrishelmbrecht.com/bio.html): the owl. A logbook with a chart: born 1971 in Munich, Federal Police helicopter squad and extreme snowboarding, web design from 1995, then New York, Tenerife, Moscow and back to Munich.
 - [Writing](https://chrishelmbrecht.com/writing.html): the book "Fucking Moskau" and other texts.
+- [Timeline](https://chrishelmbrecht.com/timeline.html): the path. A photo archive by year, 663 photographs from 1974 to 2026. Each year has an album page (timeline/1997.html) with all its photographs, every one with a description.
 - [Blog](https://chrishelmbrecht.com/blog.html): "Food for thought". 32 essays in English and German (German: blog/de/index.html) on politics, the economy, geopolitics, Germany, culture and society, each on its own page under blog/; feeds at blog/feed.xml and blog/de/feed.xml.
 - [Press](https://chrishelmbrecht.com/press.html): the Twin Towers. Television, radio, print and online pieces about Chris, with links to the pieces where a link is offered.
 - [Contact](https://chrishelmbrecht.com/contact.html): the teeth. Socials, DJ booking, literary agent.
@@ -19,7 +20,7 @@ Every element of the skull is a door to a page. Clicking one zooms into it.
 ## Languages
 Every page exists in English and in German. English is at the plain addresses above; German is at:
 - [Start page](https://chrishelmbrecht.com/de/), [DJ](https://chrishelmbrecht.com/de/dj.html), [Bio](https://chrishelmbrecht.com/de/bio.html), [Autor](https://chrishelmbrecht.com/de/writing.html), [Presse](https://chrishelmbrecht.com/de/press.html), [Kontakt](https://chrishelmbrecht.com/de/contact.html), [Making-of](https://chrishelmbrecht.com/de/making-of.html)
-- [Blog](https://chrishelmbrecht.com/blog/de/index.html)
+- [Blog](https://chrishelmbrecht.com/blog/de/index.html) and [Timeline](https://chrishelmbrecht.com/timeline/de/index.html)
 A browser set to German is sent to the German pages; the switch in the header (DE / EN) changes language on every page. The two hidden games exist in English only.
 
 ## Elsewhere

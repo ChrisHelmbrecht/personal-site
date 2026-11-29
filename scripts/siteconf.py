@@ -34,7 +34,7 @@ def alternates(en, de_):
 
 # The site's pages in menu order: what a visitor without script, a search engine or an assistant gets as the way around.
 # The same names are in js/site.js, which builds the menu people see.
-TIMELINE = False     # the timeline in menus, sitemap and llms files. Off while it is being reworked: its pages stay at their addresses, nothing leads there
+TIMELINE = True      # the timeline in menus, sitemap and llms files. Off while it is being reworked: its pages stay at their addresses, nothing leads there
 NAV = {'en': [('The Skull', 'index.html'), ('DJ', 'dj.html'), ('Bio', 'bio.html'), ('Writing', 'writing.html'), ('Timeline', 'timeline.html'),
               ('Blog', 'blog.html'), ('Press', 'press.html'), ('Contact', 'contact.html'), ('Making of', 'making-of.html')],
        'de': [('Der Schädel', 'index.html'), ('DJ', 'dj.html'), ('Bio', 'bio.html'), ('Autor', 'writing.html'), ('Timeline', 'timeline.html'),

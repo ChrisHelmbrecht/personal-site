@@ -10,6 +10,7 @@ Every element of the skull is a door to a page. Clicking one zooms into it.
 - [DJ](dj.html): the moon. Eight recordings on a drawn turntable (they play through Mixcloud): Love Room London, Gleiskultur Friedland, a private party in Teheran, Gazgolder Moscow, LUMA Munich, a Munich subway station and two PLAY sessions. Melodic techno, indie dance and house, from exclusive events to the underground; a list of clubs, festivals and residencies; booking direct at dj@chrishelmbrecht.com.
 - [Bio](bio.html): the owl. A logbook with a chart: born 1971 in Munich, Federal Police helicopter squad and extreme snowboarding, web design from 1995, then New York, Tenerife, Moscow and back to Munich.
 - [Writing](writing.html): the book "Fucking Moskau" and other texts.
+- [Timeline](timeline.html): the path. A photo archive by year, 663 photographs from 1974 to 2026. Each year has an album page (timeline/1997.html) with all its photographs, every one with a description.
 - [Blog](blog.html): "Food for thought". 32 essays in English and German (German: blog/de/index.html) on politics, the economy, geopolitics, Germany, culture and society, each on its own page under blog/; feeds at blog/feed.xml and blog/de/feed.xml.
 - [Press](press.html): the Twin Towers. Television, radio, print and online pieces about Chris, with links to the pieces where a link is offered.
 - [Contact](contact.html): the teeth. Socials, DJ booking, literary agent.
@@ -19,7 +20,7 @@ Every element of the skull is a door to a page. Clicking one zooms into it.
 ## Languages
 Every page exists in English and in German. English is at the plain addresses above; German is at:
 - [Start page](de/index.html), [DJ](de/dj.html), [Bio](de/bio.html), [Autor](de/writing.html), [Presse](de/press.html), [Kontakt](de/contact.html), [Making-of](de/making-of.html)
-- [Blog](blog/de/index.html)
+- [Blog](blog/de/index.html) and [Timeline](timeline/de/index.html)
 A browser set to German is sent to the German pages; the switch in the header (DE / EN) changes language on every page. The two hidden games exist in English only.
 
 ## Elsewhere

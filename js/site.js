@@ -17,15 +17,13 @@
   // one name for a page whichever language it is read in: 'bio.html' for bio.html and de/bio.html alike
   const pageKey = p => { p = p.replace(/^[a-z]+:\/\/[^/]+/, '').split(/[?#]/)[0].replace(/^\//, '').replace(/(^|\/)de\//, '$1') || 'index.html'; return p === 'blog/index.html' ? 'blog.html' : p === 'timeline/index.html' ? 'timeline.html' : p; };
   const T = LANG === 'de'
-    ? { skull: 'Der Schädel', nav: ['DJ', 'Bio', 'Autor', 'Blog', 'Presse', 'Kontakt'], legal: ['Impressum', 'Datenschutz'], else: 'Anderswo', menu: 'Menü', sound: 'Ton', on: 'Ton an', off: 'Ton aus',
+    ? { skull: 'Der Schädel', nav: ['DJ', 'Bio', 'Autor', 'Timeline', 'Blog', 'Presse', 'Kontakt'], legal: ['Impressum', 'Datenschutz'], else: 'Anderswo', menu: 'Menü', sound: 'Ton', on: 'Ton an', off: 'Ton aus',
         isOff: 'Ton ist aus. Einschalten', isOn: 'Ton ist an. Ausschalten', mute: 'Ton ausschalten', unmute: 'Ton einschalten', tilt: 'Jetzt das Handy neigen', back: 'Zurück zum Schädel', gone: 'Nicht hier · Chris Helmbrecht' }
-    : { skull: 'The Skull', nav: ['DJ', 'Bio', 'Writing', 'Blog', 'Press', 'Contact'], legal: ['Legal notice', 'Privacy'], else: 'Elsewhere', menu: 'Menu', sound: 'Sound', on: 'Sound on', off: 'Sound off',
+    : { skull: 'The Skull', nav: ['DJ', 'Bio', 'Writing', 'Timeline', 'Blog', 'Press', 'Contact'], legal: ['Legal notice', 'Privacy'], else: 'Elsewhere', menu: 'Menu', sound: 'Sound', on: 'Sound on', off: 'Sound off',
         isOff: 'Sound is off. Turn it on', isOn: 'Sound is on. Turn it off', mute: 'Mute sound', unmute: 'Play sound', tilt: 'Now tilt your phone', back: 'Back to the skull', gone: '' };
 
   // Header + hamburger menu, shared by every page
-  // The timeline is out of the navigation while it is being reworked (its pages still answer at their addresses). To bring it
-  // back: 'timeline.html' and its two names here, and the other places listed in README.md under "The timeline"
-  const NAV = ['dj.html', 'bio.html', 'writing.html', 'blog.html', 'press.html', 'contact.html'].map((h, k) => [T.nav[k], to(h)]);
+  const NAV = ['dj.html', 'bio.html', 'writing.html', 'timeline.html', 'blog.html', 'press.html', 'contact.html'].map((h, k) => [T.nav[k], to(h)]);
   const OUT = [
     ['Shop', 'https://sublime1.myspreadshop.de/'], ['Fucking Moskau', 'https://fuckingmoskau.de'], ['dieneue.social', 'https://dieneue.social'],
   ];
