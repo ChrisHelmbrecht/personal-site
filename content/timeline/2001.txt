@@ -23,7 +23,7 @@ alt_en: Both towers of the World Trade Center burning, the point of impact in th
 alt_de: Beide Türme des World Trade Center brennen, die Einschlagstelle im Nordturm ist deutlich zu sehen.
 place: New York
 when: 11. September 2001
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -36,7 +36,7 @@ alt_en: Smoke rising from the World Trade Center, seen past a chain-link fence a
 alt_de: Rauch steigt vom World Trade Center auf, gesehen über einen Maschendrahtzaun und Dächer hinweg.
 place: New York
 when: 11. September 2001
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -49,7 +49,7 @@ alt_en: A broad plume of smoke drifting from the burning towers across the skyli
 alt_de: Eine breite Rauchfahne zieht von den brennenden Türmen über die Skyline von Lower Manhattan.
 place: New York
 when: 11. September 2001
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -62,7 +62,7 @@ alt_en: A dark plume of smoke blowing from the burning towers across the skyline
 alt_de: Eine dunkle Rauchfahne weht von den brennenden Türmen über die Skyline, darüber blauer Himmel.
 place:
 when:
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -75,7 +75,7 @@ alt_en: White smoke hiding the towers, the rooftops of Manhattan below.
 alt_de: Weißer Rauch verdeckt die Türme, darunter die Dächer von Manhattan.
 place:
 when:
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -88,7 +88,7 @@ alt_en: A towering cloud of dust rising above the buildings where the World Trad
 alt_de: Eine mächtige Staubwolke steigt über den Häusern auf, wo das World Trade Center stand.
 place: New York
 when: 11. September 2001
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -101,7 +101,7 @@ alt_en: A cloud of dust and smoke rolling over the buildings of lower Manhattan,
 alt_de: Eine Staub- und Rauchwolke wälzt sich über die Häuser von Lower Manhattan, ein Turm ragt noch heraus.
 place: New York
 when: 11. September 2001
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -114,7 +114,7 @@ alt_en: A huge white cloud of dust where the towers stood, the skyline in front 
 alt_de: Eine riesige weiße Staubwolke dort, wo die Türme standen, davor die Skyline.
 place:
 when:
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -127,7 +127,7 @@ alt_en: A sunny street in Brooklyn, people walking in the road, smoke standing a
 alt_de: Eine sonnige Straße in Brooklyn, Leute gehen auf der Fahrbahn, hinten steht Rauch.
 place:
 when:
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
@@ -140,7 +140,7 @@ alt_en: A shopping street with trees, people on the pavement, a large cloud of s
 alt_de: Eine Geschäftsstraße mit Bäumen, Passanten auf dem Gehweg, dahinter eine große Rauchwolke.
 place:
 when:
-credit:
+credit: Francois Portmann
 focus: 50% 50%
 draft: no
 
