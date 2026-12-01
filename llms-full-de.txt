@@ -679,7 +679,7 @@ Manches ist mehr, als es aussieht. In der Bio sind der Hubschrauber, die Wolken 
 
 - Leicht zu bedienen. Der Schädel ist die Navigation, und für alle, die nicht suchen wollen, gibt es auf jeder Seite ein schlichtes Menü. Die Seiten gibt es auf Deutsch und auf Englisch.
 
-- Keine Cookies, kein Tracking, keine Skripte fremder Firmen auf dieser Seite. Dein Browser merkt sich für sie nur Kleinigkeiten wie die Sprache, den Ton und eine Bestenliste. Der einzige fremde Dienst ist der Player von Mixcloud auf der DJ-Seite. Er wird geladen, wenn du Play drückst, vorher nicht, und ab dann gelten die Regeln von Mixcloud.
+- Keine Cookies, kein Tracking, keine Skripte fremder Firmen auf dieser Seite. Dein Browser merkt sich für sie nur Kleinigkeiten wie die Sprache, den Ton und eine Bestenliste. Der einzige fremde Dienst ist der Player von Mixcloud, auf der DJ-Seite und für die Musik auf der Startseite. Er wird geladen, wenn du Play drückst oder die Musik einschaltest, vorher nicht, und ab dann gelten die Regeln von Mixcloud.
 
 ### Kleinigkeiten, die man leicht übersieht
 

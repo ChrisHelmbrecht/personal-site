@@ -679,7 +679,7 @@ Some of it is more than it looks. In the bio the helicopter, the clouds at the T
 
 - Easy to get around. The skull is the navigation, and for everyone who would rather not search there is a plain menu on every page. The pages are there in German and in English.
 
-- No cookies, no tracking, no scripts from other companies on this site. Your browser only keeps small things for it, such as the language, the sound setting and a high score. The one outside service is Mixcloud’s player on the DJ page. It is loaded when you press Play, not before, and from then on Mixcloud’s own rules apply.
+- No cookies, no tracking, no scripts from other companies on this site. Your browser only keeps small things for it, such as the language, the sound setting and a high score. The one outside service is Mixcloud’s player, on the DJ page and for the music on the start page. It is loaded when you press Play or switch the music on, not before, and from then on Mixcloud’s own rules apply.
 
 ### Small things that are easy to miss
 

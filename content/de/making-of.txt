@@ -110,8 +110,8 @@ Mit Blick auf Zugänglichkeit gebaut. Türen und Verstecke sind echte Links und 
 == Easy to get around. The skull is the navigation, and for everyone who would rather not search there is a plain menu on every page. The pages are there in German and in English.
 Leicht zu bedienen. Der Schädel ist die Navigation, und für alle, die nicht suchen wollen, gibt es auf jeder Seite ein schlichtes Menü. Die Seiten gibt es auf Deutsch und auf Englisch.
 
-== No cookies, no tracking, no scripts from other companies on this site. Your browser only keeps small things for it, such as the language, the sound setting and a high score. The one outside service is Mixcloud’s player on the DJ page. It is loaded when you press Play, not before, and from then on Mixcloud’s own rules apply.
-Keine Cookies, kein Tracking, keine Skripte fremder Firmen auf dieser Seite. Dein Browser merkt sich für sie nur Kleinigkeiten wie die Sprache, den Ton und eine Bestenliste. Der einzige fremde Dienst ist der Player von Mixcloud auf der DJ-Seite. Er wird geladen, wenn du Play drückst, vorher nicht, und ab dann gelten die Regeln von Mixcloud.
+== No cookies, no tracking, no scripts from other companies on this site. Your browser only keeps small things for it, such as the language, the sound setting and a high score. The one outside service is Mixcloud’s player, on the DJ page and for the music on the start page. It is loaded when you press Play or switch the music on, not before, and from then on Mixcloud’s own rules apply.
+Keine Cookies, kein Tracking, keine Skripte fremder Firmen auf dieser Seite. Dein Browser merkt sich für sie nur Kleinigkeiten wie die Sprache, den Ton und eine Bestenliste. Der einzige fremde Dienst ist der Player von Mixcloud, auf der DJ-Seite und für die Musik auf der Startseite. Er wird geladen, wenn du Play drückst oder die Musik einschaltest, vorher nicht, und ab dann gelten die Regeln von Mixcloud.
 
 == The clocks on the Frauenkirche show the time in Munich. On the start page and in the bio.
 Die Uhren an der Frauenkirche zeigen die Münchner Zeit. Auf der Startseite und in der Bio.

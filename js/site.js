@@ -49,6 +49,57 @@
   { const page = document.querySelector('main.page'), start = document.getElementById('skull');
     if (page) page.insertAdjacentHTML('beforeend', `<footer class="legal">${LEGAL}</footer>`);
     else if (start) document.body.insertAdjacentHTML('beforeend', `<footer class="legal corner">${LEGAL}</footer>`); }
+
+  // Music for the start page, on request: a small switch beside the legal links plays a Satie mix through Mixcloud's own player.
+  // Nothing is fetched from Mixcloud before the press (privacy page: consent by pressing). The player is spoken to as on the DJ
+  // page (js/dj.js, "Mixcloud's player"). It starts at 5:30. The frame stays out of sight; if the browser wants the press inside
+  // the player itself, the player is shown as a small bar instead. The night sound is separate and may run underneath.
+  { const corner = document.querySelector('.legal.corner');
+    if (corner) {
+      const ORIGIN = 'https://player-widget.mixcloud.com', KEY = '/kabazjaka/poudre-dor-fragments-erik-satie/', FROM = 330, VOL = .55;
+      const M = LANG === 'de' ? { on: '♪ Musik', off: '❚❚ Musik aus', wait: '♪ lädt …', press: 'Bitte im Player auf Play drücken', player: 'Mixcloud-Player' }
+                              : { on: '♪ Music', off: '❚❚ Music off', wait: '♪ loading …', press: 'Press play in the player', player: 'Mixcloud player' };
+      corner.insertAdjacentHTML('beforeend', `<button type="button" class="mix" id="mix" aria-pressed="false">${M.on}</button><a class="mix-credit" id="mix-credit" href="https://www.mixcloud.com${KEY}" target="_blank" rel="noopener" hidden>Poudre d’or · Kabazjaka · Mixcloud ↗</a>`);
+      const btn = $('mix'), credit = $('mix-credit');
+      let frame = null, api = null, playing = false, want = false, jumped = false, count = 0, calls = {}, nudge;
+      const post = m => { try { frame.contentWindow.postMessage(JSON.stringify(m), ORIGIN); } catch (e) {} };
+      const can = n => !!api && api.methods.includes(n);
+      const call = (n, ...args) => new Promise(done => {
+        if (!can(n)) return done(undefined);
+        const id = ++count; calls[id] = done; post({ type: 'method', data: { methodId: id, methodName: n, args } });
+        setTimeout(() => { if (calls[id]) { delete calls[id]; done(undefined); } }, 4000);
+      });
+      const face = () => { btn.textContent = playing ? M.off : want ? M.wait : M.on; btn.setAttribute('aria-pressed', playing); credit.hidden = !frame; };
+      const jump = async () => { if (jumped) return; const ok = await call('seek', FROM); if (ok !== false) jumped = true; };
+      addEventListener('message', e => {
+        if (!frame || e.origin !== ORIGIN || e.source !== frame.contentWindow) return;
+        let m; try { m = JSON.parse(e.data); } catch (x) { return; }
+        if (!m || m.mixcloud !== 'playerWidget') return;
+        if (m.type === 'ready') post({ type: 'getApi' });
+        else if (m.type === 'api') {
+          const fresh = !api; api = m.data || { methods: [] }; if (!Array.isArray(api.methods)) api.methods = [];
+          if (fresh) { call('setVolume', VOL); call('play'); clearTimeout(nudge); nudge = setTimeout(() => { if (want && !playing) { frame.classList.add('show'); btn.textContent = M.press; } }, 4500); }
+        }
+        else if (m.type === 'event' && m.data) {
+          const ev = m.data.eventName, a = m.data.args || [];
+          if (ev === 'play') { playing = true; want = true; clearTimeout(nudge); jump(); face(); }
+          else if (ev === 'pause' || ev === 'ended') { playing = false; want = false; face(); }
+          else if (ev === 'progress' && !jumped && typeof a[0] === 'number' && a[0] < FROM - 5) jump();
+        }
+        else if (m.type === 'methodResponse' && m.data && calls[m.data.methodId]) { calls[m.data.methodId](m.data.value); delete calls[m.data.methodId]; }
+      });
+      btn.addEventListener('click', () => {
+        if (!frame) {
+          want = true;
+          frame = document.createElement('iframe'); frame.className = 'mixframe'; frame.title = M.player; frame.allow = 'autoplay; encrypted-media';
+          frame.addEventListener('load', () => post({ type: 'getApi' }));
+          frame.src = `${ORIGIN}/widget/iframe/?hide_cover=1&mini=1&light=1&autoplay=1&feed=${encodeURIComponent(KEY)}`;
+          document.body.appendChild(frame);
+        } else if (playing) { want = false; call('pause'); }
+        else { want = true; call('play'); }
+        face();
+      });
+    } }
   // The switch remembers the choice, and goes to the same spot of the other page (a photograph open in the timeline, a jump mark)
   const langLink = $('lang');
   if (langLink) langLink.addEventListener('click', () => { SL.choose(next); if (!both) langLink.href = twin + location.search + location.hash; });
