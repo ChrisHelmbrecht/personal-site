@@ -59,7 +59,7 @@
       const ORIGIN = 'https://player-widget.mixcloud.com', KEY = '/kabazjaka/poudre-dor-fragments-erik-satie/', FROM = 330, VOL = .55;
       const M = LANG === 'de' ? { on: '♪ Musik', off: '❚❚ Musik aus', wait: '♪ lädt …', press: 'Bitte im Player auf Play drücken', player: 'Mixcloud-Player' }
                               : { on: '♪ Music', off: '❚❚ Music off', wait: '♪ loading …', press: 'Press play in the player', player: 'Mixcloud player' };
-      corner.insertAdjacentHTML('beforeend', `<button type="button" class="mix" id="mix" aria-pressed="false">${M.on}</button><a class="mix-credit" id="mix-credit" href="https://www.mixcloud.com${KEY}" target="_blank" rel="noopener" hidden>Poudre d’or · Kabazjaka · Mixcloud ↗</a>`);
+      corner.insertAdjacentHTML('afterend', `<div class="legal corner mixbar"><button type="button" class="mix" id="mix" aria-pressed="false">${M.on}</button><a class="mix-credit" id="mix-credit" href="https://www.mixcloud.com${KEY}" target="_blank" rel="noopener" hidden>Poudre d’or · Kabazjaka · Mixcloud ↗</a></div>`);
       const btn = $('mix'), credit = $('mix-credit');
       let frame = null, api = null, playing = false, want = false, jumped = false, count = 0, calls = {}, nudge;
       const post = m => { try { frame.contentWindow.postMessage(JSON.stringify(m), ORIGIN); } catch (e) {} };
