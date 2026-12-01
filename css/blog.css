@@ -199,3 +199,17 @@
   .peek-card * { animation: none !important; }
   .float, .entry-pic img { transition: none; }
 }
+/* "What I bought": a small kit box under an article, links out (affiliate, marked as such) */
+.article-text .kit { margin: 2.4em 0 2em; padding: 20px 22px 16px; max-width: 64ch; border: 1.5px solid var(--ink); border-radius: 4px; background: var(--card); }
+.article-text .kit-label { margin: 0 0 4px; font: 500 .66rem/1.4 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-mid); }
+.room.article .article-text .kit h2 { margin: 0 0 .5em; }
+.room.article .article-text .kit-list { list-style: none; margin: 0; padding: 0; max-width: none; }
+.article-text .kit-list li { margin: 0; border-top: 1px solid var(--ink-soft); }
+.article-text .kit-list a { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 12px 0; color: var(--ink-deep); text-decoration: none; }
+.article-text .kit-name { font: 600 1.18rem/1.25 var(--display); color: var(--ink); }
+.article-text .kit-what { grid-column: 1; font-size: 1rem; line-height: 1.4; color: var(--ink-mid); }
+.article-text .kit-go { grid-column: 2; grid-row: 1 / span 2; align-self: center; font: 500 .62rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 999px; }
+.article-text .kit-list a:hover .kit-name, .article-text .kit-list a:focus-visible .kit-name { text-decoration: underline; }
+.article-text .kit-list a:hover .kit-go { background: var(--ink); color: var(--paper); }
+.room.article .article-text .kit-note { margin: 10px 0 0; font: .66rem/1.5 var(--mono); letter-spacing: .04em; color: var(--ink-mid); }
+@media (max-width: 560px) { .article-text .kit-list a { grid-template-columns: 1fr; } .article-text .kit-go { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; } }
