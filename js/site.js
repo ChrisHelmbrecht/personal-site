@@ -247,6 +247,40 @@
     const blink = () => { if (!owl.classList.contains('away') && !filmed()) once('blink', 170); if (Math.random() < .25) setTimeout(() => once('blink', 150), 320); setTimeout(blink, 2600 + Math.random() * 4200); };
     const filmed = () => owl.classList.contains('filmed'); // once the owl film runs, it does the blinking and looking itself
     if (!calm) { setTimeout(blink, 1800); setInterval(() => { if (!filmed()) once('peek', 2400); }, 17000); }
+    // The owl speaks: on a first visit (and again after a month) it says in a bubble that the skull is to be played with and that games
+    // hide in it. Friends did not look for easter eggs on their own. Three short lines, one after another; a tap moves on or closes it
+    const SAID = 'owl-said', MONTH = 30 * 864e5;
+    let said = 0; try { said = +localStorage.getItem(SAID) || 0; } catch (err) {}
+    if (Date.now() - said > MONTH) {
+      const LINES = LANG === 'de'
+        ? ['Psst. Hier oben.', 'Das ist keine normale Webseite. Fast alles am Schädel kann man anklicken.', 'Und irgendwo sind Spiele versteckt. Such sie.']
+        : ['Psst. Up here.', 'This is no ordinary website. Almost everything on the skull can be clicked.', 'And there are games hidden somewhere. Go find them.'];
+      const bubble = document.createElement('div');
+      bubble.className = 'owlsay'; bubble.setAttribute('role', 'status'); bubble.setAttribute('aria-live', 'polite');
+      bubble.innerHTML = '<p></p><button type="button" aria-label="' + (LANG === 'de' ? 'Schließen' : 'Close') + '">×</button>';
+      const text = bubble.querySelector('p');
+      let line = -1, next = null;
+      const close = () => { clearTimeout(next); bubble.classList.remove('on'); setTimeout(() => bubble.remove(), 900); };   // (resize listener stays harmless on a removed node)
+      const step = () => {
+        if (++line >= LINES.length) return close();
+        text.textContent = LINES[line]; bubble.classList.remove('pop'); void bubble.offsetWidth; bubble.classList.add('pop');
+        if (!calm) once('hoot', 700);
+        clearTimeout(next); next = setTimeout(step, line === LINES.length - 1 ? 7000 : 3600 + LINES[line].length * 25);
+      };
+      bubble.addEventListener('click', e => { e.stopPropagation(); if (e.target.closest('button')) close(); else step(); });
+      setTimeout(() => {
+        if (diving || document.hidden) return;                           // gone already, or not looking: it waits for the next visit
+        try { localStorage.setItem(SAID, String(Date.now())); } catch (err) {}
+        const hero = skull.parentNode;                                   // outside the skull: the skull's soft edge (a mask) would cut the bubble off
+        const place = () => {
+          const k = skull.getBoundingClientRect(), h = hero.getBoundingClientRect(), left = k.left - h.left + k.width * .595;
+          bubble.style.left = left + 'px'; bubble.style.top = (k.top - h.top + k.width * .045) + 'px';
+          bubble.style.maxWidth = Math.max(140, Math.min(300, h.width - left - 12)) + 'px';
+        };
+        place(); addEventListener('resize', place);
+        hero.appendChild(bubble); requestAnimationFrame(() => { bubble.classList.add('on'); step(); });
+      }, calm ? 1200 : 2600);
+    }
     // A snowboarder drops in on the Teide when the pointer reaches the mountain (tap on touch)
     const rider = $('rider');
     const ride = () => { if (!calm && !rider.classList.contains('go')) { rider.classList.add('go'); setTimeout(() => rider.classList.remove('go'), 3500); } };

@@ -498,3 +498,18 @@ html.flying body { overflow-x: clip; }
   .skull .trip, .skull.sway .tilt { animation: none !important; }
   .sprouts span { animation: none !important; }
 }
+
+/* The owl speaks (first visit): a speech bubble beside its head, ink on card, tail pointing at the owl */
+.hero { position: relative; }
+.owlsay { position: absolute; z-index: 6; width: max-content; padding: 10px 30px 11px 14px; background: var(--card); color: var(--ink-deep); border: 1.5px solid var(--ink); border-radius: 14px; box-shadow: 0 6px 18px rgba(18, 38, 95, .14); opacity: 0; transform: translate3d(0, 6px, 0) scale(.96); transform-origin: 0 100%; transition: opacity .7s ease, transform .7s ease; cursor: pointer; }
+.owlsay.on { opacity: 1; transform: none; }
+.owlsay::before, .owlsay::after { content: ""; position: absolute; left: -11px; bottom: 14px; width: 0; height: 0; border-style: solid; }
+.owlsay::before { border-width: 9px 12px 9px 0; border-color: transparent var(--ink) transparent transparent; left: -12px; }
+.owlsay::after { border-width: 7.5px 10px 7.5px 0; border-color: transparent var(--card) transparent transparent; bottom: 15.5px; left: -9.5px; }
+.owlsay p { margin: 0; font: italic 600 clamp(.95rem, 1.9vw, 1.25rem)/1.22 var(--display); }
+.owlsay.pop p { animation: owlsay .45s ease-out; }
+.owlsay button { position: absolute; top: 3px; right: 5px; width: 26px; height: 26px; padding: 0; border: 0; background: none; color: var(--ink-mid); font: 500 1rem/1 var(--mono); cursor: pointer; }
+.owlsay button:hover, .owlsay button:focus-visible { color: var(--ink); }
+@keyframes owlsay { from { opacity: 0; transform: translate3d(0, 3px, 0); } to { opacity: 1; transform: none; } }
+@media (max-width: 700px) { .owlsay { padding: 8px 26px 9px 11px; } }
+@media (prefers-reduced-motion: reduce) { .owlsay, .owlsay.pop p { transition: opacity .3s; animation: none; transform: none; } }

@@ -9,6 +9,7 @@ No build step. Serve the folder (`python3 -m http.server`) and open it, or open 
 ## Files
 
 - `index.html` – start page: the skull and the night-sound switch
+  - The owl speaks once: on a first visit (and again when the last time is over a month ago, `owl-said` in `localStorage`) a speech bubble beside its head says in three lines that the skull is to be clicked and that games hide in it (friends never went looking for easter eggs). A tap moves on, × closes it. Text in `js/site.js` (`LINES`), look in `css/site.css` (`.owlsay`).
 - `bio.html`, `writing.html`, `timeline.html`, `blog.html`, `press.html`, `contact.html` – one page per room
 - `de/` – the same pages in German, written by `scripts/seo.py` (see "Two languages")
 - `js/lang.js` – which language a visitor gets
