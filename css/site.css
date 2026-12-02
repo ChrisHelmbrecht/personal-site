@@ -521,3 +521,14 @@ html.flying body { overflow-x: clip; }
 .mixframe { position: fixed; z-index: 5; right: 0; bottom: 0; width: 320px; height: 60px; border: 0; opacity: 0; pointer-events: none; }
 .mixframe.show { opacity: 1; pointer-events: auto; left: auto; right: var(--gr); bottom: calc(48px + env(safe-area-inset-bottom, 0px)); width: min(420px, calc(100vw - 2 * var(--gl))); border: 1.5px solid var(--ink); border-radius: 4px; }
 .legal.corner.mixbar { left: auto; right: var(--gr); justify-content: flex-end; flex-direction: row-reverse; }
+/* On a phone the line at the foot is too short for the legal links, the mix's credit and the switch side by side: the credit takes
+   a line of its own above the switch, and the player, when it has to show, sits above both. Lying on its side the phone is low
+   and the skull stands in the middle: the player is narrow enough there to stay beside it */
+@media (max-width: 700px), (max-height: 520px) and (orientation: landscape) {
+  .legal.corner.mixbar { flex-direction: column-reverse; flex-wrap: nowrap; align-items: flex-end; gap: 0; }
+  .legal.corner.mixbar .mix-credit { min-height: 24px; }
+  .mixframe.show { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .mixframe.show { width: min(270px, 31vw); }
+}
